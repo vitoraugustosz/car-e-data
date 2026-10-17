@@ -8,7 +8,7 @@
 
 ## 1. Descrição da aplicação
 
-O Car&Data será uma aplicação web voltada a auxiliar pessoas na pesquisa e comparação de automóveis usados, com foco em modelos populares e comuns no mercado brasileiro. O catálogo será delimitado a aproximadamente 20 a 30 modelos selecionados pela equipe, priorizando veículos que façam parte da realidade de compra de um cidadão médio, evitando modelos de nicho ou de baixa representatividade no mercado nacional.
+O Car&Data será uma aplicação web voltada a auxiliar pessoas na pesquisa e comparação de automóveis usados, com foco em modelos populares e comuns no mercado brasileiro. O catálogo será delimitado a aproximadamente 10 a 15 modelos selecionados pela equipe, priorizando veículos que façam parte da realidade de compra de um cidadão médio, evitando modelos de nicho ou de baixa representatividade no mercado nacional.
 
 A aplicação permitirá consultar informações técnicas dos veículos, comparar diferentes modelos e versões e avaliar sua adequação às necessidades e prioridades do comprador. Apresentar o que cada veículo tem de concreto, para que, com base no perfil do usuário, a escolha possa ser feita. A comparação poderá considerar critérios como preço de referência, consumo de combustível, características do motor, manutenção e outros atributos relevantes para a escolha de um automóvel.
 
@@ -18,22 +18,27 @@ Entre as funcionalidades previstas estão:
 - **Busca, filtros e ordenação:** pesquisa por nome, marca, ano e características, além de filtros por faixa de preço e ordenação conforme atributos selecionados.
 - **Comparador de veículos:** visualização lado a lado das características de dois ou mais veículos.
 - **Avaliação por critérios:** cálculo de uma pontuação comparativa a partir de critérios e pesos definidos pelo usuário, permitindo adaptar a comparação às suas prioridades.
+- **Perfil do usuário:**: conjunto de dados coletados com base em um formulário respondido pelo usuário, com informações e número utilizados na recomendação de veículos e na avaliação de cada modelo e versão
 - **Detalhes do veículo:** apresentação das especificações disponíveis, preços de referência e respectivas fontes de informação.
-- **Favoritos e preferências:** possibilidade de salvar veículos de interesse e preferências de comparação, mantendo esses dados disponíveis após recarregar a aplicação.
+- **Favoritos e preferências:** possibilidade de salvar veículos de interesse, criar listas de preferências e preferências de comparação, mantendo esses dados disponíveis após recarregar a aplicação.
 
 O catálogo inicial será mantido pela equipe a partir de fontes documentadas, com os dados organizados em uma estrutura tipada. Informações indisponíveis não serão inventadas, e a aplicação deverá indicar quando determinado atributo não possuir dados suficientes para ser apresentado ou considerado na pontuação.
 
-## 2. APIs externas pretendidas
+## 2. APIs externas e bibliotecas pretendidas
 
 A aplicação utilizará fontes externas para consultar preços de referência e complementar as informações técnicas do catálogo:
 
-- **FIPE API (Parallelum):** consulta de marcas, modelos, anos e preços médios de referência da Tabela FIPE, associando os resultados aos veículos cadastrados no catálogo.
-- **NHTSA vPIC API:** fonte complementar para consultar informações e características de veículos, conforme a disponibilidade de dados para os modelos e anos selecionados.
-- **Wikidata:** fonte complementar de informações estruturadas sobre fabricantes, modelos e características técnicas, quando disponíveis, como história para apresentação do modelo.
+- **FIPE API (Parallelum)** (*API principal*): consulta de marcas, modelos, anos e preços médios de referência da Tabela FIPE, associando os resultados aos veículos cadastrados no catálogo.
+- **Wikidata** (*API de apoio, opicional*): fonte complementar de informações estruturadas sobre fabricantes, modelos e características técnicas, quando disponíveis, como história para apresentação do modelo.
+- **NHTSA vPIC API** (*API opicional*): fonte complementar para consultar informações e características de veículos, conforme a disponibilidade de dados para os modelos e anos selecionados.
+
 
 A equipe verificará a cobertura, a correspondência entre versões e a viabilidade de integração de cada fonte durante a etapa inicial do desenvolvimento. Os dados obtidos externamente serão normalizados para uma estrutura interna comum, evitando que as telas da aplicação dependam diretamente dos formatos específicos de cada API.
 
-As informações do catálogo serão mantidas localmente no projeto, enquanto os preços de referência serão consultados externamente. Resultados de consultas poderão ser armazenados em cache no navegador, com tratamento de falhas e indicação da data da última atualização disponível.
+As informações do catálogo serão mantidas localmente no projeto, caso as API opicionais não tragam as informações necessárias, enquanto os preços de referência serão consultados externamente. Caso contrário, dados dos carros poderão ser consultados diretamente da Wikidata ou NHTSA vPIC. Resultados de consultas poderão ser armazenados em cache no navegador, com tratamento de falhas e indicação da data da última atualização disponível.
+
+A biblioteca de estilos escolhida será a **React-bootstrap**, por já ser de conhecimento dos alunos e por isso ter uma curva de aprendizado menor para o desenvolvimento do nosso projeto. Porém nesse caso, adaptar os componentes para componentes React. Ao invés de montar o HTML com classes, serão componentes com propriedades são criados. Como o React já altera o DOM do documento, usar o bootstrap para JS, poderia gerar problemas no desenvolvimento, por isso uma biblioteca adaptada para React.
+
 
 ## 3. Justificativa técnica e relação com os requisitos da disciplina
 
@@ -46,5 +51,7 @@ O gerenciamento de estado será utilizado para controlar os filtros, os veículo
 A integração com APIs externas exigirá a implementação de serviços responsáveis pelas requisições, validação e normalização das respostas, tratamento de erros e estados de carregamento. A persistência local permitirá manter favoritos, preferências e dados selecionados pelo usuário entre sessões.
 
 As funções de filtragem, ordenação e cálculo da pontuação comparativa serão separadas da interface, facilitando sua manutenção e a criação de testes unitários. Também serão realizados testes de integridade do catálogo, validação dos dados e verificação das regras de comparação. Além do preenchimento de formulários das informações relevantes do perfil de usuário de compra, como salário mensal, reserva financeira, trajeto casa-trabalho, etc.
+
+O usuário terá seus dados salvos de perfil de usuário, além de veículos favoritados, com notas (anotações) em cada um, e listas de veículos favoritados. Essas entidades, perfil de usuário e favoritados (junto de suas listas), poderão claramente ser visualizadas, além de editadas, adicionando ou removendo veículos da lista, anotações pessoais em cada modelo ou mudando informações do perfil. Feedback de sucesso poderá ser feito com mensagens claras, como na alteração do perfil e criação de lista pessoal de veículos. 
 
 Por fim, a aplicação será desenvolvida com atenção à responsividade, à organização modular do código, à documentação e à separação de responsabilidades. O projeto será evoluído incrementalmente, permitindo validar as funcionalidades e revisar as decisões de implementação ao longo das entregas da disciplina.
