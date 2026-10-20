@@ -11,7 +11,7 @@ function MenuHamburguer() {
   return (
     <>
       <a onClick={handleShow}>
-        <img src='src\assets\react.svg'/>
+        <img src='src\assets\hamburger-menu.svg' style={{height: '8vh'}}/>
       </a>
 
       <Offcanvas show={show} onHide={handleClose}>
