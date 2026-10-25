@@ -24,7 +24,37 @@ Entre as funcionalidades previstas estão:
 
 O catálogo inicial será mantido pela equipe a partir de fontes documentadas, com os dados organizados em uma estrutura tipada. Informações indisponíveis não serão inventadas, e a aplicação deverá indicar quando determinado atributo não possuir dados suficientes para ser apresentado ou considerado na pontuação.
 
-## 2. APIs externas e bibliotecas pretendidas
+## 2. Organização e estrutura do projeto
+
+
+A aplicação terá um total de 5 páginas, sendo elas:
+- Home: Página inicial com carroséis de cards de modelos de carros, separados por fabricantes
+- Perfil: Página que apresenta as preferências e informações do perfil do usuário. Além de mostrar a lista de favoritos e as listas criadas pelo mesmo
+- Modelo: Página padrão adaptativa para cada modelo de carro, com fotos, história e as informações mais detalhadas de cada modelo. Podendo ser acessado pelos cards dos modelos
+- Comparativo: Página que apresentará dois cards de modelos de carro escolhidos, comparando seus atributos atribuindo uma nota a cada
+- Listas: As listas serão basicamente uma tela com um conjunto de modelos escolhidos pelo usuário, podendo conter anotações personalizadas
+
+```mermaid
+
+graph TD
+    Home --> Modelo;
+    Home --> Comparativo;
+    Comparativo --> Modelo; 
+    Home --> Perfil;
+    Perfil --> Listas;
+    Listas --> Modelo;
+```
+
+**
+![Imagem exemplo da tela home com usuário logado](car-e-data/public/prototipo-tela-home-perfil-logado.jpeg)
+
+![Imagem exemplo da tela comparativo entre modelos](car-e-data/public/prototipo-tela-comparativo.jpeg)
+
+## 2. APIs externas e tecnologias
+
+A aplicação utilizará a ferramenta de desenvolvimento e *building* vite, usado para configurar a aplicação para o uso da biblioteca ReactJS para o desenvolvimento front-end, com código escrito em typescript e Typescript XML (TSX) 
+
+A biblioteca de estilos escolhida será a **React-bootstrap**, por já ser de conhecimento dos alunos e por isso ter uma curva de aprendizado menor para o desenvolvimento do nosso projeto. Porém nesse caso, adaptar os componentes para componentes React. Ao invés de montar o HTML com classes, serão componentes com propriedades já criados. Como o React já altera o DOM do documento, usar o bootstrap para JS poderia gerar problemas no desenvolvimento, por isso uma biblioteca adaptada para React.
 
 A aplicação utilizará fontes externas para consultar preços de referência e complementar as informações técnicas do catálogo:
 
@@ -37,10 +67,7 @@ A equipe verificará a cobertura, a correspondência entre versões e a viabilid
 
 As informações do catálogo serão mantidas localmente no projeto, caso as API opicionais não tragam as informações necessárias, enquanto os preços de referência serão consultados externamente. Caso contrário, dados dos carros poderão ser consultados diretamente da Wikidata ou NHTSA vPIC. Resultados de consultas poderão ser armazenados em cache no navegador, com tratamento de falhas e indicação da data da última atualização disponível.
 
-A biblioteca de estilos escolhida será a **React-bootstrap**, por já ser de conhecimento dos alunos e por isso ter uma curva de aprendizado menor para o desenvolvimento do nosso projeto. Porém nesse caso, adaptar os componentes para componentes React. Ao invés de montar o HTML com classes, serão componentes com propriedades são criados. Como o React já altera o DOM do documento, usar o bootstrap para JS, poderia gerar problemas no desenvolvimento, por isso uma biblioteca adaptada para React.
-
-
-## 3. Justificativa técnica e relação com os requisitos da disciplina
+## 4. Justificativa técnica e relação com os requisitos da disciplina
 
 O tema permite desenvolver uma aplicação coesa que abrangeos requisitos técnicos propostos para a disciplina
 
