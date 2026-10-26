@@ -26,6 +26,28 @@ O catálogo inicial será mantido pela equipe a partir de fontes documentadas, c
 
 ## 2. Organização e estrutura do projeto
 
+O projeto seguirá a seguinte organização entre suas pastas de desenvolvimento:
+```
+car-e-data
+├───public
+└───src
+    ├─── assets/        arquivos estáticos como imagens e fontes
+    ├───componentes     componentes reutilizáveis
+    ├───contexts        estado compartilhado
+    ├───data            catálogo local
+    ├───hooks           hooks personalizados
+    ├───paginas         uma por rota (Home, Perfil, Modelo, Comparativo, Listas)
+    │   ├───Comparativo
+    │   ├───Home
+    │   ├───Lista
+    │   ├───Modelo
+    │   └───Perfil
+    ├───services        chamadas à API e cache
+    ├───types           interfaces e tipos
+    └───utils           filtro, ordenação, pontuação
+
+
+```
 
 A aplicação terá um total de 5 páginas, sendo elas:
 - Home: Página inicial com carroséis de cards de modelos de carros, separados por fabricantes
@@ -50,7 +72,7 @@ graph TD
 
 ![Imagem exemplo da tela comparativo entre modelos](car-e-data/public/prototipo-tela-comparativo.jpeg)
 
-## 2. APIs externas e tecnologias
+## 3. APIs externas e tecnologias
 
 A aplicação utilizará a ferramenta de desenvolvimento e *building* vite, usado para configurar a aplicação para o uso da biblioteca ReactJS para o desenvolvimento front-end, com código escrito em typescript e Typescript XML (TSX) 
 
