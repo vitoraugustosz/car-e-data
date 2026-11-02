@@ -7,7 +7,7 @@ import './styles.css';
 export default function Home() {
   return (
     <>
-      <HeroImage imagem="car-e-data\src\assets\image-hero.webp" subtitulo="Catálogo de carros brasileiros">
+      <HeroImage imagem="/src/assets/image-hero.webp" subtitulo="Catálogo de carros brasileiros">
         <BarradeNavegacao />
       </HeroImage>
       <main className="home">

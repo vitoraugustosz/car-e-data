@@ -7,7 +7,8 @@ interface CarrosselMarcaProps {
   marca: Marca;
 }
 
-export default function CarrosselMarca({ marca }: CarrosselMarcaProps) {
+
+function CarrosselMarca({ marca }: CarrosselMarcaProps) {
   const { ref, rolar } = useScrollHorizontal();
 
   return (
@@ -39,3 +40,5 @@ export default function CarrosselMarca({ marca }: CarrosselMarcaProps) {
     </section>
   );
 }
+
+export default CarrosselMarca
