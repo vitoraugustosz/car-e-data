@@ -104,3 +104,48 @@ As funções de filtragem, ordenação e cálculo da pontuação comparativa ser
 O usuário terá seus dados salvos de perfil de usuário, além de veículos favoritados, com notas (anotações) em cada um, e listas de veículos favoritados. Essas entidades, perfil de usuário e favoritados (junto de suas listas), poderão claramente ser visualizadas, além de editadas, adicionando ou removendo veículos da lista, anotações pessoais em cada modelo ou mudando informações do perfil. Feedback de sucesso poderá ser feito com mensagens claras, como na alteração do perfil e criação de lista pessoal de veículos. 
 
 Por fim, a aplicação será desenvolvida com atenção à responsividade, à organização modular do código, à documentação e à separação de responsabilidades. O projeto será evoluído incrementalmente, permitindo validar as funcionalidades e revisar as decisões de implementação ao longo das entregas da disciplina.
+
+## 5. Como instalar e executar
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) em versão LTS recente (20.19 ou superior, ou 22.12 ou superior)
+- npm (já vem com o Node.js)
+- Git
+
+### Instalação
+
+```bash
+git clone https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-7.git
+cd fe2-2026-2-projeto-equipe-7/car-e-data
+npm install
+```
+
+O projeto fica na pasta `car-e-data`, então todos os comandos abaixo devem ser executados dentro dela.
+
+### Executar em desenvolvimento
+
+```bash
+npm run dev
+```
+
+O terminal mostra o endereço local (normalmente `http://localhost:5173`). Abra-o no navegador.
+
+### Executar os testes (em desenvlvimento e não completado)
+
+```bash
+npm run test
+```
+
+### Verificar a qualidade do código (lint)
+
+```bash
+npm run lint
+```
+
+### Formatar o código
+
+```bash
+npm run format
+```
+

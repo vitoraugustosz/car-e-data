@@ -1,6 +1,6 @@
-import { useState } from 'react';
-import Button from 'react-bootstrap/Button';
-import Offcanvas from 'react-bootstrap/Offcanvas';
+import { useState } from "react";
+import Button from "react-bootstrap/Button";
+import Offcanvas from "react-bootstrap/Offcanvas";
 
 function MenuHamburguer() {
   const [show, setShow] = useState(false);
@@ -11,7 +11,7 @@ function MenuHamburguer() {
   return (
     <>
       <a onClick={handleShow}>
-        <img src='src\assets\hamburger-menu.svg' style={{height: '8vh'}}/>
+        <img src="src\assets\hamburger-menu.svg" style={{ height: "8vh" }} />
       </a>
 
       <Offcanvas show={show} onHide={handleClose}>
@@ -27,4 +27,4 @@ function MenuHamburguer() {
   );
 }
 
-export default MenuHamburguer
+export default MenuHamburguer;

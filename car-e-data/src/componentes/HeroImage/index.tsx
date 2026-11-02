@@ -1,7 +1,5 @@
-import NavBar from "src/componentes/NavBar"
+import NavBar from "src/componentes/NavBar";
 
 const HeroImage = () => {
-    NavBar
-
-    
-}
+  NavBar;
+};
