@@ -2,6 +2,8 @@
 
 Esse documento organiza todas as contribuições realizadas por cada integrante do projeto, em ordem cronológica. Cada contribuição nesse documento deve informar o código hash do commit, mensagem do mesmo e uma explicação básica do que foi realizado. Além do gráfico atualizado do mapa de commits em cada branch.
 
+Alterações no projeto apenas de atualização deste documento e commits do envio da avaliação pelo professor não serão contabilizados nesse documento
+
 Esse projeto deve utilizar a convenção de mensagens de commit *Conventional Commits*, na intenção de deixar as mudanças claras, sem a necessidade de abrir este documento para compreender cada alteração, a todo momento. Sendo necessário sua leitura apenas para maiores especificações e linhas de código alteradas
 
 ## Convenção Conventional Commits
@@ -48,8 +50,10 @@ commit id: "8ae0375"
 commit id: "05d4c02"
 commit id: "e46d1fd"
 commit id: "d6c06d9"
-commit id: "5aa9c0f" tag: "Entrega 1"
+commit id: "5aa9c0f" type: HIGHLIGHT tag: "Entrega 1"
 commit id: "775585c" tag: "Avaliação"
+commit id: "0ffcdfd" 
+commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
 
 ```
 
@@ -57,6 +61,27 @@ commit id: "775585c" tag: "Avaliação"
 ---
 
 ## Commits
+
+
+### `3cf8523` — chore(package.json): correção para recuperação de acordo com critica do professor
+**Autor:** Vitor · **Data:** 01/11/2026
+
+Na nossa avaliação anterior, o professor havia escrito: 
+
+- A estrutura de páginas e componentes está presente e sem arquivos vazios; O car-e-data/README.md, no diretório executável do projeto, permanece com o conteúdo padrão do template do Vite; O projeto não fica de pé ao ser executado; O README e CONTRIBUICOES.md estão presentes; Faltam instruções completas e tipagem estrita.
+
+As alterações feitas seguem as recomendações.
+Foi removido o arquivo README.md do diretório car-e-data/ . Adicionado no README.md do repositório raíz as instruções para execução do projeto. Foi adicionado no arquivo `tsconfig.json` em compilerOptions o modo de tipagem estrita. Além de, após reler o documento do projeto, nos adiantamos e adicionamos o script de formatação, usando prettier. **Raul** após fazer pesquisas na internet de scripts de formatação em projetos, e eu lendo algumas documentações, especialmente do npm no npm DOCS, descobrimos o prettier, inclusive na pesquisa, encontramos discussões sobre o uso do mesmo, então adicionamos o formatador, e os arquivos necessários, sendo `.prettierignore` e `.prettierrc`, arquivos para o formatador ignorar as regras de formatação e um arquivo com regras de formatação além do padrão respectivamente.
+As regras adicionadas foram: 
+```JSON
+{
+  "singleQuote": true, //  Transforma aspas duplas em aspas simples ('hello').
+  "trailingComma": "all", //Adiciona uma vírgula no final do último item de objetos, arrays e também em argumentos de funções
+  "printWidth": 100 //Aumenta o limite de quebra de linha para 100 caracteres
+}
+```
+Além disso, mudamos a ordem do `CONTRIBUICOES.md` para que commits mais novos apareçam mais acima
+
 
 ### `0ffcdfd` — docs(CONTRIBUICOES): detalhando a descrição de cada commit realizado
 **Autor:** Raul · **Data:** 01/11/2026
