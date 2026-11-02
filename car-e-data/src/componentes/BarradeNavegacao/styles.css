@@ -22,14 +22,6 @@
   outline-offset: 4px;
 }
 
-.barra-navegacao__links {
-  display: none;
-  gap: 1.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
 .barra-navegacao__links a {
   color: var(--cor-texto);
   font-size: 1.1rem;

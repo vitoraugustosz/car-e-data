@@ -17,9 +17,9 @@ export const marcas: Marca[] = [
     nome: 'Chevrolet',
     logo: 'src/assets/marcas/chevrolet.png',
     modelos: [
-      { id: 'chevrolet-celta', nome: 'Celta', imagem: 'src/assets/modelos/' },
+      { id: 'chevrolet-meriva', nome: 'Meriva', imagem: 'src/assets/modelos/opel-meriva.png' },
       { id: 'chevrolet-corsa', nome: 'Corsa', imagem: 'src/assets/modelos/opel-corsa.png' },
-      { id: 'chevrolet-onix', nome: 'Onix', imagem: 'src/assets/modelos/' },
+      { id: 'chevrolet-vectra', nome: 'Vectra', imagem: 'src/assets/modelos/opel-vectra.png' },
       { id: 'chevrolet-astra', nome: 'Astra', imagem: 'src/assets/modelos/opel-astra.png' },
     ],
   },
@@ -41,7 +41,7 @@ export const marcas: Marca[] = [
     modelos: [
       { id: 'ford-ka', nome: 'Ka', imagem: 'src/assets/modelos/ford-ka.png' },
       { id: 'ford-fiesta', nome: 'Fiesta', imagem: 'src/assets/modelos/ford-fiesta.png' },
-      { id: 'ford-ecosport', nome: 'EcoSport', imagem: 'src/assets/modelos/ford-ecosport' },
+      { id: 'ford-ecosport', nome: 'EcoSport', imagem: 'src/assets/modelos/ford-ecosport.png' },
     ],
   },
   {

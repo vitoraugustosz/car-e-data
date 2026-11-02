@@ -1,6 +1,6 @@
 import Card from 'react-bootstrap/Card';
+import Ratio from 'react-bootstrap/Ratio';
 import type { Modelo } from '../../types/carro';
-import './styles.css';
 
 interface CardModeloProps {
   modelo: Modelo;
@@ -8,15 +8,21 @@ interface CardModeloProps {
 
 export default function CardModelo({ modelo }: CardModeloProps) {
   return (
-    <Card className="card-modelo">
-      <Card.Img
-        className="card-modelo__imagem"
-        src={modelo.imagem}
-        alt={modelo.nome}
-        loading="lazy"
-      />
-      <Card.Body className="card-modelo__corpo">
-        <Card.Title className="card-modelo__nome">{modelo.nome}</Card.Title>
+    <Card
+      bg="transparent"
+      border="white"
+      className="flex-shrink-0 w-25 rounded-4 overflow-hidden"
+    >
+      <Ratio aspectRatio="4x3">
+        <Card.Img
+          className="object-fit-contain p-2"
+          src={modelo.imagem}
+          alt={modelo.nome}
+          loading="lazy"
+        />
+      </Ratio>
+      <Card.Body className="px-3 pb-3 pt-0">
+        <Card.Title className="m-0 fs-6 text-light">{modelo.nome}</Card.Title>
       </Card.Body>
     </Card>
   );

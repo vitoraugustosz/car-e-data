@@ -1,5 +1,5 @@
 import CardModelo from '../CardModelo';
-import { useScrollHorizontal } from '../../hooks/useScrollHorizontal';
+/*import { useScrollHorizontal } from '../../hooks/useScrollHorizontal';*/
 import type { Marca } from '../../types/carro';
 import './styles.css';
 
@@ -9,7 +9,6 @@ interface CarrosselMarcaProps {
 
 
 function CarrosselMarca({ marca }: CarrosselMarcaProps) {
-  const { ref, rolar } = useScrollHorizontal();
 
   return (
     <section className="carrossel-marca" aria-label={`Modelos ${marca.nome}`}>
@@ -18,12 +17,12 @@ function CarrosselMarca({ marca }: CarrosselMarcaProps) {
         <button
           type="button"
           className="carrossel-marca__seta carrossel-marca__seta--esquerda"
-          onClick={() => rolar('esquerda')}
+          
           aria-label={`Ver modelos anteriores da ${marca.nome}`}
         >
           ‹
         </button>
-        <div className="carrossel-marca__faixa" ref={ref}>
+        <div className="carrossel-marca__faixa">
           {marca.modelos.map((modelo) => (
             <CardModelo key={modelo.id} modelo={modelo} />
           ))}
@@ -31,7 +30,6 @@ function CarrosselMarca({ marca }: CarrosselMarcaProps) {
         <button
           type="button"
           className="carrossel-marca__seta carrossel-marca__seta--direita"
-          onClick={() => rolar('direita')}
           aria-label={`Ver mais modelos da ${marca.nome}`}
         >
           ›
