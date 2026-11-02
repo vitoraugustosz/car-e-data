@@ -1,0 +1,10 @@
+.home {
+  padding: 2.5rem 0 4rem;
+}
+
+.home__titulo {
+  margin: 0 0 2rem;
+  padding: 0 var(--espaco-lateral);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+}

@@ -1,0 +1,47 @@
+.hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(320px, 56vh, 560px);
+  background-color: var(--cor-fundo);
+  background-position: center;
+  background-size: cover;
+  text-align: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2) 55%, rgba(0, 0, 0, 0.85));
+}
+
+.hero__conteudo {
+  position: relative;
+  padding: 0 1rem;
+}
+
+.hero__titulo {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2.5rem, 9vw, 5.5rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.hero__barra {
+  display: inline-block;
+  width: 2px;
+  height: 1.5em;
+  margin: 0 0.12em;
+  background: currentColor;
+  transform: skewX(-20deg);
+  vertical-align: middle;
+}
+
+.hero__subtitulo {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.1rem, 2.6vw, 1.9rem);
+  font-weight: 300;
+}

@@ -1,0 +1,13 @@
+:root {
+  --cor-fundo: #000;
+  --cor-texto: #fff;
+  --espaco-lateral: clamp(1rem, 3vw, 2rem);
+  --fonte-titulo: 'Playfair Display', 'Didot', 'Bodoni MT', Georgia, serif;
+}
+
+body {
+  margin: 0;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}

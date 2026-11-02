@@ -1,30 +1,27 @@
-import { useState } from "react";
-import Button from "react-bootstrap/Button";
-import Offcanvas from "react-bootstrap/Offcanvas";
+import Nav from 'react-bootstrap/Nav';
+import Offcanvas from 'react-bootstrap/Offcanvas';
+import { itensMenu } from '../../data/menu';
 
-function MenuHamburguer() {
-  const [show, setShow] = useState(false);
-
-  const handleClose = () => setShow(false);
-  const handleShow = () => setShow(true);
-
-  return (
-    <>
-      <a onClick={handleShow}>
-        <img src="src\assets\hamburger-menu.svg" style={{ height: "8vh" }} />
-      </a>
-
-      <Offcanvas show={show} onHide={handleClose}>
-        <Offcanvas.Header closeButton>
-          <Offcanvas.Title>Offcanvas</Offcanvas.Title>
-        </Offcanvas.Header>
-        <Offcanvas.Body>
-          Some text as placeholder. In real life you can have the elements you
-          have chosen. Like, text, images, lists, etc.
-        </Offcanvas.Body>
-      </Offcanvas>
-    </>
-  );
+interface OffCanvaProps {
+  aberto: boolean;
+  aoFechar: () => void;
 }
 
-export default MenuHamburguer;
+export default function OffCanva({ aberto, aoFechar }: OffCanvaProps) {
+  return (
+    <Offcanvas show={aberto} onHide={aoFechar} placement="start">
+      <Offcanvas.Header closeButton>
+        <Offcanvas.Title>Car&Data</Offcanvas.Title>
+      </Offcanvas.Header>
+      <Offcanvas.Body>
+        <Nav className="flex-column">
+          {itensMenu.map((item) => (
+            <Nav.Link key={item.caminho} href={item.caminho}>
+              {item.rotulo}
+            </Nav.Link>
+          ))}
+        </Nav>
+      </Offcanvas.Body>
+    </Offcanvas>
+  );
+}
