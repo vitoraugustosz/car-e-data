@@ -6,13 +6,14 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Vitor Augusto da Silva e Raul Teodoro  
 **Repositório:** `fe2-2026-2-projeto-equipe-7`  
 **Projeto:** Car&Data  
-**Nota provisória:** 8,5
+**Nota provisória:** 6,5
 
 | etapa         | commit    | data       | entrega    | peso |                   nota |
 | ------------- | --------- | ---------- | ---------- | ---: | ---------------------: |
 | proposta      | `efcba64` | 14/10/2026 | 17/10/2026 |    — | parcialmente corrigida |
 | entrega 1     | `5aa9c0f` | 25/10/2026 | 26/10/2026 |  7,5 |                    6,5 |
 | recuperação 1 | `3bb6aee` | 01/11/2026 | 01/11/2026 |  7,5 |                    8,5 |
+| entrega 2     | `aef25d1` | 01/11/2026 | 01/11/2026 |  7,5 |                    4,5 |
 
 ## Proposta
 
@@ -84,3 +85,40 @@ Avaliação do projeto da disciplina Programação Frontend II.
 | documentação do planejamento no README      |              2,5 |            2,5 |
 | configuração mínima e organização da equipe |              1,0 |            1,0 |
 | **Total**                                   |         **10,0** |        **8,5** |
+
+## Entrega 2
+
+**Prazo da entrega:** 01/11/2026  
+**Data da entrega:** 01/11/2026  
+**Commit avaliado:** `aef25d1`  
+**Nota:** 4,5
+
+### Rubrica aplicada
+
+| critério                                  | pontos possíveis | pontos obtidos |
+| ----------------------------------------- | ---------------: | -------------: |
+| telas principais previstas na proposta    |              4,0 |            0,5 |
+| navegação entre as telas                  |              1,5 |            1,5 |
+| componentização da interface              |              1,5 |            1,0 |
+| estilo com biblioteca e responsividade    |              1,5 |            0,5 |
+| README e `CONTRIBUICOES.md`               |              1,5 |            1,0 |
+| **Total**                                 |         **10,0** |        **4,5** |
+
+### Requisitos da etapa
+
+- A aplicação não abre no commit avaliado: `CarrosselMarca` importa `hooks/useScrollHorizontal`, arquivo que não está no repositório.
+- Há componentes de navegação, destaque e carrossel, mas eles não puderam ser avaliados em execução.
+- O README não informa as funcionalidades implementadas.
+
+### Pontos a corrigir
+
+- Antes de entregar, confira com `git status` se todos os arquivos foram versionados; o hook que impediu a aplicação de abrir ficou de fora do commit avaliado.
+- Cuide com a componentização:
+  - `Menu` duplica a função de `OffCanva` e não é usado; remova-o.
+  - `Comparativo` é exportado dentro de um objeto (`export default { Comparativo }`), o que impede seu uso como componente; exporte a função diretamente.
+  - `HeroImage` fixa o nome do projeto no título; receba-o por prop.
+  - As duas setas de `CarrosselMarca` mudam apenas a direção, o rótulo e o símbolo; extraia um componente de seta.
+- Cuide com as boas práticas:
+  - `data/marcas.ts` e `Home` usam caminhos como `src/assets/...`, que não funcionam na versão de produção; importe as imagens ou use a pasta `public`.
+  - Parte dos modelos aponta apenas para a pasta `src/assets/modelos/`, sem uma imagem, e `ford-ecosport` não tem extensão.
+  - `index.html` carrega `react-bootstrap@next` por CDN, o que gera erro no console; o pacote já está instalado, então remova o script.
