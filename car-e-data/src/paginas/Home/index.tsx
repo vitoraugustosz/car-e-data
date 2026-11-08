@@ -6,7 +6,7 @@ import { marcas } from '../../data/marcas';
 export default function Home() {
   return (
     <>
-      <HeroImage imagem="/src/assets/image-hero.webp" subtitulo="Catálogo de carros brasileiros">
+      <HeroImage imagem="/image-hero.webp" subtitulo="Catálogo de carros brasileiros">
         <BarradeNavegacao />
       </HeroImage>
       <main className="home">
