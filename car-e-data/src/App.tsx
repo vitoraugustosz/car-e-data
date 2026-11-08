@@ -1,23 +1,33 @@
 import Comparativo from './pages/Comparativo';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
-import { BrowserRouter, Route, Routes } from 'react-router'
+import { BrowserRouter, Route, Outlet, Routes } from 'react-router'
 import BarradeNavegacao from './components/BarradeNavegacao';
 import Lista from './pages/Lista';
 
 
-export default function App() {
+function LayoutComBarra() {
   return (
-    <div className='container'>
+    <>
+      <BarradeNavegacao />
+      <Outlet />
+    </>
+  );
+}
+
+ function App() {
+  return (
       <BrowserRouter>
-      <BarradeNavegacao/>
         <Routes>
           <Route path='/' element={<Home/>}/>
-          <Route path='/comparativo' element={<Comparativo/>}/>
-          <Route path='/listas' element={<Lista/>}/>
-          <Route path='*' element={<NotFound/>}/>
+
+          <Route element={<LayoutComBarra />}>
+            <Route path='/comparativo' element={<Comparativo/>}/>
+            <Route path='/listas' element={<Lista/>}/>
+            <Route path='*' element={<NotFound/>}/>
+          </Route>
         </Routes>
       </BrowserRouter>
-    </div>
   )
 }
+export default App
