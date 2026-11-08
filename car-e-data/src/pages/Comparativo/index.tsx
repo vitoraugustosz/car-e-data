@@ -13,7 +13,6 @@ function Comparativo() {
 
     return (
         <>
-        <BarradeNavegacao/>
          <Container as="main" className="min-vh-100 d-flex align-items-center pt-5 pb-4">
         <Row className="w-100 mt-4 g-4 justify-content-center">
           {titulosDasAreas.map((titulo) => (

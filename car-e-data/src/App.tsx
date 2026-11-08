@@ -4,12 +4,13 @@ import NotFound from './pages/NotFound';
 import { BrowserRouter, Route, Outlet, Routes } from 'react-router'
 import BarradeNavegacao from './components/BarradeNavegacao';
 import Lista from './pages/Lista';
+import NavComLogo from './components/NavComLogo';
 
 
 function LayoutComBarra() {
   return (
     <>
-      <BarradeNavegacao />
+      <NavComLogo />
       <Outlet />
     </>
   );
