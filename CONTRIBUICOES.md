@@ -39,12 +39,9 @@ commit id: "efcba64"
 commit id: "e6e8b20"
 commit id: "5088051"
 commit id: "8a855b6"
-branch paralelo
-checkout paralelo
 commit id: "9e5f558"
-checkout main
 commit id: "4e32ecf"
-merge paralelo id: "c34b48b"
+commit id: "c34b48b"
 commit id: "945d889"
 commit id: "8ae0375"
 commit id: "05d4c02"
@@ -57,17 +54,20 @@ commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
 commit id: "8a893f4" 
 commit id: "aef25d1" 
 commit id: "a6ca7da"
-commit id: "b14f493" type HIGHLIGHT tag: "Entrega 2"
+commit id: "b14f493" type: HIGHLIGHT tag: "Entrega 2"
 commit id: "89663bb" tag: "Avaliação"
 commit id: "e621659" tag: "Avaliação"
 commit id: "8cb1d26"
 commit id: "4ae64ec"
 commit id: "cb9924c"
 commit id: "d1a410b"
+branch feat/Routes
 checkout feat/Routes
 commit id: "590cdb7"
 commit id: "d7088b5"
 commit id: "65580e9"
+checkout main
+merge feat/Routes id: "d806f03"
 
 ```
 
@@ -75,6 +75,11 @@ commit id: "65580e9"
 ---
 
 ## Commits
+
+### `d806f03` — chore: merge branch feat/Routes na main
+**Autor:** Vitor · **Data:** 09/11/2026
+Atualizado CONTRIBUICOES com minhas alterações e trazendo mudanças para a main
+
 ### `65580e9` — fix(App): Correção de nav duplo na página home
 **Autor:** Vitor · **Data:** 09/11/2026
 Percebi que não havia como voltar ao home pelo nav. Então criei uma logo em .svg e adicionei no nav, em um nav próprio que só seria utilizado nas páginas que não seriam a home. Apertando na logo, ele retorna a home
