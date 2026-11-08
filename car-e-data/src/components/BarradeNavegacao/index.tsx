@@ -3,11 +3,16 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import Offcanvas from 'react-bootstrap/Offcanvas';
 import { itensMenu } from '../../data/menu';
+import { Link } from 'react-router';
 
 const links = itensMenu.map((item) => (
+   <Link to={item.caminho}>
   <Nav.Link key={item.caminho} href={item.caminho}>
+   
     {item.rotulo}
+    
   </Nav.Link>
+  </Link>
 ));
 
 function BarradeNavegacao() {

@@ -2,8 +2,8 @@ import Card from 'react-bootstrap/Card';
 import Col from 'react-bootstrap/Col';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
-import BarradeNavegacao from '../../componentes/BarradeNavegacao';
-import SeletorModelos from '../../componentes/SeletorModelos';
+import BarradeNavegacao from '../../components/BarradeNavegacao';
+import SeletorModelos from '../../components/SeletorModelos';
 import { marcas } from '../../data/marcas';
 
 const titulosDasAreas: string[] = ['Primeiro carro', 'Segundo carro'];

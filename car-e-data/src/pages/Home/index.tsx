@@ -1,6 +1,6 @@
-import BarradeNavegacao from '../../componentes/BarradeNavegacao';
-import CarrosselMarca from '../../componentes/CarrosselMarca';
-import HeroImage from '../../componentes/HeroImage';
+import BarradeNavegacao from '../../components/BarradeNavegacao';
+import CarrosselMarca from '../../components/CarrosselMarca';
+import HeroImage from '../../components/HeroImage';
 import { marcas } from '../../data/marcas';
 
 export default function Home() {
