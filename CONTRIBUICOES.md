@@ -63,7 +63,11 @@ commit id: "e621659" tag: "Avaliação"
 commit id: "8cb1d26"
 commit id: "4ae64ec"
 commit id: "cb9924c"
-
+commit id: "d1a410b"
+checkout feat/Routes
+commit id: "590cdb7"
+commit id: "d7088b5"
+commit id: "65580e9"
 
 ```
 
@@ -71,6 +75,23 @@ commit id: "cb9924c"
 ---
 
 ## Commits
+### `65580e9` — fix(App): Correção de nav duplo na página home
+**Autor:** Vitor · **Data:** 09/11/2026
+Percebi que não havia como voltar ao home pelo nav. Então criei uma logo em .svg e adicionei no nav, em um nav próprio que só seria utilizado nas páginas que não seriam a home. Apertando na logo, ele retorna a home
+
+### `d7088b5` — fix(App): Correção de nav duplo na página home
+**Autor:** Vitor · **Data:** 09/11/2026
+A página da Home já tem uma Barra de Navegação própria dentro do hero, por questões estéticas. Para não mexer nisso, criamos uma função que retorna a própria barra, e importamos Outlet do react-router, para poder aninhar rotas retornando esta função.
+
+### `590cdb7` — feat: criado route base entre páginas no projeto
+**Autor:** Vitor · **Data:** 09/11/2026
+Com base na última aula do professor, importamos o React Router, e usamos para que fosse possível navegar entre páginas pela barra de navegação, alterando os paths no componente da Barra de Navegação, e usando o routes no App.tsx
+
+
+### `d1a410b` — doc(CONTRIBUICOES) atualização
+**Autor:** Vitor · **Data:** 09/11/2026
+Atualização do CONTRIBUICOES dos commits atrasados, além de mudança do nome das pastas src/paginas e src/componentes, para src/pages e src/components respectivamente, para que extensões do vscode possam identificar as páginas e facilitar a visualização da árvore de diretórios
+
 ### `cb9924c` — feat(useScrollHorizontal): funcionalidade do scroll horizontal para carroséis
 **Autor:** Raul · **Data:** 08/11/2026
 Desenvolvi a funcionalidade userSCrollHorizontal, que foi explicitada no texto do commit `8a893f4`, desenvolvemos o home esperando essa funcionalidade sem de fato desenvolvê-la. Está funcional, e aplicada na página home, mantendo os ícones de avanço
