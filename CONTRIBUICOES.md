@@ -54,6 +54,16 @@ commit id: "5aa9c0f" type: HIGHLIGHT tag: "Entrega 1"
 commit id: "775585c" tag: "Avaliação"
 commit id: "0ffcdfd" 
 commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
+commit id: "8a893f4" 
+commit id: "aef25d1" 
+commit id: "a6ca7da"
+commit id: "b14f493" type HIGHLIGHT tag: "Entrega 2"
+commit id: "89663bb" tag: "Avaliação"
+commit id: "e621659" tag: "Avaliação"
+commit id: "8cb1d26"
+commit id: "4ae64ec"
+commit id: "cb9924c"
+
 
 ```
 
@@ -61,7 +71,55 @@ commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
 ---
 
 ## Commits
+### `cb9924c` — feat(useScrollHorizontal): funcionalidade do scroll horizontal para carroséis
+**Autor:** Raul · **Data:** 08/11/2026
+Desenvolvi a funcionalidade userSCrollHorizontal, que foi explicitada no texto do commit `8a893f4`, desenvolvemos o home esperando essa funcionalidade sem de fato desenvolvê-la. Está funcional, e aplicada na página home, mantendo os ícones de avanço
 
+### `4ae64ec` — chore: move imagens de src/assets para /public
+**Autor:** Raul · **Data:** 08/11/2026
+Corrigido o caminho das imagens para condizer com as boas práticas, como dito pelo professor na avaliação:
+> *data/marcas.ts e Home usam caminhos como src/assets/..., que não funcionam na versão de produção; importe as imagens ou use a pasta public.*
+Problemas como
+> *Parte dos modelos aponta apenas para a pasta src/assets/modelos/, sem uma imagem, e ford-ecosport não tem extensão.*
+> *index.html carrega react-bootstrap@next por CDN, o que gera erro no console; o pacote já está instalado, então remova o script.*
+
+Já foram corrigidos anteriormente pelo *Vitor* nos commits atrasados
+
+### `8cb1d26` — doc(README): atualização README, escopo e funcionalidades
+**Autor:** Raul · **Data:** 08/11/2026
+Modificado o README para condizer com a realidade do desenvolvimento. De acordo com o comentado pelo professor em aula, espera-se uma diminuição do escopo, o que foi feito. A comparação com base em um perfil do usuário (distância entre casa e trabalho, idade, solteiro, etc) pelo prazo de entrega e tempo disponível não pdoerá ser aplicada. Além de especificada questões problemáticas no projeto, como explicitar funcionalidades (Avaliação do professor dizia: *O README não informa as funcionalidades implementadas.*) e deixar clara nossas limitações
+
+### `b14f493` — feat(comparativo): criação da pagina nova
+**Autor:** Vitor · **Data:** 02/11/2026
+foi criado o elemento de formulário SeletorModelos, que será usado para selecionar o modelo na página de comparar modelos. No momento ele aceita diferentes versões de um mesmo modelo. Não sabemos se essa funcionalidade vai de fato entrar na versão final. Foi usado os padrões od react-bootstrap como base para desenvolvimento
+Esse componente foi criado para a página que foi também criada. Basicamente uma tela que recebe este componente, que deve retornar o card do modelo selecionado, para compará-los. Por depender de muita lógica, essa parte foi deixada para a próxima entrega que foca em lógica
+
+### `a6ca7da` — refactor: melhor entendimento do bootstrap e substituição dos styles.css
+**Autor:** Vitor · **Data:** 02/11/2026
+Como dito no commit `8a893f4`, a ideia seria que os arquivos `styles.css` todos fossem substituídos pelo uso adequado do bootstrap. Foi feito isso com a BarradeNavegacao, CardModelos e Home.
+Adicionado novos modelos, como a Meriva e Vectra na chevrolet, já que não conseguimos achar fotos de Celtas e Agile e Onix.
+
+
+
+### `aef25d1` — fix: caminho absoluto das imagens dos modelos
+**Autor:** Vitor · **Data:** 02/11/2026
+
+Encontramos o site [carsized.com](https://www.carsized.com/en/), site usado para comparar o tamanho de carros, do qual possui um grande acervo de modelos de veículos de diferentes anos e carrocerias, com uma padronização de fotos das laterais, dianteira e traseira. Com isso, conseguimos uma boa quantidade de imagens para o projeto. Com limitações de modelos nacionais como Palio (e a maioria absoluta dos modelos FIAT pós 90's), chevrolet pós Opel e gol, por exemplo.
+Além disso, foi corrigido no arquivo data/marcas.ts o caminho relativo do acesso a pasta assets. E foi organizado em pastas as imagens dos modelos propriamente ditos, e logos das marcas de fabricantes. Além de refatoração do código de alguns componentes, para facilitar a leitura (ao revisar depois de ter concluído, havia fica confuso, então simplifiquei)
+
+
+### `8a893f4` — feat: base estética da página home
+**Autor:** Vitor · **Data:** 02/11/2026
+
+Foram desenvolvidos os componentes estéticos principais da página Home, como o HeroImage, hero de uma imagem principal (no caso, dois Mareas, sedan padrão e Marea Weekend), além de, por problemas do desenvolvimento da lógica, para que pudéssemos analisar a página e testar a lógica da captura dos dados criar em `src/data/marcas.ts`, criamos páginas de estilos separadas para depois adaptá-la para Bootstrap. Seria mais fácil entender o que de fato queríamos, para aí sim, saber o que procurar na documentação do bootstrap depois.
+A NavBar foi adaptada, deixando de ser uma cópia da padrão do bootstrap. Além de criado um Menu Hamburguer com svg, sem necessariamente trazer imagens, que estavam causando muitos problemas pela posição e tamanho.
+Além de criarmos a estrutura das páginas apresentáveis em um arquivo separado na pasta de dados, para que não fosse necessário, futuramente, se decidirmos criar uma página dedicada de usuário, ou só um offcanva, mudar essa estrutura em vários lugares
+OffCanva foi criado dentro de NavBar, podendo se tornar futuramente um componente próprio
+Os cards dos modelos de carros também foram criados, sendo modulares, pegando as informações diretamente dos dados do projeto, sem necessariamente passar dados individualmente no arquivo da página. Mas trabalhando com a array e facilitando a manutenção futura com a chegada da API
+
+> Problema que as imagens ainda não apareciam, e tínhamos poucas imagens no padrão que desejávamos, da lateral dos carros
+
+> Trabalhamos na home esperando uma funcionalidade de *scrollar* os carrosseis, antes mesmo de desenvolvê-la, mas trabalhamos já esperando seus props, para que pudessemos desenvolvê-la já sabendo seus argumetos/props e retornos
 
 ### `3cf8523` — chore(package.json): correção para recuperação de acordo com critica do professor
 **Autor:** Vitor · **Data:** 01/11/2026
