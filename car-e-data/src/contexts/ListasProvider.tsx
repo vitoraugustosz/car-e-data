@@ -1,10 +1,10 @@
-import type { ReactNode } from 'react';
+/*import type { ReactNode } from 'react';*/
 
-interface ListasProviderProps {
+/*interface ListasProviderProps {
   children: ReactNode;
-}
+}*/
 
-export default function ListasProvider({ children }: ListasProviderProps) {
+export default function ListasProvider() {
   /*a desenvolver*/ 
   return 
 }
