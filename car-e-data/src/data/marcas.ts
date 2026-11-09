@@ -7,7 +7,18 @@ export const marcas: Marca[] = [
     logo: '/marcas/fiat.png',
     modelos: [
       { id: 'fiat-palio', nome: 'Palio', imagem: '/modelos/' },
-      { id: 'fiat-uno', nome: 'Uno', imagem: '/modelos/fiat-uno.png' },
+      {
+        id: 'fiat-uno',
+        nome: 'Uno',
+        imagem: '/modelos/fiat-uno.png',
+        imagemHero: '/hero/fiat-uno.avif',
+        historia:
+          'O Uno chegou ao Brasil em 1984, a partir de um projeto de Giorgetto Giugiaro lançado na Itália no ano anterior. Compacto, espaçoso para o tamanho e econômico, virou um dos carros mais marcantes da Fiat no país. Em 1990 ganhou a versão Mille, com motor 1.0, que se beneficiou da redução de impostos para carros populares na década seguinte. A primeira geração saiu de linha em 2013, depois de três décadas nas ruas.',
+        ficha: {
+          anoProducao: '1984–2013 (primeira geração no Brasil)',
+          carroceria: 'Hatchback',
+        },
+      },
       { id: 'fiat-marea', nome: 'Marea', imagem: '/modelos/fiat-marea.png' },
       { id: 'fiat-strada', nome: 'Strada', imagem: '/modelos/' },
     ],
@@ -28,8 +39,20 @@ export const marcas: Marca[] = [
     nome: 'Volkswagen',
     logo: '/marcas/volkswagen.png',
     modelos: [
-      { id: 'volkswagen-gol', nome: 'Gol G2', imagem: '/modelos/gol-g2.webp' },
-      { id: 'volkswagen-fusca', nome: 'Fusca', imagem: '/modelos/volkswagen-beetle.png' },
+      { id: 'volkswagen-gol', nome: 'Gol G2', imagem: '/modelos/gol-g2.png' },
+      {
+        id: 'volkswagen-fusca',
+        nome: 'Fusca',
+        imagem: '/modelos/volkswagen-beetle.png',
+        imagemHero: '/hero/volkswagen-fusca.webp',
+        historia:
+          'A produção do Fusca no Brasil começou em 1959, em São Bernardo do Campo (SP), com nacionalização progressiva das peças. Simples de consertar e resistente, tornou-se um dos carros mais vendidos do país por décadas. A fabricação foi encerrada em 1986 e o modelo voltou em 1993, por incentivo do governo federal, sendo produzido até 1996.',
+        ficha: {
+          anoProducao: '1959–1986 e 1993–1996',
+          motorizacao: 'Boxer de 4 cilindros, refrigerado a ar',
+          carroceria: 'Sedã de 2 portas',
+        },
+      },
       { id: 'volkswagen-fox', nome: 'Fox', imagem: '/modelos/volkswagen-fox.png' },
       { id: 'volkswagen-polo', nome: 'Polo', imagem: '/modelos/volkswagen-polo.png' },
     ],
