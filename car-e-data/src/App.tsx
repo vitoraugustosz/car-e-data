@@ -20,8 +20,9 @@ function LayoutComBarra() {
 
  function App() {
   return (
-      <ListasProvider>
+     
       <BrowserRouter>
+       {/*<ListasProvider> precisamos usar localStorage aqui*/}
         <Routes>
           <Route path='/' element={<Home/>}/>
 
@@ -34,7 +35,6 @@ function LayoutComBarra() {
           </Route>
         </Routes>
       </BrowserRouter>
-      </ListasProvider>
   )
 }
 export default App
