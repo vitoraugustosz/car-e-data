@@ -68,6 +68,22 @@ commit id: "d7088b5"
 commit id: "65580e9"
 checkout main
 merge feat/Routes id: "d806f03"
+commit id: "0f4b891"
+commit id: "e85dc76"
+commit id: "3e10b12"
+commit id: "7452a76"
+branch Listas
+checkout Listas
+commit id: "3925c9c"
+commit id: "e839b88"
+commit id: "1d5dfdc"
+commit id: "9d89bd9"
+commit id: "1bd9797"
+commit id: "a09f8b7"
+commit id: "9bfdaf5"
+commit id: "e1d4839"
+checkout main
+merge Listas id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec entrega 2"
 
 ```
 
@@ -75,6 +91,60 @@ merge feat/Routes id: "d806f03"
 ---
 
 ## Commits
+
+> **Nota sobre os commits de Raul em 08/11/2026 (`3925c9c` a `b56d7ea`):** estes nove commits foram registrados em sequência, com poucos minutos de intervalo entre eles. O intervalo curto reflete o momento em que as alterações foram organizadas e registradas no Git, por funcionalidade, e não o tempo gasto no desenvolvimento, que foi anterior aos commits. Raul havia achado que tinha dado commits mas se esqueceu. 
+
+### `b56d7ea` — merge Listas
+**Autor:** Raul · **Data:** 08/11/2026
+Merge da branch `Listas` na `main`, trazendo para a branch principal os commits da funcionalidade de listas e favoritos.
+
+### `e1d4839` — feat(listas): implementa páginas Minhas listas e Lista
+**Autor:** Raul · **Data:** 08/11/2026
+Criadas as páginas `MinhasListas` (visão geral das listas do usuário, com formulário para criar uma nova) e `Lista` (cards dos modelos de uma lista, mostrados em ordem pela nota geral, da maior para a menor, com os modelos sem nota ao final). A página `Lista` também permite remover um modelo da lista.
+
+### `9bfdaf5` — feat(listas): adiciona componentes da página de lista
+**Autor:** Raul · **Data:** 08/11/2026
+Criados os componentes usados pela página de lista: `ListaDeListas` (lista de listas com a quantidade de modelos de cada uma), `CardModeloLista` (card do modelo com posição, nota e botão de remover), `ModalConfirmarExclusao` (confirmação antes de excluir) e `CabecalhoLista` (nome da lista, renomear e excluir).
+
+### `a09f8b7` — refactor(CardModelo): aceita className e ações extras
+**Autor:** Raul · **Data:** 08/11/2026
+O `CardModelo` passou a receber as props opcionais `className` e `acoes`, para ser reaproveitado fora do carrossel. A largura do card no carrossel (`w-25`) foi movida para o `CarrosselMarca`, que agora a informa por `className`.
+
+### `1bd9797` — feat(favoritos): adiciona botão e modal para salvar modelo em listas
+**Autor:** Raul · **Data:** 08/11/2026
+Criados o `BotaoFavoritar` e o `ModalListas`. O modal mostra as listas do usuário com caixas de seleção para adicionar ou remover o modelo, e permite criar uma lista nova já com o modelo dentro. O botão muda para "Salvo" quando o modelo está em alguma lista.
+
+### `9d89bd9` — feat(listas): adiciona formulários de nome de lista
+**Autor:** Raul · **Data:** 08/11/2026
+Criados o `FormNomeLista`, formulário genérico para informar o nome de uma lista, com mensagem de erro no próprio campo, e o `FormNovaLista`, que o usa para criar listas. O mesmo formulário é reaproveitado para renomear.
+
+### `1d5dfdc` — feat(listas): adiciona contexto de listas com persistência no localStorage
+**Autor:** Raul · **Data:** 08/11/2026
+Criados o hook `useLocalStorage`, o contexto de listas (`ListasContexto` e `ListasProvider`) e o hook `useListas`. O contexto oferece criar, renomear e remover listas e adicionar ou tirar um modelo de uma lista. As listas ficam salvas no `localStorage` e permanecem após recarregar a página. Na primeira visita existe uma lista "Favoritos".
+
+### `e839b88` — feat(listas): adiciona tipos e regras de listas
+**Autor:** Raul · **Data:** 08/11/2026
+Criados o tipo `ListaModelos` e as funções puras de `utils/listas.ts`: validação do nome (vazio, repetido ou com mais de 40 caracteres), adicionar ou tirar um modelo de uma lista, contagem e validação dos dados lidos do `localStorage`. Também criado `utils/armazenamento.ts`, com a leitura e a gravação seguras no `localStorage`.
+
+### `3925c9c` — feat: listas. Base inicial
+**Autor:** Raul · **Data:** 08/11/2026
+Primeiro commit da funcionalidade de listas e favoritos, com a base sobre a qual os commits seguintes foram construídos.
+
+### `7452a76` — fix(ModeloInfo): adicionada imagens da fiat e volkswagen, atualizado dados e app
+**Autor:** Vitor · **Data:** 08/11/2026
+Adicionadas as imagens de destaque (hero) dos modelos da Fiat e da Volkswagen, atualizados os dados em `data/marcas.ts` e ajustado o `App.tsx` para a rota da página do modelo.
+
+### `3e10b12` — fix(cardModelo): carmodelo clicavel para abrir tela do modelo
+**Autor:** Vitor · **Data:** 08/11/2026
+O `CardModelo` passou a ser clicável. Ao clicar no card, o usuário é levado para a página do modelo escolhido.
+
+### `e85dc76` — fix(type/carro): alteração para receber imagemHero
+**Autor:** Vitor · **Data:** 08/11/2026
+Alterado o tipo `Modelo` em `types/carro.ts` para receber a imagem de destaque (`imagemHero`) de cada modelo, além de outros dados usados pela página do modelo.
+
+### `0f4b891` — feat(ModeloInfo): página adaptável para cada modelo de carro
+**Autor:** Vitor · **Data:** 08/11/2026
+Criada a página do modelo, que se adapta a cada carro: imagem de destaque com o nome do modelo, nota geral, texto com a história e ficha técnica. O `HeroImage` passou a aceitar um título próprio, em vez de mostrar apenas o nome do projeto.
 
 ### `d806f03` — chore: merge branch feat/Routes na main
 **Autor:** Vitor · **Data:** 09/11/2026
