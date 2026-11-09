@@ -1,5 +1,6 @@
 import Card from 'react-bootstrap/Card';
 import Ratio from 'react-bootstrap/Ratio';
+import { Link } from 'react-router';
 import type { Modelo } from '../../types/carro';
 
 interface CardModeloProps {
@@ -22,7 +23,14 @@ export default function CardModelo({ modelo }: CardModeloProps) {
         />
       </Ratio>
       <Card.Body className="px-3 pb-3 pt-0">
-        <Card.Title className="m-0 fs-6 text-light">{modelo.nome}</Card.Title>
+        <Card.Title className="m-0 fs-6">
+          <Link
+            to={`/modelo/${modelo.id}`}
+            className="stretched-link text-light text-decoration-none"
+          >
+            {modelo.nome}
+          </Link>
+        </Card.Title>
       </Card.Body>
     </Card>
   );
