@@ -17,7 +17,7 @@ function ModeloInfo() {
     if (!encontrado) return <NotFound />;
 
     const { marca, modelo } = encontrado;
-    const imagem_hero_padrao = `/hero/padra/${marca.nome}.webp`;
+    const imagem_hero_padrao = `/hero/padrao/${marca.nome}.webp`; //foto do emblema da marca se não tiver do modelo
     return (
     <>
       <HeroImage

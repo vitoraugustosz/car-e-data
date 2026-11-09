@@ -1,12 +1,15 @@
 import type { Marca } from '../types/carro';
 
+
+/* OS DADOS ESTÃO ESCRITOS DESTA MANEIRA UNICAMENTE POR QUE AINDA NÃO APLICAMOS A API */
+
 export const marcas: Marca[] = [
   {
     id: 'fiat',
     nome: 'Fiat',
     logo: '/marcas/fiat.png',
     modelos: [
-      { id: 'fiat-palio', nome: 'Palio', imagem: '/modelos/' },
+      { id: 'fiat-palio', nome: 'Palio', imagem: '/modelos/Palio.png' },
       {
         id: 'fiat-uno',
         nome: 'Uno',

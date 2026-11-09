@@ -5,6 +5,7 @@ import { BrowserRouter, Route, Outlet, Routes } from 'react-router'
 import BarradeNavegacao from './components/BarradeNavegacao';
 import Lista from './pages/Lista';
 import NavComLogo from './components/NavComLogo';
+import ModeloInfo from './pages/ModeloInfo';
 
 
 function LayoutComBarra() {
@@ -18,17 +19,20 @@ function LayoutComBarra() {
 
  function App() {
   return (
+          
       <BrowserRouter>
         <Routes>
           <Route path='/' element={<Home/>}/>
 
           <Route element={<LayoutComBarra />}>
+            <Route path='/modelo/:modeloId' element={<ModeloInfo/>}/>
             <Route path='/comparativo' element={<Comparativo/>}/>
-            <Route path='/listas' element={<Lista/>}/>
+            <Route path='/listas/:listaId' element={<Lista/>}/>
             <Route path='*' element={<NotFound/>}/>
           </Route>
         </Routes>
       </BrowserRouter>
+      
   )
 }
 export default App
