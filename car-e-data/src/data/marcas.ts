@@ -40,7 +40,7 @@ export const marcas: Marca[] = [
   {
     id: 'volkswagen',
     nome: 'Volkswagen',
-    logo: '/marcas/volkswagen.png',
+    logo: '/marcas/Volkswagen.webp',
     modelos: [
       { id: 'volkswagen-gol', nome: 'Gol G2', imagem: '/modelos/gol-g2.png' },
       {
@@ -63,7 +63,7 @@ export const marcas: Marca[] = [
   {
     id: 'ford',
     nome: 'Ford',
-    logo: '/marcas/ford.png',
+    logo: '/marcas/ford.webp',
     modelos: [
       { id: 'ford-ka', nome: 'Ka', imagem: '/modelos/ford-ka.png' },
       { id: 'ford-fiesta', nome: 'Fiesta', imagem: '/modelos/ford-fiesta.png' },
@@ -73,11 +73,22 @@ export const marcas: Marca[] = [
   {
     id: 'renault',
     nome: 'Renault',
-    logo: '/marcas/renault.png',
+    logo: '/marcas/Renault.png',
     modelos: [
       {id: 'renault-megane', nome: 'Mégane', imagem: '/modelos/renault-megane.png'},
       {id: 'renault-sandero', nome: 'Sandero', imagem: '/modelos/renault-sandero.png'},
       {id: 'renault-clio', nome: 'Clio', imagem: '/modelos/renault-clio.png'},
+    ]
+  },
+  {
+    id: 'peugeot',
+    nome: 'Peugeot',
+    logo: '/marcas/Peugeot.jpg',
+    modelos: [
+      {id: 'peugeot-206', nome: '206', imagem: '/modelos/peugeot-206.png'},
+      {id: 'peugeot-307', nome: '307', imagem: '/modelos/peugeot-307.png'},
+      {id: 'peugeot-207', nome: '207', imagem: '/modelos/peugeot-207.png'},
+      {id: 'peugeot-106', nome: '106', imagem: '/modelos/peugeot-106.png'},
     ]
   },
 ];
