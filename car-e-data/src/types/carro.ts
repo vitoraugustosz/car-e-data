@@ -3,10 +3,24 @@ export interface Versao {
   nome: string;
 }
 
+export interface FichaTecnica {
+  anoProducao?: string;
+  motorizacao?: string;
+  potencia?: string;
+  torque?: string;
+  carroceria?: string;
+  portaMalas?: string;
+  precoReferencia?: string;
+}
+
 export interface Modelo {
   id: string;
   nome: string;
   imagem: string;
+  imagemHero?: string;
+  notaGeral?: number;
+  historia?: string;
+  ficha?: FichaTecnica;
   versoes?: Versao[];
 }
 
