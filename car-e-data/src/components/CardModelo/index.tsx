@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import Card from 'react-bootstrap/Card';
 import Ratio from 'react-bootstrap/Ratio';
 import { Link } from 'react-router';
@@ -5,14 +6,16 @@ import type { Modelo } from '../../types/carro';
 
 interface CardModeloProps {
   modelo: Modelo;
+  className?: string;
+  acoes?: ReactNode;
 }
 
-export default function CardModelo({ modelo }: CardModeloProps) {
+export default function CardModelo({ modelo, className = '', acoes }: CardModeloProps) {
   return (
     <Card
       bg="transparent"
       border="white"
-      className="flex-shrink-0 w-25 rounded-4 overflow-hidden"
+      className={`rounded-4 overflow-hidden ${className}`}
     >
       <Ratio aspectRatio="4x3">
         <Card.Img
@@ -31,6 +34,7 @@ export default function CardModelo({ modelo }: CardModeloProps) {
             {modelo.nome}
           </Link>
         </Card.Title>
+        {acoes && <div className="position-relative z-2 mt-2">{acoes}</div>}
       </Card.Body>
     </Card>
   );
