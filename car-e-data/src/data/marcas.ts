@@ -9,7 +9,18 @@ export const marcas: Marca[] = [
     nome: 'Fiat',
     logo: '/marcas/fiat.png',
     modelos: [
-      { id: 'fiat-palio', nome: 'Palio', imagem: '/modelos/Palio.png' },
+      {
+        id: 'fiat-palio',
+        nome: 'Palio',
+        imagem: '/modelos/Palio.png',
+        imagemHero: '/hero/fiat-palio.webp',
+        historia:
+          '',
+        ficha: {
+          anoProducao: '1996–2012 (primeira geração)',
+          carroceria: 'Hatchback, Station Wagon',
+        },
+      },
       {
         id: 'fiat-uno',
         nome: 'Uno',
