@@ -1,6 +1,20 @@
 import type { Marca } from '../types/carro';
 
-
+/*
+      {
+        id: '',
+        nome: '',
+        imagem: '/modelos/.png',
+        imagemHero: '/hero/.webp',
+        historia:
+        ''
+        ficha: {
+          anoProducao: '',
+          motorizacao: '',
+          carroceria: '',
+        },
+      },
+*/
 /* OS DADOS ESTÃO ESCRITOS DESTA MANEIRA UNICAMENTE POR QUE AINDA NÃO APLICAMOS A API */
 
 export const marcas: Marca[] = [
@@ -18,7 +32,7 @@ export const marcas: Marca[] = [
           '',
         ficha: {
           anoProducao: '1996–2012 (primeira geração)',
-          carroceria: 'Hatchback, Station Wagon',
+          carroceria: 'Hatchback, Station Wagon (Palio Weekend), Sedan (Siena)',
         },
       },
       {
@@ -34,7 +48,31 @@ export const marcas: Marca[] = [
         },
       },
       { id: 'fiat-marea', nome: 'Marea', imagem: '/modelos/fiat-marea.png' },
-      { id: 'fiat-strada', nome: 'Strada', imagem: '/modelos/' },
+      {
+        id: 'fiat-punto',
+        nome: 'Punto',
+        imagem: '/modelos/fiat-punto.png',
+        imagemHero: '/hero/fiat-punto.webp',
+        ficha: {
+
+        },
+      },
+      {
+        id: 'fiat-500',
+        nome: '500',
+        imagem: '/modelos/fiat-500.png',
+        imagemHero: '/hero/fiat-500.webp',
+        ficha: {
+        },
+      },
+      {
+        id: 'fiat-stilo',
+        nome: 'Stilo',
+        imagem: '/modelos/fiat-stilo.png',
+        imagemHero: '/hero/fiat-stilo.webp',
+        ficha: {
+        },
+      },
     ],
   },
   {
@@ -51,7 +89,7 @@ export const marcas: Marca[] = [
   {
     id: 'volkswagen',
     nome: 'Volkswagen',
-    logo: '/marcas/Volkswagen.webp',
+    logo: '/marcas/volkswagen.webp',
     modelos: [
       { id: 'volkswagen-gol', nome: 'Gol G2', imagem: '/modelos/gol-g2.png' },
       {
@@ -64,7 +102,7 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1959–1986 e 1993–1996',
           motorizacao: 'Boxer de 4 cilindros, refrigerado a ar',
-          carroceria: 'Sedã de 2 portas',
+          carroceria: 'Sedã fastback de 2 portas',
         },
       },
       { id: 'volkswagen-fox', nome: 'Fox', imagem: '/modelos/volkswagen-fox.png' },
@@ -78,28 +116,74 @@ export const marcas: Marca[] = [
     modelos: [
       { id: 'ford-ka', nome: 'Ka', imagem: '/modelos/ford-ka.png' },
       { id: 'ford-fiesta', nome: 'Fiesta', imagem: '/modelos/ford-fiesta.png' },
+      { id: 'ford-focus', nome: 'Focus', imagem: '/modelos/ford-focus.png' },
       { id: 'ford-ecosport', nome: 'EcoSport', imagem: '/modelos/ford-ecosport.png' },
     ],
   },
   {
     id: 'renault',
     nome: 'Renault',
-    logo: '/marcas/Renault.png',
+    logo: '/marcas/renault.png',
     modelos: [
       {id: 'renault-megane', nome: 'Mégane', imagem: '/modelos/renault-megane.png'},
       {id: 'renault-sandero', nome: 'Sandero', imagem: '/modelos/renault-sandero.png'},
       {id: 'renault-clio', nome: 'Clio', imagem: '/modelos/renault-clio.png'},
+      {id: 'renault-laguna', nome: 'Laguna', imagem: '/modelos/renault-laguna.png'},
+      {id: 'renault-scenic', nome: 'Scènic', imagem: '/modelos/renault-scenic.png'},
+      {id: 'renault-logan', nome: 'Logan', imagem: '/modelos/renault-logan.png'},
     ]
   },
   {
     id: 'peugeot',
     nome: 'Peugeot',
-    logo: '/marcas/Peugeot.jpg',
+    logo: '/marcas/peugeot.jpg',
     modelos: [
-      {id: 'peugeot-206', nome: '206', imagem: '/modelos/peugeot-206.png'},
+      {
+        id: 'peugeot-206',
+        nome: '206',
+        imagem: '/modelos/peugeot-206.png',
+        imagemHero: '/hero/peugeot-206.webp',
+        historia:
+        '',
+        ficha: {
+          
+        },
+      },
       {id: 'peugeot-307', nome: '307', imagem: '/modelos/peugeot-307.png'},
       {id: 'peugeot-207', nome: '207', imagem: '/modelos/peugeot-207.png'},
-      {id: 'peugeot-106', nome: '106', imagem: '/modelos/peugeot-106.png'},
+      {
+        id: 'peugeot-106',
+        nome: '106',
+        imagem: '/modelos/peugeot-106.png',
+        imagemHero: '/hero/peugeot-106.webp',
+        historia:
+        '',
+        ficha: {
+          
+        },
+      },
+    ]
+  },
+  {
+    id: 'citroen',
+    nome: 'Citroën',
+    logo: '/marcas/citroen.png',
+    modelos: [
+      {id: 'citroen-c3', nome: 'C3', imagem: '/modelos/citroen-c3.png'},
+      {id: 'citroen-c4', nome: 'C4', imagem: '/modelos/citroen-c4.png'},
+       {
+        id: 'citroen-xsara-picasso',
+        nome: 'Xsara Picasso',
+        imagem: '/modelos/citroen-xsara-picasso.png',
+        imagemHero: '/hero/citroen-xsara-picasso.webp',
+        historia:
+        '',
+        ficha: {
+          
+        },
+      },
+      {id: 'citroen-c3-picasso', nome: 'C3 Picasso', imagem: '/modelos/citroen-c3-picasso.png'},
+      {id: 'citroen-xsara', nome: 'Xsara', imagem: '/modelos/citroen-xsara.png'},
     ]
   },
 ];
