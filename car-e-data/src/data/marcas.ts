@@ -128,15 +128,39 @@ export const marcas: Marca[] = [
       {id: 'renault-megane', nome: 'Mégane', imagem: '/modelos/renault-megane.png'},
       {id: 'renault-sandero', nome: 'Sandero', imagem: '/modelos/renault-sandero.png'},
       {id: 'renault-clio', nome: 'Clio', imagem: '/modelos/renault-clio.png'},
-      {id: 'renault-laguna', nome: 'Laguna', imagem: '/modelos/renault-laguna.png'},
+      {
+        id: 'renault-laguna',
+        nome: 'Laguna',
+        imagem: '/modelos/renault-laguna.png',
+        imagemHero: '/hero/renault-laguna.webp',
+        historia:
+        '',
+        ficha: {
+          anoProducao: '',
+          motorizacao: '',
+          carroceria: '',
+        },
+      },
       {id: 'renault-scenic', nome: 'Scènic', imagem: '/modelos/renault-scenic.png'},
-      {id: 'renault-logan', nome: 'Logan', imagem: '/modelos/renault-logan.png'},
+            {
+        id: 'renault-logan',
+        nome: 'Logan',
+        imagem: '/modelos/renault-logan.png',
+        imagemHero: '/hero/renault-logan.webp',
+        historia:
+        '',
+        ficha: {
+          anoProducao: '',
+          motorizacao: '',
+          carroceria: 'Sedan',
+        },
+      },
     ]
   },
   {
     id: 'peugeot',
     nome: 'Peugeot',
-    logo: '/marcas/peugeot.jpg',
+    logo: '/marcas/peugeot.png',
     modelos: [
       {
         id: 'peugeot-206',
@@ -183,7 +207,19 @@ export const marcas: Marca[] = [
         },
       },
       {id: 'citroen-c3-picasso', nome: 'C3 Picasso', imagem: '/modelos/citroen-c3-picasso.png'},
-      {id: 'citroen-xsara', nome: 'Xsara', imagem: '/modelos/citroen-xsara.png'},
+            {
+        id: 'citroen-xsara',
+        nome: 'Xsara',
+        imagem: '/modelos/citroen-xsara.png',
+        imagemHero: '/hero/citroen-xsara.webp',
+        historia:
+        '',
+        ficha: {
+          anoProducao: '',
+          motorizacao: '',
+          carroceria: 'Coupé, Hatchback 5 portas, Station Wagon',
+        },
+      },
     ]
   },
 ];
