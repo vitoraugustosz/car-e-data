@@ -7,7 +7,7 @@ import type { Marca } from '../types/carro';
         imagem: '/modelos/.png',
         imagemHero: '/hero/.webp',
         historia:
-        ''
+        '',
         ficha: {
           anoProducao: '',
           motorizacao: '',
@@ -81,8 +81,8 @@ export const marcas: Marca[] = [
     logo: '/marcas/chevrolet.png',
     modelos: [
       { id: 'chevrolet-meriva', nome: 'Meriva', imagem: '/modelos/opel-meriva.png' },
-      { id: 'chevrolet-corsa', nome: 'Corsa', imagem: '/modelos/opel-corsa.png' },
-      { id: 'chevrolet-vectra', nome: 'Vectra', imagem: '/modelos/opel-vectra.png' },
+      { id: 'chevrolet-corsa', nome: 'Corsa', imagem: '/modelos/opel-corsa.png',  imagemHero: '/hero/opel-corsa.webp' },
+      { id: 'chevrolet-vectra', nome: 'Vectra', imagem: '/modelos/opel-vectra.png', imagemHero: '/hero/opel-vectra.webp' },
       { id: 'chevrolet-astra', nome: 'Astra', imagem: '/modelos/opel-astra.png' },
     ],
   },
@@ -91,12 +91,12 @@ export const marcas: Marca[] = [
     nome: 'Volkswagen',
     logo: '/marcas/volkswagen.webp',
     modelos: [
-      { id: 'volkswagen-gol', nome: 'Gol G2', imagem: '/modelos/gol-g2.png' },
+      { id: 'volkswagen-gol', nome: 'Gol', imagem: '/modelos/gol-g2.png',  imagemHero: '/hero/volkswagen-gol.avif' },
       {
         id: 'volkswagen-fusca',
         nome: 'Fusca',
         imagem: '/modelos/volkswagen-beetle.png',
-        imagemHero: '/hero/volkswagen-fusca.webp',
+        imagemHero: '/hero/volkswagen-fusca.jpg',
         historia:
           'A produção do Fusca no Brasil começou em 1959, em São Bernardo do Campo (SP), com nacionalização progressiva das peças. Simples de consertar e resistente, tornou-se um dos carros mais vendidos do país por décadas. A fabricação foi encerrada em 1986 e o modelo voltou em 1993, por incentivo do governo federal, sendo produzido até 1996.',
         ficha: {
@@ -127,7 +127,19 @@ export const marcas: Marca[] = [
     modelos: [
       {id: 'renault-megane', nome: 'Mégane', imagem: '/modelos/renault-megane.png'},
       {id: 'renault-sandero', nome: 'Sandero', imagem: '/modelos/renault-sandero.png'},
-      {id: 'renault-clio', nome: 'Clio', imagem: '/modelos/renault-clio.png'},
+      {
+        id: 'renault-clio',
+        nome: 'Clio',
+        imagem: '/modelos/renault-clio.png',
+        imagemHero: '/hero/renault-clio.webp',
+        historia:
+        '',
+        ficha: {
+          anoProducao: '',
+          motorizacao: '',
+          carroceria: '',
+        },
+      },
       {
         id: 'renault-laguna',
         nome: 'Laguna',
@@ -141,8 +153,10 @@ export const marcas: Marca[] = [
           carroceria: '',
         },
       },
+      
       {id: 'renault-scenic', nome: 'Scènic', imagem: '/modelos/renault-scenic.png'},
-            {
+
+      {
         id: 'renault-logan',
         nome: 'Logan',
         imagem: '/modelos/renault-logan.png',
@@ -193,8 +207,8 @@ export const marcas: Marca[] = [
     nome: 'Citroën',
     logo: '/marcas/citroen.png',
     modelos: [
-      {id: 'citroen-c3', nome: 'C3', imagem: '/modelos/citroen-c3.png'},
-      {id: 'citroen-c4', nome: 'C4', imagem: '/modelos/citroen-c4.png'},
+      {id: 'citroen-c3', nome: 'C3', imagem: '/modelos/citroen-c3.png', imagemHero: '/hero/citroen-c3.webp'},
+      {id: 'citroen-c4', nome: 'C4', imagem: '/modelos/citroen-c4.png', imagemHero: '/hero/citroen-c4.webp'},
        {
         id: 'citroen-xsara-picasso',
         nome: 'Xsara Picasso',
