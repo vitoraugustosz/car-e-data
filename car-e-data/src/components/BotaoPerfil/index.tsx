@@ -18,7 +18,7 @@ export default function BotaoPerfil() {
       <Button variant="outline-light" size="sm" onClick={() => setAberto(true)}>
         Perfil
       </Button>
-      <Offcanvas show={aberto} onHide={fechar} placement="start">
+      <Offcanvas show={aberto} onHide={fechar} placement="end">
         <Offcanvas.Header closeButton>
           <Offcanvas.Title>Meu perfil</Offcanvas.Title>
         </Offcanvas.Header>
