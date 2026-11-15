@@ -6,6 +6,7 @@ import TabelaFicha from '../../components/TabelaFicha';
 import { buscarModeloPorId, montarLinhasFicha } from '../../utils/catalogo.ts';
 import NotFound from '../NotFound';
 import NotaGeral from '../../components/NotaGeral';
+import BotaoFavoritar from '../../components/BotaoFavoritar/index.tsx';
 
 
 const TEXTO_HISTORIA_INDISPONIVEL = 'A história deste modelo ainda não foi cadastrada.';
@@ -27,7 +28,7 @@ function ModeloInfo() {
         subtitulo={marca.nome}
       >
         <div className="position-absolute bottom-0 start-0 z-1 m-3 m-md-4">
-          {/*<BotaoFavoritar modeloId={modelo.id} /> precisa implementar com o RAUL, mas já adiantando*/}
+          <BotaoFavoritar modeloId={modelo.id} />
         </div>
         <NotaGeral nota={modelo.notaGeral} />
       </HeroImage>
