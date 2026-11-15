@@ -6,6 +6,7 @@ import Lista from './pages/Lista';
 import NavComLogo from './components/NavComLogo';
 import ModeloInfo from './pages/ModeloInfo';
 import MinhasListas from './pages/MinhasListas';
+import ListasProvider from './contexts/ListasProvider';
 
 
 function LayoutComBarra() {
@@ -21,7 +22,7 @@ function LayoutComBarra() {
   return (
      
       <BrowserRouter>
-       {/*<ListasProvider> precisamos usar localStorage aqui*/}
+       <ListasProvider>
         <Routes>
           <Route path='/' element={<Home/>}/>
 
@@ -33,6 +34,7 @@ function LayoutComBarra() {
             <Route path='*' element={<NotFound/>}/>
           </Route>
         </Routes>
+        </ListasProvider>
       </BrowserRouter>
   )
 }
