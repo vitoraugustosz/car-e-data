@@ -101,14 +101,16 @@ commit id: "6f5ca9d"
 checkout Listas
 merge refactor/dados
 checkout main
-merge Listas id: "63b36b5" type: HIGHLIGHT tag: "Rec Entrega 2"
+merge Listas id: "63b36b5" 
 branch feat/notas
 checkout feat/notas
 commit id: "9d04a81"
 commit id: "890f6e1"
 commit id: "5ebccbb"
 commit id: "c4e046e"
-commit id: "0b71107" type: HIGHLIGHT tag: "Rec Entrega 2"
+commit id: "0b71107" 
+checkout main
+merge feat/notas id: "f48e789" type: HIGHLIGHT tag: "Rec Entrega 3"
 ```
 
 
