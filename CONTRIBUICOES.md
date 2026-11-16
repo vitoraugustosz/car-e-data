@@ -118,7 +118,28 @@ merge feat/notas id: "f48e789" type: HIGHLIGHT tag: "Rec Entrega 3"
 
 ## Commits
 
+### `8ac1bc7` — feat(fipe): adiciona tipos e utilitários da API
+**Autor:** Vitor · **Data:** 16/11/2026
+Foram criados dois arquivos que preparam o projeto para receber dados da API da FIPE, sem ainda usá-la nas telas. O objetivo é que, quando a API for ligada, o preço e a depreciação do carro entrem direto no cálculo da nota de custo, sem precisar preencher esses dois valores à mão em data/notas.ts.
+src/types/fipe.ts: tipos, descreve o formato dos dados que a API FIPE devolve em typescript.
+- ItemFipe: o par code e name usado para marcas, modelos e anos.
+- ReferenciaFipe: o mês de referência da tabela.
+- PrecoHistoricoFipe: um ponto do histórico, com mês, preço em texto e referência.
+- VeiculoFipe: o resultado de uma consulta, com marca, modelo, ano, código FIPE, combustível, preço atual e a lista do histórico.
+- TipoVeiculoFipe: carros, motos ou caminhões.
+src/utils/fipe.ts: conversões, contém funções puras, sem chamada de rede, que transformam o texto da FIPE em números que a lógica de notas entende.
 
+### `dabc44c` — Merge branch 'main' of https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-7
+**Autor:** Vitor · **Data:** 15/11/2026
+Fiz as alterações do commit anterior, o `ee08a52`, no vscode, para dar o push, git fez esse merge trazendo as mudanças que fiz no repo remoto, trocando nome das logos.
+
+### `ee08a52` — refactor: nomes imagens quebradas
+**Autor:** Vitor · **Data:** 15/11/2026
+Corrigido arquivo fiat-punto.webp que era chamado em modelos.ts, mas não ia para arquivo nenhum, então trouxe uma foto do punto. Além do Astra, que no modelos.ts, estava `chevrolet-astra` e o nome do arquivo estava como `chevrolet_astra`
+
+### `a3523d6` & `4eb157f` — refactor: corrigindo nome de arquivo pelo github
+**Autor:** Vitor · **Data:** 15/11/2026
+Corrigi manualmente pelo github a letra maiúscula das logos da Volkswagen e Renault, que quebravam o site em linux. Enquanto em Windows fazia rodar normalmente. Como no meu computador windows eu trocava o nome, mesmo com git add e git commit, o sistema não via alterações e não mudava a letra maiúscula. Para ter certeza, mudei diretamente pelo github
 
 ### `0b71107` — feat(notas): adiciona notas subjetivas na adequação e exemplo completo do Peugeot 307
 **Autor:** Vitor · **Data:** 15/11/2026
