@@ -2,10 +2,10 @@
 
 /*
 
-Notas geradas até o momento com base no modelo matemático desenvolvido no documento abaixo:
+Notas geradas até o momento com base no modelo matemático desenvolvido no meu documento abaixo, se tiver interesse:
 
 https://docs.google.com/document/d/1ZvL9fC0pYDKZtVOtNT2M4BRR7YGTXI9sDzwSaggLD18/edit?usp=sharing
-Lógica existe, falta aplicação e consumo da API
+Lógica existe, falta aplicação e consumo da API 
 */
 
 
@@ -50,7 +50,7 @@ export interface DadosManutencao {
   anunciosRuins?: number;
 }
 
-/** Entradas do índice de adequação (parte concreta). Notas de 0 a 10, sendo 10 a melhor. */
+/** Entradas do índice de adequação: parte concreta e parte subjetiva. Notas de 0 a 10, sendo 10 a melhor. */
 export interface DadosAdequacao {
   /** τ: esforço diário. 10 = carro fácil de usar no dia a dia. */
   esforcoDiario?: number;
@@ -62,6 +62,14 @@ export interface DadosAdequacao {
   espacoInterno?: number;
   potenciaCv?: number;
   portaMalasLitros?: number;
+  /** Ap: aparência. Nota da equipe, de 0 a 10. */
+  aparencia?: number;
+  /** d: desejabilidade, o quanto o modelo é cobiçado. Nota da equipe, de 0 a 10. */
+  desejabilidade?: number;
+  /** h: peso da história do modelo. Nota da equipe, de 0 a 10 (não é o texto de `Modelo.historia`). */
+  historia?: number;
+  /** ψ: conceito, a proposta do carro. Nota da equipe, de 0 a 10. */
+  conceito?: number;
 }
 
 export interface DadosNota {

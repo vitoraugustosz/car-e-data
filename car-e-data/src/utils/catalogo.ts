@@ -1,7 +1,7 @@
 import { marcas } from '../data/marcas';
 import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
-import type { NotasModelo } from '../types/nota';
+import type { NotasModelo, ReferenciaMercado } from '../types/nota';
 import { calcularNotas } from './notas';
 
 export interface ModeloEncontrado {
@@ -56,9 +56,12 @@ export function buscarModelosPorIds(ids: string[]): Modelo[] {
     .filter((modelo): modelo is Modelo => modelo !== undefined);
 }
 
-/** Notas do modelo (geral e por área), calculadas a partir de src/data/notas.ts. */
-export function notasDoModelo(modelo: Modelo): NotasModelo {
-  return calcularNotas(dadosNotaPorModelo[modelo.id]);
+/**
+ * Notas do modelo (geral e por área), calculadas a partir de src/data/notas.ts.
+ * `mercadoDaApi` (preço e depreciação vindos da FIPE) tem prioridade sobre o `mercado` manual.
+ */
+export function notasDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado): NotasModelo {
+  return calcularNotas(dadosNotaPorModelo[modelo.id], mercadoDaApi);
 }
 
 function compararPorNota(a: Modelo, b: Modelo): number {

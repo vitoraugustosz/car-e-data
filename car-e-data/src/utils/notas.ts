@@ -39,6 +39,8 @@ export const PARAMETROS_NOTA = {
     espacoInterno: 0.1,
     portaMalas: 0.04,
   },
+  /** Parte subjetiva da adequação. Soma 1,00. */
+  pesosAdequacaoSubjetiva: { aparencia: 0.25, desejabilidade: 0.45, historia: 0.1, conceito: 0.2 },
   /** A partir daqui a nota de potência e de porta-malas chega a 10. */
   referenciaPotenciaCv: 100,
   referenciaPortaMalasLitros: 350,
@@ -193,6 +195,35 @@ export function indiceManutencao(dados: DadosManutencao | undefined): ResultadoI
   return { nota: 10 * m * (1 - m + m * sigma), pendencias };
 }
 
+function notaAdequacaoConcreta(dados: Required<DadosAdequacao>): number {
+  const { pesosAdequacao, referenciaPotenciaCv, referenciaPortaMalasLitros } = PARAMETROS_NOTA;
+  return mediaPonderada([
+    { nota: dados.esforcoDiario, peso: pesosAdequacao.esforcoDiario },
+    { nota: dados.tecnologia, peso: pesosAdequacao.tecnologia },
+    { nota: dados.conforto, peso: pesosAdequacao.conforto },
+    {
+      nota: notaPorReferencia(dados.potenciaCv, referenciaPotenciaCv),
+      peso: pesosAdequacao.potencia,
+    },
+    { nota: dados.espacoInterno, peso: pesosAdequacao.espacoInterno },
+    {
+      nota: notaPorReferencia(dados.portaMalasLitros, referenciaPortaMalasLitros),
+      peso: pesosAdequacao.portaMalas,
+    },
+  ]);
+}
+
+function notaAdequacaoSubjetiva(dados: Required<DadosAdequacao>): number {
+  const { pesosAdequacaoSubjetiva } = PARAMETROS_NOTA;
+  return mediaPonderada([
+    { nota: dados.aparencia, peso: pesosAdequacaoSubjetiva.aparencia },
+    { nota: dados.desejabilidade, peso: pesosAdequacaoSubjetiva.desejabilidade },
+    { nota: dados.historia, peso: pesosAdequacaoSubjetiva.historia },
+    { nota: dados.conceito, peso: pesosAdequacaoSubjetiva.conceito },
+  ]);
+}
+
+/** A = √(A_concreta · A_subjetiva) */
 export function indiceAdequacao(dados: DadosAdequacao | undefined): ResultadoIndice {
   const pendencias: string[] = [];
   if (!ehNota(dados?.esforcoDiario)) pendencias.push('adequacao.esforcoDiario');
@@ -201,24 +232,14 @@ export function indiceAdequacao(dados: DadosAdequacao | undefined): ResultadoInd
   if (!ehNota(dados?.espacoInterno)) pendencias.push('adequacao.espacoInterno');
   if (!ehPositivo(dados?.potenciaCv)) pendencias.push('adequacao.potenciaCv');
   if (!ehPositivo(dados?.portaMalasLitros)) pendencias.push('adequacao.portaMalasLitros');
+  if (!ehNota(dados?.aparencia)) pendencias.push('adequacao.aparencia');
+  if (!ehNota(dados?.desejabilidade)) pendencias.push('adequacao.desejabilidade');
+  if (!ehNota(dados?.historia)) pendencias.push('adequacao.historia');
+  if (!ehNota(dados?.conceito)) pendencias.push('adequacao.conceito');
   if (pendencias.length > 0 || !dados) return { pendencias };
 
   const completo = dados as Required<DadosAdequacao>;
-  const { pesosAdequacao, referenciaPotenciaCv, referenciaPortaMalasLitros } = PARAMETROS_NOTA;
-  const nota = mediaPonderada([
-    { nota: completo.esforcoDiario, peso: pesosAdequacao.esforcoDiario },
-    { nota: completo.tecnologia, peso: pesosAdequacao.tecnologia },
-    { nota: completo.conforto, peso: pesosAdequacao.conforto },
-    {
-      nota: notaPorReferencia(completo.potenciaCv, referenciaPotenciaCv),
-      peso: pesosAdequacao.potencia,
-    },
-    { nota: completo.espacoInterno, peso: pesosAdequacao.espacoInterno },
-    {
-      nota: notaPorReferencia(completo.portaMalasLitros, referenciaPortaMalasLitros),
-      peso: pesosAdequacao.portaMalas,
-    },
-  ]);
+  const nota = Math.sqrt(notaAdequacaoConcreta(completo) * notaAdequacaoSubjetiva(completo));
   return { nota, pendencias };
 }
 
