@@ -140,6 +140,17 @@ graph TD
 ![Imagem exemplo da tela comparativo entre modelos](car-e-data/public/prototipo-tela-comparativo.jpeg)
 
 
+### Notas dos veículos
+
+- O cálculo está em `src/utils/notas.ts` e os dados de cada modelo em `src/data/notas.ts`. O passo a passo com um exemplo completo está em [`car-e-data/docs/COMO-CALCULAR-NOTAS.md`](car-e-data/docs/COMO-CALCULAR-NOTAS.md).
+- Os índices de custo, manutenção e adequação (parte concreta e subjetiva) formam a nota geral. Faltando algum dado, a nota da área aparece como "—".
+
+### API da FIPE (pronta, ainda não usada nas telas)
+
+- Cliente em `src/services/fipe.ts`, com tipos em `src/types/fipe.ts`. Valida a resposta (`unknown` → tipos próprios) e guarda as consultas em cache durante a sessão.
+- `src/utils/fipe.ts` converte o histórico de preços em preço e depreciação anual (`ReferenciaMercado`), que entram no cálculo da nota de custo.
+- Funciona sem token. Para aumentar o limite de requisições, copie `.env.example` para `.env` e preencha `VITE_FIPE_TOKEN`.
+
 ## 4. Funcionalidades implementadas
 
 ### Estrutura e configuração
