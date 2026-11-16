@@ -102,12 +102,46 @@ checkout Listas
 merge refactor/dados
 checkout main
 merge Listas id: "63b36b5" type: HIGHLIGHT tag: "Rec Entrega 2"
+branch feat/notas
+checkout feat/notas
+commit id: "9d04a81"
+commit id: "890f6e1"
+commit id: "5ebccbb"
+commit id: "c4e046e"
+commit id: "0b71107" type: HIGHLIGHT tag: "Rec Entrega 2"
 ```
 
 
 ---
 
 ## Commits
+
+
+
+### `0b71107` — feat(notas): adiciona notas subjetivas na adequação e exemplo completo do Peugeot 307
+**Autor:** Vitor · **Data:** 15/11/2026
+Commit enviando as atualizações após discussão conjunta, de manter as nossas notas de adequação, como aparência, conceito e história. Mesmo que possam mudar de pessoa para pessoa, decidimos manter, principalmente para não matar nosso índice de adequação. Analisaremos se manteremos *desejabilidade*, ou será removido.
+Inserimos o modelo de exemplo com dados mais completos na documentação, o Peugeot 307, com dados "inventados" a partir de aproximações de cálculos da época, para o professor poder visualizar.
+
+### `c4e046e` — chore(env.test): implementação base para alimentar a API na logica
+**Autor:** Vitor · **Data:** 15/11/2026
+Colocado ``COMO-CALCULAR-NOTAS.md`` no diretório correto do projeto. `car-e-data/docs`
+Criado .env.test, para começar o desenvolvimento com a API
+
+### `5ebccbb` — docs(README): atualização README
+**Autor:** Raul · **Data:** 15/11/2026
+Atualização do README de acordo com nossas mudanças recentes, de funcionalidades e organização das pastas
+
+### `890f6e1` — docs: documentação para compreender calculo das notas
+**Autor:** Vitor · **Data:** 15/11/2026
+Adicionado documento ``COMO-CALCULAR-NOTAS.md``, para que o professor não precise acessar o google drive, tendo as informações transparentes no próprio projeto.
+Documento gerado por IA, com base na minha própria documentação, escrita a mão, apenas como uma síntese dos conceitos aplicados. Não aplicando como plágio, já que resumiu um documento de minha autoria
+
+### `9d04a81` — feat(notas): base lógica existente, mas sem aplicação e uso
+**Autor:** Vitor e Raul · **Data:** 15/11/2026
+Iniciada a base lógica da criação das notas de cada modelo. Trocamos a ``notaGeral`` por `notaDoModelo`. 
+Após pesquisarmos outras ideias de API para compôr a FIPE, com informações de motorização, versão, ano, geração etc, notamos que nenhuma API gratuita continha informações o suficiente. CARAPI é limitada no plano gratuito. CARSPECSAPI testamos a aplicação mas o resultado é limitado no plano gratuito, com retornos semelhantes a API FIPE. Decidimos então seguir com o uso exclusivo da FIPE, por enquanto, e arcar com a responsabilidade do preenchimento dos dados das notas de maneira manual, até o momento, do modelo matemática já existente em um documento que havia escrito meses atrás (disponível em ``src/types/notas.ts`` link para documento docx do google Drive caso houver interesse). 
+Havia limitações para notas que seriam alimentadas com informações individuais do usuário, que decidimos retirar do projeto semanas atrás. Então, aplicamos a **base** das notas, para que possamos adaptá-la de acordo com a discussão. Mas sem utilidade e diferença prática no projeto. Apenas para salvar o desenvolvimento
 
 ### `63b36b5` — mudanças branch refactor/dados
 **Autor:** Vitor · **Data:** 15/11/2026
