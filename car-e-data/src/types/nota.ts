@@ -1,0 +1,95 @@
+
+
+/*
+
+Notas geradas até o momento com base no modelo matemático desenvolvido no documento abaixo:
+
+https://docs.google.com/document/d/1ZvL9fC0pYDKZtVOtNT2M4BRR7YGTXI9sDzwSaggLD18/edit?usp=sharing
+Lógica existe, falta aplicação e consumo da API
+*/
+
+
+
+/** Áreas que recebem nota própria, além da nota geral. */
+export type AreaNota = 'custo' | 'manutencao' | 'adequacao';
+
+/**
+ * Referência de mercado do modelo. Virá da API da FIPE; até lá é preenchida à mão.
+ * `depreciacaoAnual` é uma fração por ano (0,06 = 6% ao ano) e nunca negativa.
+ */
+export interface ReferenciaMercado {
+  preco: number;
+  depreciacaoAnual: number;
+}
+
+/** Entradas do índice de custo. Valores em reais; consumo em km/l. */
+export interface DadosCusto {
+  consumoCidadeKmL?: number;
+  consumoEstradaKmL?: number;
+  /** CMP: manutenção preventiva e obrigatória, em R$ por ano. */
+  manutencaoPreventivaAnual?: number; // TODO
+  /** CR: reparos de problemas comuns do modelo, em R$ por ano. */
+  manutencaoReparoAnual?: number;
+  /** Maior reparo plausível do modelo, em R$ (entra no capital inicial). */
+  maiorReparoPlausivel?: number;
+}
+
+/** Entradas do índice de manutenção. As notas vão de 0 a 10, sendo 10 a melhor. */
+export interface DadosManutencao {
+  /** Tr: confiabilidade. */
+  confiabilidade?: number;
+  /** O: 10 = sistema simples de trabalhar (complexidade baixa). */
+  simplicidade?: number;
+  /** Pe: disponibilidade e preço das peças. */
+  pecas?: number;
+  /** Mo: disponibilidade e preço da mão de obra. */
+  maoDeObra?: number;
+  /** N_total: anúncios do modelo na amostra de mercado. */
+  anunciosTotal?: number;
+  /** N_ruim: anúncios claramente mal cuidados dentro da amostra. */
+  anunciosRuins?: number;
+}
+
+/** Entradas do índice de adequação (parte concreta). Notas de 0 a 10, sendo 10 a melhor. */
+export interface DadosAdequacao {
+  /** τ: esforço diário. 10 = carro fácil de usar no dia a dia. */
+  esforcoDiario?: number;
+  /** β: modernidade e tecnologia. */
+  tecnologia?: number;
+  /** ξ: conforto. */
+  conforto?: number;
+  /** L: espaço interno. */
+  espacoInterno?: number;
+  potenciaCv?: number;
+  portaMalasLitros?: number;
+}
+
+export interface DadosNota {
+  mercado?: ReferenciaMercado;
+  custo?: DadosCusto;
+  manutencao?: DadosManutencao;
+  adequacao?: DadosAdequacao;
+}
+
+/**
+ * Notas de 0 a 10. Uma nota fica `undefined` quando falta algum dado para calculá-la;
+ * `pendencias` lista os campos que faltam, no formato `area.campo`.
+ */
+export interface NotasModelo {
+  custo?: number;
+  manutencao?: number;
+  adequacao?: number;
+  geral?: number;
+  pendencias: string[];
+}
+
+export type Vencedor = 'a' | 'b' | 'empate';
+
+export interface ComparacaoArea {
+  area: AreaNota | 'geral';
+  notaA?: number;
+  notaB?: number;
+  /** notaA − notaB. Só existe quando as duas notas existem. */
+  diferenca?: number;
+  vencedor?: Vencedor;
+}

@@ -3,7 +3,7 @@ import { useParams } from 'react-router';
 import HeroImage from '../../components/HeroImage';
 
 import TabelaFicha from '../../components/TabelaFicha';
-import { buscarModeloPorId, montarLinhasFicha } from '../../utils/catalogo.ts';
+import { buscarModeloPorId, montarLinhasFicha, notasDoModelo } from '../../utils/catalogo.ts';
 import NotFound from '../NotFound';
 import NotaGeral from '../../components/NotaGeral';
 import BotaoFavoritar from '../../components/BotaoFavoritar/index.tsx';
@@ -30,7 +30,7 @@ function ModeloInfo() {
         <div className="position-absolute bottom-0 start-0 z-1 m-3 m-md-4">
           <BotaoFavoritar modeloId={modelo.id} />
         </div>
-        <NotaGeral nota={modelo.notaGeral} />
+        <NotaGeral nota={notasDoModelo(modelo).geral} />
       </HeroImage>
 
       <Container as="main" className="py-5">

@@ -84,7 +84,24 @@ commit id: "9bfdaf5"
 commit id: "e1d4839"
 checkout main
 merge Listas id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec entrega 2"
-
+88ad04a
+branch refactor/dados
+checkout refactor/dados
+441c270
+35cfa62
+2aa8821
+branch Listas
+checkout Listas
+merge refactor/dados id: "8d5c57c"
+af26e3b
+6235530
+a27444a
+checkout refactor/dados
+6f5ca9d
+checkout Listas
+merge refactor/dados
+checkout main
+merge Listas 63b36b5
 ```
 
 
@@ -92,7 +109,50 @@ merge Listas id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec entrega 2"
 
 ## Commits
 
+### `63b36b5` — mudanças branch refactor/dados
+**Autor:** Vitor · **Data:** 15/11/2026
+Importada as mudanças do raul para a branch refactor/ListaProvider e merge na main
+
+
+### `6f5ca9d` — refactor(marcas): adiciona dados e fotos de modelos
+**Autor:** Raul · **Data:** 15/11/2026
+Escrita a história e especificações disponíveis dos modelos, após descobrirmos as limitações de API disponíveis para ter essas informações. Implementamos apenas algumas especificações, já que outras podem vir a partir da própria FIPE, com base na versão do modelo. Porém, para que possamos desenvolver a lógica de notas, deixamos as informações pertinentes de alguns modelos escritas a mão
+
+### `a27444a` — refactor: botão perfil aparente abrindo na direita
+**Autor:** Vitor · **Data:** 15/11/2026
+Retirado o react-bootstrap@next do index.html como recomendado pelo professor, além de alterar o botão de perfil, para a aba do offcanva abrir na DIREITA, não na ESQUERDA, como o outro OFFCANVA, que ainda não foi desenvolvido de maneira definitiva
+
+### `6235530` — fix(favoritar): botao favoritar funciona com ListaProvider
+**Autor:** Vitor · **Data:** 15/11/2026
+Tirado os comentários de ModeloInfo e BarradeNavgeacao utilizando o botão de favoritar modelo, agora que listaprovider foi implementada. Testando, as listas funcionam perfeitamente, com problema da ausência de aplicação das notas para organização. Neste momento a lista organiza apenas por ordem alfabética, já que todo modelo tem nota: --.
+
+### `af26e3b` — fix(ListaProvider): aplicado o código principal do context
+**Autor:** Raul · **Data:** 15/11/2026
+Adiciona contexto de listas com persistência no localStorage. Pesquisado como se usa o localStorage com React com hook useLocalStorage, além de aguardar comentário do professor em sala sobre esta entrega e o uso do localStorage. Essa entrega corrige erros da última entrega e adiciona funcionalidade da nova entrega
+
+### `8d5c57c` — Merge branch 'refactor/dados' into fix/ListaProvider
+**Autor:** Vitor · **Data:** 15/11/2026
+Nova branch para o Raul corrigir erros do ListaProvider. Previamente já trouxe as alterações da branche refactor/dados, além de tirar o código comentado do App.tsx esperando ListaProvider
+
+### `2aa8821` — refactor: novas fotos
+**Autor:** Vitor · **Data:** 15/11/2026
+Adicionada fotos padrão de hero da Citroen, uma foto melhor padrão da peugeot e renault, e fotos de modelos importantes que faltavam (fusca, gol, c3, c4, clio, corsa e vectra). Como foi diminuído o escopo, tratamos o Gol de segunda geração, o "gol bola" como único gol, tirando o G2, depois do nome.
+
+### `35cfa62` — refactor(fotos modelos): novas fotos dos carros
+**Autor:** Vitor · **Data:** 14/11/2026
+Fotos do hero do Laguna, Logan, Xsara e Stilo, mudança nas logos da Citroën e Peugeot, com um padrão estético mais de acordo com os textos do site. Correção das fotos do peugeot 206, confundido com o 207 (na europa o 207 é o 206 pós facelift de 2009), correção de fotos muito grandes do Palio e Logan e foto virada do Gol. 
+
+### `441c270` — refactor(marcas): mais fotos e novos modelos
+**Autor:** Vitor · **Data:** 10/11/2026
+Adicionado novos modelos no projeto, entre eles, Fiat Punto, 500 e Stilo, Renault Laguna, Logan e Scénic, Citroen C3, C4, Xsara, Xsara Picasso e C3 picasso. Além de fotos de hero para o 500, Xsara Picasso e Peugeot 106.  
+
+### `88ad04a` — MUDANÇA PARA O PROFESSOR PODER VER AS PAGINAS
+**Autor:** Vitor · **Data:** 09/11/2026
+Aplicação não funcionava adequadamente pelo ListaProvider estar sendo aplicado mas sem código feito, quebrando a aplicação. Mudança feita apenas para comentar a importação e usos do ListaProvider
+
 > **Nota sobre os commits de Raul em 08/11/2026 (`3925c9c` a `b56d7ea`):** estes nove commits foram registrados em sequência, com poucos minutos de intervalo entre eles. O intervalo curto reflete o momento em que as alterações foram organizadas e registradas no Git, por funcionalidade, e não o tempo gasto no desenvolvimento, que foi anterior aos commits. Raul havia achado que tinha dado commits mas se esqueceu. 
+
+
 
 ### `b56d7ea` — merge Listas
 **Autor:** Raul · **Data:** 08/11/2026

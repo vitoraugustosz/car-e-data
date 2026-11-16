@@ -1,5 +1,8 @@
 import { marcas } from '../data/marcas';
+import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
+import type { NotasModelo } from '../types/nota';
+import { calcularNotas } from './notas';
 
 export interface ModeloEncontrado {
   marca: Marca;
@@ -53,8 +56,13 @@ export function buscarModelosPorIds(ids: string[]): Modelo[] {
     .filter((modelo): modelo is Modelo => modelo !== undefined);
 }
 
+/** Notas do modelo (geral e por área), calculadas a partir de src/data/notas.ts. */
+export function notasDoModelo(modelo: Modelo): NotasModelo {
+  return calcularNotas(dadosNotaPorModelo[modelo.id]);
+}
+
 function compararPorNota(a: Modelo, b: Modelo): number {
-  const diferenca = (b.notaGeral ?? -1) - (a.notaGeral ?? -1);
+  const diferenca = (notasDoModelo(b).geral ?? -1) - (notasDoModelo(a).geral ?? -1);
   return diferenca !== 0 ? diferenca : a.nome.localeCompare(b.nome, 'pt-BR');
 }
 

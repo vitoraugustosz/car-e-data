@@ -1,7 +1,7 @@
 import Badge from 'react-bootstrap/Badge';
 import Button from 'react-bootstrap/Button';
 import type { Modelo } from '../../types/carro';
-import { formatarNota } from '../../utils/catalogo';
+import { formatarNota, notasDoModelo } from '../../utils/catalogo';
 import CardModelo from '../CardModelo';
 
 interface CardModeloListaProps {
@@ -18,7 +18,7 @@ export default function CardModeloLista({ modelo, posicao, aoRemover }: CardMode
       acoes={
         <div className="d-flex justify-content-between align-items-center">
           <Badge bg="light" text="dark">
-            {posicao}º · Nota {formatarNota(modelo.notaGeral)}
+            {posicao}º · Nota {formatarNota(notasDoModelo(modelo).geral)}
           </Badge>
           <Button size="sm" variant="outline-danger" onClick={aoRemover}>
             Remover

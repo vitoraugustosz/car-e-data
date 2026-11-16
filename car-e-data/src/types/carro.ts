@@ -18,7 +18,6 @@ export interface Modelo {
   nome: string;
   imagem: string;
   imagemHero?: string;
-  notaGeral?: number;
   historia?: string;
   ficha?: FichaTecnica;
   versoes?: Versao[];
