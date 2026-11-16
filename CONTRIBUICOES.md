@@ -84,24 +84,24 @@ commit id: "9bfdaf5"
 commit id: "e1d4839"
 checkout main
 merge Listas id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec entrega 2"
-88ad04a
+commit id: "65c7251" tag: "Avaliação"
+commit id: "88ad04a"
 branch refactor/dados
 checkout refactor/dados
-441c270
-35cfa62
-2aa8821
-branch Listas
+commit id: "441c270"
+commit id: "35cfa62"
+commit id: "2aa8821"
 checkout Listas
 merge refactor/dados id: "8d5c57c"
-af26e3b
-6235530
-a27444a
+commit id: "af26e3b"
+commit id: "6235530"
+commit id: "a27444a"
 checkout refactor/dados
-6f5ca9d
+commit id: "6f5ca9d"
 checkout Listas
 merge refactor/dados
 checkout main
-merge Listas 63b36b5
+merge Listas id: "63b36b5" type: HIGHLIGHT tag: "Rec Entrega 2"
 ```
 
 
