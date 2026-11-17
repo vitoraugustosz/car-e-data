@@ -6,7 +6,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Vitor Augusto da Silva e Raul Teodoro  
 **Repositório:** `fe2-2026-2-projeto-equipe-7`  
 **Projeto:** Car&Data  
-**Nota provisória:** 7,7
+**Nota provisória:** 7,8
 
 | etapa         | commit    | data       | entrega    | peso |                   nota |
 | ------------- | --------- | ---------- | ---------- | ---: | ---------------------: |
@@ -16,6 +16,8 @@ Avaliação do projeto da disciplina Programação Frontend II.
 | entrega 2     | `aef25d1` | 01/11/2026 | 01/11/2026 |  7,5 |                    8,0 |
 | recuperação 2 | `88ad04a` | 08/11/2026 | 08/11/2026 |  7,5 |                    9,0 |
 | entrega 3     | `b56d7ea` | 08/11/2026 | 08/11/2026 |  7,5 |                    5,7 |
+| recuperação 3 | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    8,5 |
+| entrega 4     | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    5,0 |
 
 ## Proposta
 
@@ -171,7 +173,6 @@ O commit `b99fbd7` registrado anteriormente não existe no clone nem no reflog. 
 | README e `CONTRIBUICOES.md`                                          |              0,5 |            0,5 |
 | **Total**                                                            |         **10,0** |        **5,7** |
 
-
 ### Conferência das contribuições
 
 Não há seção de E3 em `CONTRIBUICOES.md`. O hash `b99fbd7` registrado anteriormente não existe no clone nem no reflog; o snapshot rastreável usado foi `b56d7ea`, cujo diff isolado não comprova todas as funcionalidades descritas.
@@ -185,3 +186,67 @@ Não há seção de E3 em `CONTRIBUICOES.md`. O hash `b99fbd7` registrado anteri
 - Implementar comparação funcional, filtros, perfil e estados de carregamento e erro.
 - Corrigir assets ausentes, remover o CDN desnecessário e eliminar componentes não utilizados.
 - Garantir que todas as imagens referenciadas existam no projeto.
+
+### Recuperação 3
+
+**Prazo da recuperação:** 15/11/2026  
+**Data da entrega recuperação:** 15/11/2026  
+**Issue:** [#3 — Recuperação — entrega intermediária 3](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-7/issues/3)  
+**Commit avaliado:** `dabc44c`  
+**Nota:** 8,5
+
+| critério                                                             | pontos possíveis | pontos obtidos |
+| -------------------------------------------------------------------- | ---------------: | -------------: |
+| funcionalidades principais da modalidade implementadas e funcionando |              3,0 |            2,0 |
+| roteamento e navegação entre páginas                                 |              2,0 |            2,0 |
+| gerenciamento de estado local e via contexto                         |              2,5 |            2,5 |
+| hooks personalizados                                                 |              2,0 |            1,5 |
+| README e `CONTRIBUICOES.md`                                          |              0,5 |            0,5 |
+| **Total**                                                            |         **10,0** |        **8,5** |
+
+- `ListasProvider` foi implementado e envolve as rotas, com criar, renomear e remover listas e persistência.
+- As rotas de detalhes e listas estão ativas, o CDN foi removido, as imagens foram adicionadas e o perfil abre em um `Offcanvas`.
+- `CONTRIBUICOES.md` registra o commit `b56d7ea` e os commits da etapa.
+- Como a própria issue informa, a comparação efetiva e os filtros não foram implementados.
+- Os hooks não foram citados na issue e mantêm a nota da Entrega 3.
+
+## Entrega 4
+
+**Prazo da entrega:** 15/11/2026  
+**Data da entrega:** 15/11/2026  
+**Commit avaliado:** `dabc44c`  
+**Nota:** 5,0
+
+E4 ampliou o catálogo local e as listas, mas não houve consumo de API.
+
+Testes unitários, tratamento visual de carregamento e erro e validação em tempo de execução dos dados recebidos da API foram transferidos para a entrega final. A nota é o total obtido sobre 7,0, convertido para 10 e arredondado para cima.
+
+### Rubrica aplicada
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| conclusão das funcionalidades mínimas da modalidade                 |              2,0 |            1,5 |
+| consumo da API externa, com tipagem e validação dos dados recebidos |              2,0 |            0,0 |
+| persistência de dados após recarregar a página                      |              1,0 |            1,0 |
+| qualidade do código: scripts `lint` e `format` sem erros            |              1,5 |            1,0 |
+| README e `CONTRIBUICOES.md`                                         |              0,5 |            0,0 |
+| **Total**                                                           |          **7,0** |        **3,5** |
+| **Nota (total ÷ 7 × 10)**                                           |         **10,0** |        **5,0** |
+
+- Nenhum arquivo de `src` faz requisições: os dados vêm de `src/data/marcas.ts`, que traz o comentário “ainda não aplicamos a API”.
+- O README descreve `src/services/fipe.ts` e `src/types/fipe.ts` como prontos, mas esses arquivos não existem no commit avaliado nem em outra branch.
+- Listas (criar, renomear e remover), favoritos e perfil persistem no `localStorage` com validação.
+- Falta busca ou filtro.
+- `npm run lint` passa, mas `prettier --check .` aponta 27 arquivos, inclusive em `src`.
+- O README descreve arquivos inexistentes, e `CONTRIBUICOES.md` lista commits sem separá-los por entrega.
+
+### Conferência das contribuições
+
+Os commits da etapa são de Vitor (18, com os nomes `vitoraugustosz`, `AugSZ` e `Vitor Augusto`) e Raul (3).
+
+### Pontos a corrigir
+
+- Implementar o consumo da API da FIPE, com tipagem dos dados recebidos.
+- Implementar busca ou filtro no catálogo.
+- Executar `npm run format`.
+- Manter o README coerente com o código e organizar `CONTRIBUICOES.md` por entrega.
