@@ -542,6 +542,438 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
     },
   },
 
-  
+'ford-ka': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 11.4, // 1.0 8V Zetec Rocam Flex (2ª geração), gasolina
+      consumoEstradaKmL: 14.6,
+      manutencaoPreventivaAnual: 1150, // [estimado]
+      manutencaoReparoAnual: 350, // [estimado]
+      maiorReparoPlausivel: 3800, // [estimado] ex.: retífica do motor por superaquecimento (válvula termostática)
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (corrente de comando durável, mas arrefecimento exige atenção)
+      simplicidade: 8.5,
+      pecas: 9.0,
+      maoDeObra: 9.0,
+      anunciosTotal: 10,
+      anunciosRuins: 4,
+    },
+    adequacao: {
+      esforcoDiario: 7.0, // muito ágil e fácil de estacionar, embora versões básicas não tenham direção hidráulica
+      tecnologia: 4.5,
+      conforto: 6.0,
+      espacoInterno: 5.0, // homologado para 4 ocupantes e banco traseiro compacto
+      potenciaCv: 69, // 1.0 8V Zetec Rocam Flex (gasolina)
+      portaMalasLitros: 263,
+      aparencia: 8,
+      desejabilidade: 7.5, // [estimado]
+      historia: 9,
+      conceito: 9,
+    },
+  },
+
+  'ford-fiesta': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.8, // 1.6 8V Zetec Rocam Flex (manual), gasolina
+      consumoEstradaKmL: 13.0,
+      manutencaoPreventivaAnual: 1250, // [estimado]
+      manutencaoReparoAnual: 380, // [estimado]
+      maiorReparoPlausivel: 4200, // [estimado] ex.: retífica do motor por superaquecimento (válvula termostática)
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (corrente de comando robusta, mas arrefecimento pede cuidado)
+      simplicidade: 8.5,
+      pecas: 9.0,
+      maoDeObra: 9.0,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 7.5, // bom comportamento dinâmico e direção hidráulica precisa
+      tecnologia: 5.0,
+      conforto: 7.0,
+      espacoInterno: 6.5,
+      potenciaCv: 101, // 1.6 8V Zetec Rocam Flex (gasolina)
+      portaMalasLitros: 305, // hatch (487 L no sedã)
+      aparencia: 7,
+      desejabilidade: 8.0, // [estimado]
+      historia: 8,
+      conceito: 7,
+    },
+  },
+
+  'ford-focus': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 8.7, // 2.0 16V Duratec Flex (Mk2, manual), gasolina
+      consumoEstradaKmL: 12.3,
+      manutencaoPreventivaAnual: 1700, // [estimado]
+      manutencaoReparoAnual: 500, // [estimado]
+      maiorReparoPlausivel: 6000, // [estimado] ex.: revisão completa da suspensão traseira multilink ou câmbio automático/Powershift
+    },
+    manutencao: {
+      confiabilidade: 8.0, // nota da equipe, 0 a 10 (motor Duratec com corrente de comando muito durável; evitar Powershift nos Mk3)
+      simplicidade: 6.5, // suspensão independente multilink e eletrônica embarcada mais complexas
+      pecas: 7.5, // mecânica compartilhada, porém componentes de suspensão e acabamento têm custo de médio
+      maoDeObra: 8.0,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // direção eletro-hidráulica precisa e excelente dirigibilidade
+      tecnologia: 7.0, // partida por botão, ar digital dual-zone, controle de tração/estabilidade nas versões topo
+      conforto: 8.5, // referência na categoria pelo acerto da suspensão multilink
+      espacoInterno: 8.0,
+      potenciaCv: 143, // 2.0 16V Duratec Flex (gasolina)
+      portaMalasLitros: 328, // hatch (526 L no sedã)
+      aparencia: 8,
+      desejabilidade: 8.5, // [estimado]
+      historia: 7,
+      conceito: 8,
+    },
+  },
+
+'ford-ecosport': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.2, // 1.6 8V Zetec Rocam Flex (1ª geração, manual), gasolina
+      consumoEstradaKmL: 11.8,
+      manutencaoPreventivaAnual: 1400, // [estimado]
+      manutencaoReparoAnual: 420, // [estimado]
+      maiorReparoPlausivel: 4800, // [estimado] ex.: retífica do motor por superaquecimento ou revisão de suspensão
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (mecânica Zetec Rocam robusta, mas arrefecimento pede atenção)
+      simplicidade: 8.0,
+      pecas: 8.5, // mecânica compartilhada com Fiesta, porém itens externos específicos são mais caros
+      maoDeObra: 9.0,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 7.5, // posição elevada, boa visibilidade e altura livre do solo para pisos ruins
+      tecnologia: 5.0,
+      conforto: 7.0, // absorve bem buracos, mas isolamento acústico e acabamento são simples
+      espacoInterno: 7.0,
+      potenciaCv: 101, // 1.6 8V Zetec Rocam Flex (gasolina)
+      portaMalasLitros: 296, // 1ª geração (362 L na 2ª geração)
+      aparencia: 7,
+      desejabilidade: 8.5, // [estimado]
+      historia: 7,
+      conceito: 7,
+    },
+  },
+
+  'renault-megane': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.5, // 1.6 16V Hi-Flex (2ª geração, manual), gasolina
+      consumoEstradaKmL: 13.0,
+      manutencaoPreventivaAnual: 1550, // [estimado]
+      manutencaoReparoAnual: 480, // [estimado]
+      maiorReparoPlausivel: 5500, // [estimado] ex.: retífica do motor K4M ou reparo no câmbio automático AL4
+    },
+    manutencao: {
+      confiabilidade: 7.0, // nota da equipe, 0 a 10 (motor K4M durável na versão manual, mas eletrônica e bobinas pedem atenção)
+      simplicidade: 6.5, // cofre apertado, cartão-chave e arquitetura elétrica mais complexa
+      pecas: 7.5, // mecânica K4M compartilhada, porém lataria e acabamento têm custo mais alto
+      maoDeObra: 7.5,
+      anunciosTotal: 10,
+      anunciosRuins: 2,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // direção elétrica leve e excelente conforto de rodagem
+      tecnologia: 7.0, // cartão-chave, partida por botão, piloto automático e computador de bordo
+      conforto: 8.5, // referência em maciez de suspensão e isolamento acústico na faixa de preço
+      espacoInterno: 8.0,
+      potenciaCv: 110, // 1.6 16V Hi-Flex (gasolina)
+      portaMalasLitros: 520, // sedã (também 520 L na perua Grand Tour)
+      aparencia: 9,
+      desejabilidade: 7.5, // [estimado]
+      historia: 7,
+      conceito: 7,
+    },
+  },
+
+  'renault-sandero': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 10.2, // 1.6 8V Hi-Torque Flex (manual), gasolina
+      consumoEstradaKmL: 13.2,
+      manutencaoPreventivaAnual: 1250, // [estimado]
+      manutencaoReparoAnual: 350, // [estimado]
+      maiorReparoPlausivel: 4000, // [estimado] ex.: retífica do motor K7M ou reparo no câmbio
+    },
+    manutencao: {
+      confiabilidade: 8.5, // nota da equipe, 0 a 10 (mecânica K7M e suspensão muito robustas)
+      simplicidade: 8.5,
+      pecas: 9.0, // ampla disponibilidade e compartilhamento com Logan/Duster
+      maoDeObra: 9.0,
+      anunciosTotal: 10,
+      anunciosRuins: 2,
+    },
+    adequacao: {
+      esforcoDiario: 7.5, // suspensão resistente para pisos irregulares e boa visibilidade
+      tecnologia: 5.0, // central Media Nav nas versões mais equipadas, mas projeto simples
+      conforto: 6.5, // bom acerto de rodagem, porém acabamento simples e isolamento acústico modesto
+      espacoInterno: 8.0, // referência de amplitude entre os hatches compactos
+      potenciaCv: 95, // 1.6 8V Hi-Torque Flex (gasolina)
+      portaMalasLitros: 320,
+      aparencia: 6,
+      desejabilidade: 8.0, // [estimado]
+      historia: 7,
+      conceito: 6,
+    },
+  },
+
+  'renault-clio': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 13.0, // 1.0 16V Hi-Flex (D4D, manual), gasolina
+      consumoEstradaKmL: 16.0,
+      manutencaoPreventivaAnual: 1150, // [estimado]
+      manutencaoReparoAnual: 350, // [estimado]
+      maiorReparoPlausivel: 3800, // [estimado] ex.: retífica do motor D4D ou reparo na caixa de direção
+    },
+    manutencao: {
+      confiabilidade: 8.0, // nota da equipe, 0 a 10 (motor D4D econômico e durável, embora exija cuidado com correia dentada)
+      simplicidade: 8.0,
+      pecas: 8.5, // mecânica amplamente difundida, acabamento/lataria de versões mais antigas um pouco mais caros
+      maoDeObra: 8.5,
+      anunciosTotal: 10,
+      anunciosRuins: 2,
+    },
+    adequacao: {
+      esforcoDiario: 7.0, // leve e ágil na cidade, mas versões de entrada costumam não ter direção hidráulica
+      tecnologia: 4.5, // versões mais antigas traziam airbag duplo de série; nos mais novos (Campus/Expression) ficou mais simples
+      conforto: 6.5, // suspensão macia para um compacto de entrada
+      espacoInterno: 6.0,
+      potenciaCv: 76, // 1.0 16V Hi-Flex (gasolina)
+      portaMalasLitros: 255,
+      aparencia: 9,
+      desejabilidade: 7.5, // [estimado]
+      historia: 9,
+      conceito: 9,
+    },
+  },
+
+  'renault-laguna': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 8.2, // 2.0 16V (F4R, Laguna II), gasolina
+      consumoEstradaKmL: 11.8,
+      manutencaoPreventivaAnual: 2100, // [estimado]
+      manutencaoReparoAnual: 700, // [estimado]
+      maiorReparoPlausivel: 7500, // [estimado] ex.: reparo no câmbio automático DP0/AL4 ou retífica do motor
+    },
+    manutencao: {
+      confiabilidade: 5.5, // nota da equipe, 0 a 10 (motor F4R resistente, mas eletrônica e câmbio automático exigem muita atenção)
+      simplicidade: 5.0, // arquitetura elétrica complexa e cofre apertado
+      pecas: 4.5, // peças mecânicas parcialmente compartilhadas, porém lataria, acabamento e módulos são escassos
+      maoDeObra: 6.0, // requer oficina especializada em franceses mais antigos
+      anunciosTotal: 10,
+      anunciosRuins: 4,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // rodar muito suave e direção leve, apesar do porte de sedã médio-grande
+      tecnologia: 7.5, // cartão-chave, ar digital dual-zone, ESP, sensor de pressão dos pneus e 6 airbags
+      conforto: 9.0, // padrão europeu de isolamento acústico, suspensão e ergonomia
+      espacoInterno: 8.5,
+      potenciaCv: 138, // 2.0 16V F4R (gasolina)
+      portaMalasLitros: 430, // Laguna II liftback (450 L no Laguna I)
+      aparencia: 7,
+      desejabilidade: 5.5, // [estimado]
+      historia: 8,
+      conceito: 8,
+    },
+  },
+
+  'renault-logan': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 10.4, // 1.6 8V Hi-Torque Flex (1ª geração, manual), gasolina
+      consumoEstradaKmL: 13.5,
+      manutencaoPreventivaAnual: 1250, // [estimado]
+      manutencaoReparoAnual: 350, // [estimado]
+      maiorReparoPlausivel: 4000, // [estimado] ex.: retífica do motor K7M ou reparo no câmbio
+    },
+    manutencao: {
+      confiabilidade: 8.5, // nota da equipe, 0 a 10 (mecânica K7M e suspensão extremamente robustas)
+      simplicidade: 8.5,
+      pecas: 9.0, // ampla oferta e compartilhamento direto com Sandero/Duster
+      maoDeObra: 9.0,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 7.5, // direção leve nas versões equipadas, boa visibilidade e suspensão valente
+      tecnologia: 5.0, // central Media Nav nas versões mais recentes, mas projeto focado em simplicidade
+      conforto: 6.5, // suspensões absorvem bem irregularidades, porém acabamento simples e isolamento acústico modesto
+      espacoInterno: 8.5, // referência de espaço para pernas no banco traseiro entre os compactos
+      potenciaCv: 95, // 1.6 8V Hi-Torque Flex (gasolina)
+      portaMalasLitros: 510,
+      aparencia: 4,
+      desejabilidade: 8.0, // [estimado]
+      historia: 7,
+      conceito: 6,
+    },
+  },
+
+  'citroen-c3': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 10.6, // 1.4 8V Flex (TU3JP, 1ª geração, manual), gasolina
+      consumoEstradaKmL: 14.0,
+      manutencaoPreventivaAnual: 1350, // [estimado]
+      manutencaoReparoAnual: 400, // [estimado]
+      maiorReparoPlausivel: 4500, // [estimado] ex.: junta do cabeçote/arrefecimento do motor TU3 ou reparo na direção elétrica
+    },
+    manutencao: {
+      confiabilidade: 7.0, // nota da equipe, 0 a 10 (atenção ao sistema de arrefecimento e eletroventilador)
+      simplicidade: 7.5,
+      pecas: 8.5, // mecânica PSA amplamente compartilhada, porém lataria e acabamento são mais caros
+      maoDeObra: 8.5,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // direção elétrica muito leve de série e excelente agilidade urbana
+      tecnologia: 6.0, // direção elétrica progressiva, computador de bordo e versões Exclusive com ar digital/airbags
+      conforto: 7.5, // boa ergonomia e posição de dirigir elevada, embora suspensão dianteira bata seco em buracos
+      espacoInterno: 6.5,
+      potenciaCv: 80, // 1.4 8V Flex (gasolina)
+      portaMalasLitros: 305,
+      aparencia: 7,
+      desejabilidade: 7.5, // [estimado]
+      historia: 9,
+      conceito: 9,
+    },
+  },
+
+  'citroen-c4': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.4, // 1.6 16V Flex (Hatch, manual), gasolina
+      consumoEstradaKmL: 12.8,
+      manutencaoPreventivaAnual: 1600, // [estimado]
+      manutencaoReparoAnual: 500, // [estimado]
+      maiorReparoPlausivel: 6000, // [estimado] ex.: reparo no câmbio automático AL4 ou retífica do motor
+    },
+    manutencao: {
+      confiabilidade: 7.0, // nota da equipe, 0 a 10 (motor TU5JP4 durável na versão manual; evitar automático AL4)
+      simplicidade: 6.5, // eletrônica embarcada complexa (volante de cubo fixo, sensores) e cofre apertado
+      pecas: 7.5, // mecânica PSA compartilhada, porém lataria e acabamento específico são caros
+      maoDeObra: 7.5,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // direção eletro-hidráulica leve e boa ergonomia
+      tecnologia: 7.5, // painel digital central, volante de cubo fixo, piloto automático e limitador de velocidade de série
+      conforto: 8.5, // ótimo isolamento acústico e estabilidade (embora suspensão traseira bata seco em buracos)
+      espacoInterno: 8.0,
+      potenciaCv: 110, // 1.6 16V Flex (gasolina)
+      portaMalasLitros: 320, // hatch (580 L no sedã Pallas)
+      aparencia: 10,
+      desejabilidade: 7.0, // [estimado]
+      historia: 7,
+      conceito: 7,
+    },
+  },
+
+  'citroen-xsara-picasso': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.2, // 1.6 16V Flex (manual), gasolina
+      consumoEstradaKmL: 12.5,
+      manutencaoPreventivaAnual: 1550, // [estimado]
+      manutencaoReparoAnual: 480, // [estimado]
+      maiorReparoPlausivel: 5500, // [estimado] ex.: revisão do eixo traseiro (barra de torção) ou câmbio automático AL4 (nas 2.0)
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (motor 1.6 TU5JP4 manual é muito robusto; evitar 2.0 automática AL4)
+      simplicidade: 6.5, // cofre apertado, eixo traseiro com barra de torção e arquitetura multiplexada
+      pecas: 7.5, // mecânica compartilhada com linha PSA, porém lataria e acabamento interno são mais escassos
+      maoDeObra: 7.5,
+      anunciosTotal: 10,
+      anunciosRuins: 4,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // posição de dirigir elevada, ótima visibilidade e alavanca de câmbio bem posicionada no painel
+      tecnologia: 6.5, // painel digital central, computador de bordo e ar-condicionado com saída traseira nas versões topo
+      conforto: 8.5, // suspensão macia, bancos individuais amplos e excelente rodagem em viagem
+      espacoInterno: 9.0, // assoalho traseiro plano e três assentos individuais moduláveis
+      potenciaCv: 110, // 1.6 16V Flex (gasolina)
+      portaMalasLitros: 550,
+      aparencia: 6,
+      desejabilidade: 7.0, // [estimado]
+      historia: 7,
+      conceito: 7,
+    },
+  },
+
+  'citroen-c3-picasso': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.8, // 1.6 16V Flex (TU5JP4/EC5, manual), gasolina
+      consumoEstradaKmL: 13.0,
+      manutencaoPreventivaAnual: 1450, // [estimado]
+      manutencaoReparoAnual: 430, // [estimado]
+      maiorReparoPlausivel: 5200, // [estimado] ex.: reparo no câmbio automático AL4/AT8 (nas versões AT) ou retífica do motor
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (motor 1.6 manual é muito robusto; evitar câmbio automático de 4 marchas)
+      simplicidade: 7.0, // mecânica compartilhada, mas cofre compacto e eletrônica embarcada exigem atenção
+      pecas: 7.5, // mecânica PSA farta e acessível, porém lataria, para-brisa panorâmico e acabamento são caros
+      maoDeObra: 8.0,
+      anunciosTotal: 10,
+      anunciosRuins: 4,
+    },
+    adequacao: {
+      esforcoDiario: 8.0, // direção elétrica leve, posição elevada e ótima visibilidade com para-brisa tripartido
+      tecnologia: 6.5, // direção elétrica, computador de bordo e versões Exclusive com ar digital, sensor de chuva/luz e airbags
+      conforto: 7.5, // boa ergonomia e posição de dirigir, mas suspensão firme transmite imperfeições
+      espacoInterno: 8.0, // excelente aproveitamento vertical e bom espaço traseiro para uma minivan compacta
+      potenciaCv: 110, // 1.6 16V Flex (gasolina; 115 cv no EC5 a partir de 2013)
+      portaMalasLitros: 403,
+      aparencia: 6,
+      desejabilidade: 7.0, // [estimado]
+      historia: 7,
+      conceito: 7,
+    },
+  },
+
+  'citroen-xsara': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 9.8, // 1.6 16V (TU5JP4, fase II, manual), gasolina
+      consumoEstradaKmL: 13.4,
+      manutencaoPreventivaAnual: 1450, // [estimado]
+      manutencaoReparoAnual: 450, // [estimado]
+      maiorReparoPlausivel: 5000, // [estimado] ex.: revisão do eixo traseiro autodirecional ou câmbio automático AL4 (nas 2.0)
+    },
+    manutencao: {
+      confiabilidade: 7.5, // nota da equipe, 0 a 10 (motor 1.6 TU5JP4 robusto na versão manual; atenção ao eixo traseiro)
+      simplicidade: 6.5, // eixo traseiro com barra de torção/autodirecional e cofre apertado
+      pecas: 7.0, // mecânica compartilhada com linha PSA, porém lataria e acabamento já são escassos
+      maoDeObra: 7.5,
+      anunciosTotal: 10,
+      anunciosRuins: 4,
+    },
+    adequacao: {
+      esforcoDiario: 7.5, // direção hidráulica bem calibrada e boa agilidade urbana
+      tecnologia: 6.0, // computador de bordo, airbags e freios a disco nas 4 rodas nas versões mais completas
+      conforto: 8.0, // ótimo compromisso entre maciez e estabilidade graças ao eixo traseiro autodirecional
+      espacoInterno: 7.5,
+      potenciaCv: 110, // 1.6 16V TU5JP4 (gasolina)
+      portaMalasLitros: 408, // hatch (517 L na perua Break)
+      aparencia: 6,
+      desejabilidade: 7.0, // [estimado]
+      historia: 8,
+      conceito: 8,
+    },
+  },
 
 };
