@@ -25,7 +25,7 @@ const { faixaRef, rolarParaEsquerda, rolarParaDireita } = useScrollHorizontal();
         </button>
         <div className="carrossel-marca__faixa" ref={faixaRef}>
           {marca.modelos.map((modelo) => (
-            <CardModelo key={modelo.id} modelo={modelo} className="flex-shrink-0 w-25" />
+            <CardModelo key={modelo.id} modelo={modelo} />
           ))}
         </div>
         <button

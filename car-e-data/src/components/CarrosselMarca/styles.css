@@ -5,7 +5,9 @@
 .carrossel-marca__logo {
   display: block;
   height: 3rem;
-  width: auto;
+  width: 7.5rem;
+  object-fit: contain;
+  object-position: left center;
   margin: 0 0 1.25rem var(--espaco-lateral);
 }
 
@@ -22,6 +24,11 @@
   scroll-snap-type: x mandatory;
   scroll-padding-inline: var(--espaco-lateral);
   scrollbar-width: none;
+}
+
+.carrossel-marca__faixa > * {
+  flex: 0 0 clamp(10rem, 42vw, 16rem);
+  scroll-snap-align: start;
 }
 
 .carrossel-marca__faixa::-webkit-scrollbar {
