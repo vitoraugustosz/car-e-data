@@ -16,6 +16,8 @@ export interface FichaTecnica {
 export interface Modelo {
   id: string;
   nome: string;
+  codigoFipe?: string;
+  anoFipe?: string;
   imagem: string;
   imagemHero?: string;
   historia?: string;

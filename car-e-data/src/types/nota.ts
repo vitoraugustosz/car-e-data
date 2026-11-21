@@ -73,6 +73,7 @@ export interface DadosAdequacao {
 }
 
 export interface DadosNota {
+  versoes?: string,
   mercado?: ReferenciaMercado;
   custo?: DadosCusto;
   manutencao?: DadosManutencao;
@@ -100,4 +101,17 @@ export interface ComparacaoArea {
   /** notaA − notaB. Só existe quando as duas notas existem. */
   diferenca?: number;
   vencedor?: Vencedor;
+}
+
+/** Nota de um critério mostrado na comparação. `nota` fica `undefined` quando faltam dados. */
+export interface NotaCriterio {
+  rotulo: string;
+  nota?: number;
+}
+
+/** Como a nota aparece no card: a maior em destaque, a menor apagada, ou normal (empate ou sem dado). */
+export type Destaque = 'destaque' | 'apagado' | 'neutro';
+
+export interface LinhaCriterio extends NotaCriterio {
+  destaque: Destaque;
 }

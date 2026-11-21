@@ -1,8 +1,9 @@
 import { marcas } from '../data/marcas';
 import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
-import type { NotasModelo, ReferenciaMercado } from '../types/nota';
-import { calcularNotas } from './notas';
+import type { NotaCriterio, NotasModelo, ReferenciaMercado } from '../types/nota';
+import { calcularCriterios, calcularNotas } from './notas';
+import { codigosFipe } from '../data/fipe';
 
 export interface ModeloEncontrado {
   marca: Marca;
@@ -34,7 +35,7 @@ export const TEXTO_DADO_INDISPONIVEL = 'Dado não disponível';
 export function buscarModeloPorId(id: string | undefined): ModeloEncontrado | undefined {
   for (const marca of marcas) {
     const modelo = marca.modelos.find((item) => item.id === id);
-    if (modelo) return { marca, modelo };
+    if (modelo) return { marca, modelo: { ...modelo, ...codigosFipe[modelo.id] } };
   }
   return undefined;
 }
@@ -64,6 +65,11 @@ export function notasDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado):
   return calcularNotas(dadosNotaPorModelo[modelo.id], mercadoDaApi);
 }
 
+/** Os seis critérios da comparação (preço, custo, manutenção, consumo, desempenho e adequação). */
+export function criteriosDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado): NotaCriterio[] {
+  return calcularCriterios(dadosNotaPorModelo[modelo.id], mercadoDaApi);
+}
+
 function compararPorNota(a: Modelo, b: Modelo): number {
   const diferenca = (notasDoModelo(b).geral ?? -1) - (notasDoModelo(a).geral ?? -1);
   return diferenca !== 0 ? diferenca : a.nome.localeCompare(b.nome, 'pt-BR');
@@ -72,3 +78,5 @@ function compararPorNota(a: Modelo, b: Modelo): number {
 export function ordenarModelosPorNota(modelos: Modelo[]): Modelo[] {
   return [...modelos].sort(compararPorNota);
 }
+
+
