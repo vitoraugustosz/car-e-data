@@ -1,10 +1,13 @@
 import type {
   AreaNota,
   ComparacaoArea,
+  Destaque,
   DadosAdequacao,
   DadosCusto,
   DadosManutencao,
   DadosNota,
+  LinhaCriterio,
+  NotaCriterio,
   NotasModelo,
   ReferenciaMercado,
 } from '../types/nota';
@@ -44,6 +47,12 @@ export const PARAMETROS_NOTA = {
   /** A partir daqui a nota de potência e de porta-malas chega a 10. */
   referenciaPotenciaCv: 100,
   referenciaPortaMalasLitros: 350,
+  /** Comparação, nota de preço (R$): no `min` a nota é 10; no `max`, 0. */
+  limitesPreco: { min: 10_000, max: 60_000 },
+  /** Comparação, nota de consumo (combustível em R$/mês): no `min` a nota é 10; no `max`, 0. */
+  limitesCombustivelMensal: { min: 300, max: 800 },
+  /** Comparação, nota de desempenho: a partir daqui a potência rende nota 10. */
+  referenciaDesempenhoCv: 150,
   /** Média geométrica ponderada da nota geral. */
   pesosGeral: { custo: 0.5, manutencao: 0.25, adequacao: 0.25 },
 } as const;
@@ -294,4 +303,57 @@ export function compararNotas(a: NotasModelo, b: NotasModelo): ComparacaoArea[] 
     comparar('geral', a.geral, b.geral),
     ...AREAS_NOTA.map((area) => comparar(area, a[area], b[area])),
   ];
+}
+
+/** As seis notas mostradas na comparação, sempre na mesma ordem. */
+export function calcularCriterios(
+  dados: DadosNota | undefined,
+  mercadoDaApi?: ReferenciaMercado,
+): NotaCriterio[] {
+  const { limitesPreco, limitesCombustivelMensal, referenciaDesempenhoCv } = PARAMETROS_NOTA;
+  const notas = calcularNotas(dados, mercadoDaApi);
+  const preco = (mercadoDaApi ?? dados?.mercado)?.preco;
+  const consumoCidade = dados?.custo?.consumoCidadeKmL;
+  const consumoEstrada = dados?.custo?.consumoEstradaKmL;
+  const potencia = dados?.adequacao?.potenciaCv;
+
+  return [
+    { rotulo: 'Preço', nota: ehPositivo(preco) ? notaMenorMelhor(preco, limitesPreco) : undefined },
+    { rotulo: 'Custo', nota: notas.custo },
+    { rotulo: 'Manutenção', nota: notas.manutencao },
+    {
+      rotulo: 'Consumo',
+      nota:
+        ehPositivo(consumoCidade) && ehPositivo(consumoEstrada)
+          ? notaMenorMelhor(
+              custoCombustivelMensal(consumoCidade, consumoEstrada),
+              limitesCombustivelMensal,
+            )
+          : undefined,
+    },
+    {
+      rotulo: 'Desempenho',
+      nota: ehPositivo(potencia) ? notaPorReferencia(potencia, referenciaDesempenhoCv) : undefined,
+    },
+    { rotulo: 'Adequação', nota: notas.adequacao },
+  ];
+}
+
+/** Quem tem a maior nota fica em destaque, quem tem a menor fica apagado. Empate ou falta de dado: neutro. */
+export function destaqueEntre(minha?: number, outra?: number): Destaque {
+  if (minha === undefined || outra === undefined) return 'neutro';
+  const diferenca = minha - outra;
+  if (Math.abs(diferenca) < TOLERANCIA_EMPATE) return 'neutro';
+  return diferenca > 0 ? 'destaque' : 'apagado';
+}
+
+/** Junta cada nota de um carro com o destaque dela frente ao outro carro. */
+export function montarLinhasCriterios(
+  minhas: NotaCriterio[],
+  outras: NotaCriterio[],
+): LinhaCriterio[] {
+  return minhas.map((criterio, indice) => ({
+    ...criterio,
+    destaque: destaqueEntre(criterio.nota, outras[indice]?.nota),
+  }));
 }

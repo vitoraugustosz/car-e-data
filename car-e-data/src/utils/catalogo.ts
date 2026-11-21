@@ -1,8 +1,8 @@
 import { marcas } from '../data/marcas';
 import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
-import type { NotasModelo, ReferenciaMercado } from '../types/nota';
-import { calcularNotas } from './notas';
+import type { NotaCriterio, NotasModelo, ReferenciaMercado } from '../types/nota';
+import { calcularCriterios, calcularNotas } from './notas';
 import { codigosFipe } from '../data/fipe';
 
 export interface ModeloEncontrado {
@@ -63,6 +63,11 @@ export function buscarModelosPorIds(ids: string[]): Modelo[] {
  */
 export function notasDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado): NotasModelo {
   return calcularNotas(dadosNotaPorModelo[modelo.id], mercadoDaApi);
+}
+
+/** Os seis critérios da comparação (preço, custo, manutenção, consumo, desempenho e adequação). */
+export function criteriosDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado): NotaCriterio[] {
+  return calcularCriterios(dadosNotaPorModelo[modelo.id], mercadoDaApi);
 }
 
 function compararPorNota(a: Modelo, b: Modelo): number {
