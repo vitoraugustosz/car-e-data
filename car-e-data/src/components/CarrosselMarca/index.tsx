@@ -1,7 +1,7 @@
 import CardModelo from '../CardModelo';
 import useScrollHorizontal from '../../hooks/useScrollHorizontal';
 import type { Marca } from '../../types/carro';
-import './styles.css';
+import './styles.css'; 
 
 interface CarrosselMarcaProps {
   marca: Marca;
@@ -12,7 +12,11 @@ function CarrosselMarca({ marca }: CarrosselMarcaProps) {
 const { faixaRef, rolarParaEsquerda, rolarParaDireita } = useScrollHorizontal();
 
   return (
-    <section className="carrossel-marca" aria-label={`Modelos ${marca.nome}`}>
+    <section
+      id={`marca-${marca.id}`}
+      className="carrossel-marca"
+      aria-label={`Modelos ${marca.nome}`}
+    >
       <img className="carrossel-marca__logo" src={marca.logo} alt={marca.nome} />
       <div className="carrossel-marca__area">
         <button
