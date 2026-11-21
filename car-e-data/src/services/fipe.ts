@@ -76,18 +76,27 @@ function lerPrecoHistorico(objeto: Objeto): PrecoHistoricoFipe {
   };
 }
 
+
+function lerTextoOpcional(objeto: Objeto, campo: string): string {
+  const valor = objeto[campo];
+  return typeof valor === 'string' || typeof valor === 'number' ? String(valor) : '';
+}
+
 function lerVeiculo(valor: unknown): VeiculoFipe {
   if (!ehObjeto(valor)) throw respostaInvalida();
-  const historico = valor.priceHistory === undefined ? [] : lerLista(valor.priceHistory);
+  const historico = (valor.priceHistory === undefined ? [] : lerLista(valor.priceHistory)).map(
+    lerPrecoHistorico,
+  );
+  const maisRecente = historico[0];
   return {
     brand: lerTexto(valor, 'brand'),
     model: lerTexto(valor, 'model'),
     modelYear: lerNumero(valor, 'modelYear'),
     codeFipe: lerTexto(valor, 'codeFipe'),
     fuel: lerTexto(valor, 'fuel'),
-    price: lerTexto(valor, 'price'),
-    referenceMonth: lerTexto(valor, 'referenceMonth'),
-    priceHistory: historico.map(lerPrecoHistorico),
+    price: lerTextoOpcional(valor, 'price') || (maisRecente?.price ?? ''),
+    referenceMonth: lerTextoOpcional(valor, 'referenceMonth') || (maisRecente?.month ?? ''),
+    priceHistory: historico,
   };
 }
 
@@ -173,3 +182,5 @@ export async function buscarHistoricoPorCodigoFipe(
 ): Promise<VeiculoFipe> {
   return lerVeiculo(await requisitarComCache(`/${tipo}/${codigoFipe}/years/${anoId}/history`));
 }
+
+

@@ -3,6 +3,7 @@ import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
 import type { NotasModelo, ReferenciaMercado } from '../types/nota';
 import { calcularNotas } from './notas';
+import { codigosFipe } from '../data/fipe';
 
 export interface ModeloEncontrado {
   marca: Marca;
@@ -34,7 +35,7 @@ export const TEXTO_DADO_INDISPONIVEL = 'Dado não disponível';
 export function buscarModeloPorId(id: string | undefined): ModeloEncontrado | undefined {
   for (const marca of marcas) {
     const modelo = marca.modelos.find((item) => item.id === id);
-    if (modelo) return { marca, modelo };
+    if (modelo) return { marca, modelo: { ...modelo, ...codigosFipe[modelo.id] } };
   }
   return undefined;
 }
@@ -72,3 +73,5 @@ function compararPorNota(a: Modelo, b: Modelo): number {
 export function ordenarModelosPorNota(modelos: Modelo[]): Modelo[] {
   return [...modelos].sort(compararPorNota);
 }
+
+

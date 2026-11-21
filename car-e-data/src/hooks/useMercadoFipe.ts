@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
 import { buscarHistoricoPorCodigoFipe } from '../services/fipe';
+import type { VeiculoFipe } from '../types/fipe';
 import type { ReferenciaMercado } from '../types/nota';
 import { referenciaMercadoDoHistorico } from '../utils/fipe';
 
 interface EstadoFipe {
   mercado?: ReferenciaMercado;
+  veiculo?: VeiculoFipe;
   carregando: boolean;
   erro?: string;
 }
@@ -22,7 +24,7 @@ export default function useMercadoFipe(codigoFipe?: string, anoId?: string): Est
       .then((veiculo) => {
         if (cancelado) return;
         const mercado = referenciaMercadoDoHistorico(veiculo.priceHistory);
-        setEstado({ mercado, carregando: false });
+        setEstado({ mercado, veiculo, carregando: false });
       })
       .catch((erro: unknown) => {
         if (cancelado) return;
@@ -35,5 +37,6 @@ export default function useMercadoFipe(codigoFipe?: string, anoId?: string): Est
     };
   }, [codigoFipe, anoId]);
 
+/*como posso sonhasf */ 
   return estado;
 }

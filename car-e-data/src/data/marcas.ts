@@ -7,11 +7,15 @@ import type { Marca } from '../types/carro';
         imagem: '/modelos/.png',
         imagemHero: '/hero/.webp',
         historia:
-        '',
+        'texto da história aqui',
         ficha: {
           anoProducao: '',
           motorizacao: '',
+          potencia: ''
+          torque: '',
           carroceria: '',
+          portaMalas: '',
+          precoReferencia: '',
         },
       },
 */
@@ -362,6 +366,8 @@ export const marcas: Marca[] = [
       {
         id: 'peugeot-106',
         nome: '106',
+        codigoFipe: "024028-1",
+        
         imagem: '/modelos/peugeot-106.png',
         imagemHero: '/hero/peugeot-106.webp',
         historia:

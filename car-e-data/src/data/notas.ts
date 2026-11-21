@@ -45,6 +45,7 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
     vieram de pesquisa e servem só para mostrar como a nota é montada. Troque pelos reais.
     Os outros (1696, 307 e 341) já estavam neste arquivo.
   */
+
   'peugeot-307': {
     mercado: { preco: 18_500, depreciacaoAnual: 0.07 }, // [inventado] a API da FIPE substitui
     custo: {

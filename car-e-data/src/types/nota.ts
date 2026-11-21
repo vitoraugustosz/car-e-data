@@ -73,6 +73,7 @@ export interface DadosAdequacao {
 }
 
 export interface DadosNota {
+  versoes?: string,
   mercado?: ReferenciaMercado;
   custo?: DadosCusto;
   manutencao?: DadosManutencao;
