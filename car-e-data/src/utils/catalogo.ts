@@ -72,3 +72,18 @@ function compararPorNota(a: Modelo, b: Modelo): number {
 export function ordenarModelosPorNota(modelos: Modelo[]): Modelo[] {
   return [...modelos].sort(compararPorNota);
 }
+
+function normalizarTexto(texto: string): string {
+  return texto
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+/** Marcas cujo nome contém o termo, ignorando maiúsculas e acentos ("citroen" encontra "Citroën"). */
+export function filtrarMarcasPorNome(termo: string): Marca[] {
+  const busca = normalizarTexto(termo);
+  if (!busca) return marcas;
+  return marcas.filter((marca) => normalizarTexto(marca.nome).includes(busca));
+}

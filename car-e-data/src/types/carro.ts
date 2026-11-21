@@ -33,4 +33,5 @@ export interface Marca {
 export interface ItemMenu {
   rotulo: string;
   caminho: string;
+  comBusca?: boolean;
 }
