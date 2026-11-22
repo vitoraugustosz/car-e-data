@@ -1,0 +1,116 @@
+.busca-catalogo {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.busca-catalogo__lupa {
+  background: transparent;
+  color: var(--cor-texto);
+}
+
+.busca-catalogo__marcas,
+.busca-catalogo__lista-modelos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.busca-catalogo__marcas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem 0.75rem;
+  margin-top: 1rem;
+}
+
+.busca-catalogo__marca {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cor-texto);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.busca-catalogo__icone {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0.6rem;
+  border: 1px solid var(--cor-texto);
+  border-radius: 1rem;
+  background: var(--cor-fundo);
+  transition: box-shadow 0.15s;
+}
+
+.busca-catalogo__icone img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.busca-catalogo__marca:hover .busca-catalogo__icone {
+  box-shadow: 0 0 0 1px var(--cor-texto);
+}
+
+.busca-catalogo__marca[aria-pressed='true'] .busca-catalogo__icone {
+  outline: 2px solid var(--cor-texto);
+  outline-offset: 3px;
+}
+
+.busca-catalogo__marca[aria-pressed='true'] .busca-catalogo__nome {
+  font-weight: 600;
+}
+
+.busca-catalogo__marca:focus-visible {
+  outline: none;
+}
+
+.busca-catalogo__marca:focus-visible .busca-catalogo__icone {
+  outline: 2px solid var(--cor-texto);
+  outline-offset: 3px;
+}
+
+.busca-catalogo__modelos {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.busca-catalogo__lista-modelos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.busca-catalogo__modelo {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.75rem;
+  background: transparent;
+  color: var(--cor-texto);
+  text-align: left;
+  cursor: pointer;
+}
+
+.busca-catalogo__modelo:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.busca-catalogo__modelo[aria-pressed='true'] {
+  border-color: var(--cor-texto);
+  background: var(--cor-texto);
+  color: var(--cor-fundo);
+}
+
+.busca-catalogo__modelo:focus-visible {
+  outline: 2px solid var(--cor-texto);
+  outline-offset: 2px;
+}
