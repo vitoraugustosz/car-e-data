@@ -36,7 +36,11 @@ export const marcas: Marca[] = [
           'O Fiat Palio foi lançado no Brasil em abril de 1996 como fruto do Projeto 178, o primeiro carro mundial da marca desenvolvido para mercados emergentes, desenhado pelo estúdio italiano I.DE.A em conjunto com o Centro de Estilo da Fiat brasileira. Concebido inicialmente para suceder o Uno — que acabou permanecendo em linha devido às altas vendas —, o Palio deu origem a uma família completa com a perua Palio Weekend, o sedã Siena e a picape Strada. Ao longo de duas gerações e várias reestilizações, tornou-se um dos carros mais populares do país, liderando os emplacamentos nacionais em 2014 e tendo sua produção encerrada no final de 2017 para abrir espaço ao Fiat Argo e ao Mobi.',
         ficha: {
           anoProducao: '1996–2012 (primeira geração)',
+          motorizacao: '1.0, 1.3, 1.4, 1.5, 1.6 e 1.8',
+          potencia: '55 cv a 115 cv',
+          torque: '8,3 kgfm a 16,8 kgfm',
           carroceria: 'Hatchback, Station Wagon (Palio Weekend), Sedan (Siena)',
+          portaMalas: '280 L a 290 L (hatch)',
         },
       },
       {
@@ -48,10 +52,26 @@ export const marcas: Marca[] = [
           'O Uno chegou ao Brasil em 1984, a partir de um projeto de Giorgetto Giugiaro lançado na Itália no ano anterior. Compacto, espaçoso para o tamanho e econômico, virou um dos carros mais marcantes da Fiat no país. Em 1990 ganhou a versão Mille, com motor 1.0, que se beneficiou da redução de impostos para carros populares na década seguinte. A primeira geração saiu de linha em 2013, depois de três décadas nas ruas.',
         ficha: {
           anoProducao: '1984–2013 (primeira geração no Brasil)',
+          motorizacao: '1.0, 1.05, 1.3, 1.4 Turbo, 1.5 e 1.6',
+          potencia: '48 cv a 118 cv',
+          torque: '7,4 kgfm a 17,5 kgfm',
           carroceria: 'Hatchback',
+          portaMalas: '290 L',
         },
       },
-      { id: 'fiat-marea', nome: 'Marea', imagem: '/modelos/fiat-marea.png' },
+      {
+        id: 'fiat-marea',
+        nome: 'Marea',
+        imagem: '/modelos/fiat-marea.png',
+        ficha: {
+          anoProducao: '1996–2002 (Europa) e 1998–2007 (Brasil)',
+          motorizacao: '1.6 16V, 1.8 16V, 2.0 20V, 2.0 20V Turbo e 2.4 20V (no Brasil)',
+          potencia: '106 cv a 182 cv',
+          torque: '15,4 kgfm a 27,0 kgfm',
+          carroceria: 'Sedan e Station Wagon (Marea Weekend)',
+          portaMalas: '430 L (sedã) / 500 L (Weekend)',
+        },
+      },
       {
         id: 'fiat-punto',
         nome: 'Punto',
@@ -62,7 +82,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1993–2018',
           motorizacao: '1.4 8V, 1.4 16V, 1.6 16V, 1.8 8V, 1.8 16V',
+          potencia: '85 cv a 152 cv',
+          torque: '12,4 kgfm a 21,1 kgfm',
           carroceria: 'Hatchback',
+          portaMalas: '280 L',
         },
       },
       {
@@ -74,7 +97,11 @@ export const marcas: Marca[] = [
           'O Fiat 500 original foi lançado na Itália em 1957, projetado por Dante Giacosa como um carro popular, compacto e acessível para motorizar o pós-guerra europeu. Tornou-se um ícone global do design e da mobilidade urbana, com sua clássica carroceria de duas portas e motor traseiro. Em 2007, a Fiat reviveu o nome com uma releitura moderna de estilo retrô, desenvolvida sob a direção de Roberto Giolito, que fez sucesso mundialmente e passou a ser comercializada no Brasil a partir de 2009, inicialmente importada da Polônia e posteriormente do México.',
         ficha: {
           anoProducao: '1957–presente',
+          motorizacao: '1.4 8V Fire Evo e 1.4 16V MultiAir (no Brasil)',
+          potencia: '85 cv a 107 cv',
+          torque: '12,4 kgfm a 13,8 kgfm',
           carroceria: 'Hatchback',
+          portaMalas: '185 L',
         },
       },
       {
@@ -86,7 +113,11 @@ export const marcas: Marca[] = [
           'O Fiat Stilo foi apresentado na Europa em 2001 como um hatchback médio para suceder a dupla Bravo e Brava, ganhando também uma versão perua (Multi Wagon) em 2003. Chegou ao Brasil no final de 2002, fabricado em Betim (MG) exclusivamente na carroceria hatchback de cinco portas, destacando-se pelo pacote tecnológico e pela direção elétrica de série. Passou por uma reestilização no mercado brasileiro em 2008, quando recebeu o câmbio automatizado Dualogic, e teve sua produção encerrada em outubro de 2010 após pouco mais de 100 mil unidades feitas no país, sendo substituído pelo Bravo.',
         ficha: {
           anoProducao: '2001–2007 (Europa) e 2002–2010 (Brasil)',
+          motorizacao: '1.8 8V, 1.8 16V e 2.4 20V (Abarth)',
+          potencia: '103 cv a 167 cv',
+          torque: '17,0 kgfm a 22,8 kgfm',
           carroceria: 'Hatchback, Station Wagon (Multi Wagon)',
+          portaMalas: '380 L (hatch)',
         },
       },
     ],
@@ -105,7 +136,11 @@ export const marcas: Marca[] = [
         historia: 'A Meriva foi um monovolume compacto desenvolvido em conjunto pela General Motors do Brasil e pela alemã Opel, utilizando a plataforma do Corsa C. Lançada no mercado brasileiro em 2002 (e na Europa no ano seguinte como Opel/Vauxhall Meriva), foi fabricada em São José dos Campos (SP) e destacava-se pela modularidade interna do sistema FlexSpace, que permitia reconfigurar os bancos traseiros facilmente. Após uma década de vendas expressivas no segmento familiar, teve sua produção encerrada no Brasil em julho de 2012, marcada pela série especial Collection de 500 unidades, sendo substituída pela Chevrolet Spin.',
         ficha: {
           anoProducao: '2002–2012 (Brasil) e 2003–2017 (Europa)',
+          motorizacao: '1.4 8V Econo.Flex, 1.8 8V e 1.8 16V',
+          potencia: '99 cv a 122 cv',
+          torque: '13,2 kgfm a 17,7 kgfm',
           carroceria: 'Monovolume (Minivan compacta)',
+          portaMalas: '390 L',
         },
       },
 
@@ -116,7 +151,11 @@ export const marcas: Marca[] = [
         historia: 'Desenvolvido originalmente pela alemã Opel na Europa em 1982, o Corsa chegou ao Brasil em 1994 em sua segunda geração (Corsa B) para substituir o Chevette. Com linhas arredondadas modernas e injeção eletrônica em todas as versões, revolucionou o segmento dos carros populares no país e deu origem a uma ampla família com sedã, perua (Wagon) e picape. Em 2002 ganhou uma nova geração desenvolvida em conjunto entre Brasil e Alemanha (Corsa C), que conviveu com o modelo antigo — rebatizado de Corsa Classic — até o encerramento da produção da linha Corsa em 2012.',
         ficha: {
           anoProducao: '1994–2012 (Brasil) e 1982–presente (Europa)',
+          motorizacao: '1.0 8V, 1.0 16V, 1.4 8V, 1.6 8V, 1.6 16V e 1.8 8V',
+          potencia: '50 cv a 114 cv',
+          torque: '7,7 kgfm a 17,7 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan, Station Wagon e Picape',
+          portaMalas: '260 L (hatch) / 390 L a 432 L (sedã)',
         },
       },
 
@@ -127,7 +166,11 @@ export const marcas: Marca[] = [
         historia: 'Desenvolvido originalmente pela alemã Opel na Europa em 1988 para suceder o Ascona, o Vectra chegou ao Brasil em 1993 para substituir o Monza como sedã médio-grande da marca. Em 1996 ganhou sua segunda geração no país (Vectra B), que se tornou referência em conforto, aerodinâmica e tecnologia no segmento nacional. Já em 2005 estreou a terceira geração brasileira, construída sobre a plataforma do Astra europeu e acompanhada, a partir de 2007, pela versão hatchback Vectra GT. Sua produção no Brasil foi encerrada em 2011, dando lugar ao Chevrolet Cruze.',
         ficha: {
           anoProducao: '1993–2011 (Brasil) e 1988–2008 (Europa)',
+          motorizacao: '2.0 8V, 2.0 16V, 2.2 8V, 2.2 16V e 2.4 16V',
+          potencia: '110 cv a 150 cv',
+          torque: '17,3 kgfm a 23,7 kgfm',
           carroceria: 'Sedan, Hatchback (Vectra GT no Brasil) e Station Wagon (Europa)',
+          portaMalas: '500 L a 526 L (sedã) / 345 L (Vectra GT)',
         }, 
       },
 
@@ -138,7 +181,11 @@ export const marcas: Marca[] = [
         historia: 'Lançado originalmente na Europa pela Opel em 1991 como sucessor do Kadett, o Astra chegou ao Brasil em 1994 importado da Bélgica nas versões hatchback e perua. Em 1998, passou a ser fabricado em São Caetano do Sul (SP) já em sua segunda geração (Astra G), trazendo direção eletro-hidráulica e versões hatch e sedã. Passou por uma reestilização marcante em 2003 — que deu origem às conhecidas versões esportivas GSi e SS — e adotou motores bicombustível Flexpower em 2004. Com interior robusto e excelente relação custo-benefício, permaneceu em linha no país até agosto de 2011',
          ficha: {
           anoProducao: '1998–2011 (Brasil) e 1991–presente (Europa)',
+          motorizacao: '1.8 8V, 2.0 8V e 2.0 16V',
+          potencia: '110 cv a 140 cv',
+          torque: '17,3 kgfm a 19,7 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan, Station Wagon e Conversível (Europa)',
+          portaMalas: '370 L (hatch) / 460 L (sedã)',
         }, 
       },
     ],
@@ -150,7 +197,20 @@ export const marcas: Marca[] = [
     nome: 'Volkswagen',
     logo: '/marcas/volkswagen.webp',
     modelos: [
-      { id: 'volkswagen-gol', nome: 'Gol', imagem: '/modelos/gol-g2.png',  imagemHero: '/hero/volkswagen-gol.avif' },
+      {
+        id: 'volkswagen-gol',
+        nome: 'Gol',
+        imagem: '/modelos/gol-g2.png',
+        imagemHero: '/hero/volkswagen-gol.avif',
+        ficha: {
+          anoProducao: '1980–2022 (Brasil)',
+          motorizacao: '1.0, 1.3, 1.6, 1.8 e 2.0 (AP, CHT/AE, AT e EA111)',
+          potencia: '50 cv a 145 cv',
+          torque: '7,8 kgfm a 18,8 kgfm',
+          carroceria: 'Hatchback (2 e 4 portas)',
+          portaMalas: '285 L',
+        },
+      },
       {
         id: 'volkswagen-fusca',
         nome: 'Fusca',
@@ -161,7 +221,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1959–1986 e 1993–1996',
           motorizacao: 'Boxer de 4 cilindros, refrigerado a ar',
+          potencia: '36 cv a 65 cv',
+          torque: '8,4 kgfm a 12,0 kgfm',
           carroceria: 'Sedã fastback de 2 portas',
+          portaMalas: '140 L (dianteiro)',
         },
       },
       { id: 'volkswagen-fox', 
@@ -171,7 +234,11 @@ export const marcas: Marca[] = [
         historia: 'O Fox foi um compacto inteiramente projetado e fabricado no Brasil pela Volkswagen sobre a plataforma do Polo, lançado em 2003. Concebido inicialmente para suceder o Gol, acabou posicionado acima dele e abaixo do Polo, destacando-se pela carroceria alta que privilegiava o espaço interno. Deu origem à versão aventureira CrossFox e à perua SpaceFox, além de ter sido exportado para a Europa entre 2005 e 2011 para substituir o Lupo. Passou por duas grandes reestilizações, em 2009 (linha 2010) e em 2014 (linha 2015), e teve sua produção encerrada no Brasil em 2021.',
         ficha: {
           anoProducao: '2003–2021 (Brasil) e 2005–2011 (Europa)',
+          motorizacao: '1.0 8V, 1.0 12V, 1.6 8V e 1.6 16V',
+          potencia: '72 cv a 120 cv',
+          torque: '9,7 kgfm a 16,8 kgfm',
           carroceria: 'Hatchback (3 e 5 portas) e Station Wagon (SpaceFox)',
+          portaMalas: '260 L a 270 L',
         },
       },
 
@@ -183,7 +250,10 @@ export const marcas: Marca[] = [
          ficha: {
           anoProducao: '1975–presente (Europa) e 2002–2014 / 2017–presente (Brasil)',
           motorizacao: '1.0, 1.0 TSI, 1.4 TSI, 1.6 e 2.0 (no Brasil)',
+          potencia: '79 cv a 150 cv',
+          torque: '9,7 kgfm a 25,5 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan e Station Wagon (Europa)',
+          portaMalas: '270 L a 300 L (hatch) / 432 L (sedã)',
         },
       },
     ],
@@ -203,7 +273,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1997–2021 (Brasil) e 1996–2020 (Europa)',
           motorizacao: '1.0, 1.3, 1.5 e 1.6 (no Brasil)',
+          potencia: '53,5 cv a 136 cv',
+          torque: '7,8 kgfm a 16,1 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan (Ka+) e Conversível (StreetKa na Europa)',
+          portaMalas: '186 L a 263 L (hatch) / 445 L (Ka+)',
         },
       },
 
@@ -215,7 +288,10 @@ export const marcas: Marca[] = [
          ficha: {
           anoProducao: '1976–2023 (Europa) e 1996–2019 (Brasil',
           motorizacao: '1.0, 1.0 Supercharger, 1.0 EcoBoost, 1.3, 1.4 16V, 1.5 e 1.6 (no Brasil)',
+          potencia: '60 cv a 130 cv',
+          torque: '8,2 kgfm a 17,3 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan e Van (Europa)',
+          portaMalas: '281 L a 305 L (hatch) / 465 L a 487 L (sedã)',
         },
       },
 
@@ -227,7 +303,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1998–presente (Europa) e 2000–2019 (América do Sul)',
           motorizacao: '1.6, 1.8 e 2.0 (no Brasil)',
+          potencia: '103 cv a 178 cv',
+          torque: '14,8 kgfm a 22,5 kgfm',
           carroceria: 'Hatchback (3 e 5 portas), Sedan, Station Wagon e Conversível (Europa)',
+          portaMalas: '316 L a 350 L (hatch) / 421 L a 526 L (sedã)',
         },
       },
 
@@ -239,7 +318,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2003–2021 (Brasil) e 2003–2022 (Global)',
           motorizacao: '1.0 Supercharger, 1.5, 1.6 e 2.0 (no Brasil)',
+          potencia: '95 cv a 176 cv',
+          torque: '12,6 kgfm a 22,5 kgfm',
           carroceria: 'SUV / Crossover compacto de 5 portas',
+          portaMalas: '296 L (1ª geração) / 362 L (2ª geração)',
         },
       },
     ],
@@ -257,7 +339,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1995–presente (Europa) e 2006–2011 (Brasil)',
           motorizacao: '1.6 8V, 1.6 16V, 2.0 8V e 2.0 16V (no Brasil)',
+          potencia: '90 cv a 138 cv',
+          torque: '13,4 kgfm a 19,2 kgfm',
           carroceria: 'Hatchback, Sedan, Station Wagon (Grand Tour), Coupé e Conversível',
+          portaMalas: '510 L a 520 L (sedã e Grand Tour)',
         },
       },
 
@@ -269,7 +354,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2007–2024 (Brasil) e 2008–presente (Europa, como Dacia Sandero)',
           motorizacao: '1.0 16V, 1.0 12V SCe, 1.6 8V, 1.6 16V e 2.0 16V (R.S.)',
+          potencia: '76 cv a 150 cv',
+          torque: '9,9 kgfm a 20,9 kgfm',
           carroceria: 'Hatchback de 5 portas',
+          portaMalas: '320 L',
         },
       },
 
@@ -283,7 +371,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1990–presente (Europa) e 1999–2016 (Brasil)',
           motorizacao: '1.0 8V, 1.0 16V, 1.6 8V e 1.6 16V (no Brasil); 3.0 V6 (Clio V6 na Europa)',
+          potencia: '59 cv a 115 cv (no Brasil); até 255 cv (Clio V6)',
+          torque: '8,3 kgfm a 16,0 kgfm (no Brasil); 30,6 kgfm (Clio V6)',
           carroceria: 'Hatchback (3 e 5 portas), Sedan e Station Wagon (Europa)',
+          portaMalas: '255 L (hatch) / 510 L (sedã)',
         },
       },
       
@@ -297,11 +388,26 @@ export const marcas: Marca[] = [
        ficha: {
           anoProducao: '1993–2015 (Europa)',
           motorizacao: '2.0 8V, 2.0 16V e 3.0 V6 (no Brasil); 1.6, 1.8, 2.0, 2.2, 3.0 V6 e 3.5 V6 (Europa)',
+          potencia: '115 cv a 210 cv (no Brasil)',
+          torque: '17,1 kgfm a 27,2 kgfm (no Brasil)',
           carroceria: 'Liftback de 5 portas, Station Wagon (Nevada / Grand Tour) e Coupé',
+          portaMalas: '430 L a 450 L (liftback) / 520 L (Nevada)',
         },
       },
       
-      {id: 'renault-scenic', nome: 'Scènic', imagem: '/modelos/renault-scenic.png'},
+      {
+        id: 'renault-scenic',
+        nome: 'Scènic',
+        imagem: '/modelos/renault-scenic.png',
+        ficha: {
+          anoProducao: '1996–presente (Europa) e 1999–2010 (Brasil)',
+          motorizacao: '1.6 16V e 2.0 8V / 2.0 16V (no Brasil)',
+          potencia: '110 cv a 138 cv',
+          torque: '15,1 kgfm a 19,2 kgfm',
+          carroceria: 'Monovolume (Minivan média de 5 portas)',
+          portaMalas: '410 L',
+        },
+      },
 
       {
         id: 'renault-logan',
@@ -313,7 +419,10 @@ export const marcas: Marca[] = [
        ficha: {
           anoProducao: '2004–presente (Europa, como Dacia Logan) e 2007–2024 (Brasil)',
           motorizacao: '1.0 16V, 1.0 12V SCe, 1.6 8V e 1.6 16V (no Brasil)',
+          potencia: '76 cv a 118 cv',
+          torque: '9,9 kgfm a 16,0 kgfm',
           carroceria: 'Sedan, Station Wagon (Logan MCV) e Picape (Europa)',
+          portaMalas: '510 L',
         },
       },
     ],
@@ -335,7 +444,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1998–2012 (Europa) e 2001–2009 (Brasil)',
           motorizacao: '1.0 16V, 1.4 8V, 1.6 8V e 1.6 16V (no Brasil); 1.1, 1.4, 1.6, 2.0 16V e Diesel HDi (Europa)',
+          potencia: '70 cv a 113 cv (no Brasil); até 177 cv (206 RC na Europa)',
+          torque: '9,5 kgfm a 15,5 kgfm (no Brasil)',
           carroceria: 'Hatchback (3 e 5 portas), Station Wagon (206 SW), Coupé Cabriolet (206 CC) e Sedan (mercados específicos)',
+          portaMalas: '245 L (hatch) / 313 L (206 SW)',
         },
       },
 
@@ -347,7 +459,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2001–2008 (Europa) e 2004–2012 (América do Sul)',
           motorizacao: '1.6 16V e 2.0 16V (no Brasil); 1.4, 1.6, 2.0 e Diesel HDi (Europa)',
+          potencia: '110 cv a 151 cv (no Brasil)',
+          torque: '15,0 kgfm a 21,7 kgfm (no Brasil)',
           carroceria: 'Hatchback (3 e 5 portas), Sedan, Station Wagon (SW) e Coupé Cabriolet (CC)',
+          portaMalas: '341 L a 420 L (hatch) / 506 L (sedã) / 520 L (SW)',
         },
       },
 
@@ -359,7 +474,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2006–2014 (Europa) e 2008–2014 (Brasil)',
           motorizacao: '1.4 8V e 1.6 16V (no Brasil); 1.4, 1.6, 1.6 THP e Diesel HDi (Europa)',
+          potencia: '80 cv a 113 cv (no Brasil)',
+          torque: '12,8 kgfm a 15,5 kgfm (no Brasil)',
           carroceria: 'Hatchback (3 e 5 portas), Sedan (Passion), Station Wagon (SW), Coupé Cabriolet (CC na Europa) e Picape (Hoggar)',
+          portaMalas: '245 L (hatch) / 420 L (Passion) / 313 L (SW)',
         },
       },
 
@@ -375,7 +493,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1991–2003 (Europa)',
           motorizacao: '1.0 e 1.4 (no Brasil); 1.0, 1.1, 1.3, 1.4, 1.6 e Diesel (Europa)',
+          potencia: '50 cv a 75 cv (no Brasil); até 120 cv (GTi/S16 na Europa)',
+          torque: '7,5 kgfm a 11,4 kgfm (no Brasil)',
           carroceria: 'Hatchback (3 e 5 portas)',
+          portaMalas: '215 L',
         },
       },
     ]
@@ -394,7 +515,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2002–presente (Europa) e 2003–presente (Brasil)',
           motorizacao: '1.0, 1.2, 1.4 8V, 1.5 8V, 1.6 16V e 1.0 Turbo (no Brasil); 1.1, 1.2, 1.4, 1.6 e Diesel HDi (Europa)',
+          potencia: '71 cv a 130 cv (no Brasil)',
+          torque: '10,0 kgfm a 20,4 kgfm (no Brasil)',
           carroceria: 'Hatchback de 5 portas e Conversível (C3 Pluriel na Europa)',
+          portaMalas: '300 L a 315 L',
         },
       },
 
@@ -406,7 +530,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2004–presente (Europa) e 2007–2020 (América do Sul)',
           motorizacao: '1.6 16V, 2.0 16V e 1.6 THP (no Brasil); 1.2, 1.4, 1.6, 2.0 e Diesel HDi (Europa)',
+          potencia: '110 cv a 173 cv (no Brasil)',
+          torque: '15,0 kgfm a 24,5 kgfm (no Brasil)',
           carroceria: 'Hatchback (3 e 5 portas), Sedan (Pallas e Lounge), Monovolume (Picasso / Grand Picasso) e Crossover',
+          portaMalas: '320 L (hatch) / 580 L (Pallas) / 450 L (Lounge)',
         },
       },
 
@@ -420,7 +547,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '1999–2010 (Europa) e 2001–2012 (Brasil)',
           motorizacao: '1.6 16V e 2.0 16V (no Brasil); 1.6, 1.8, 2.0 e Diesel HDi (Europa)',
+          potencia: '110 cv a 138 cv (no Brasil)',
+          torque: '15,0 kgfm a 20,0 kgfm (no Brasil)',
           carroceria: 'Monovolume (Minivan média de 5 portas)',
+          portaMalas: '550 L',
         },
       },
 
@@ -432,7 +562,10 @@ export const marcas: Marca[] = [
         ficha: {
           anoProducao: '2009–2017 (Europa) e 2011–2015 (Brasil)',
           motorizacao: '1.5 8V e 1.6 16V (no Brasil); 1.4, 1.6 e Diesel HDi (Europa)',
+          potencia: '89 cv a 122 cv (no Brasil)',
+          torque: '13,5 kgfm a 16,4 kgfm (no Brasil)',
           carroceria: 'Monovolume (Minivan compacta de 5 portas)',
+          portaMalas: '403 L',
         },
       },
 
@@ -446,7 +579,10 @@ export const marcas: Marca[] = [
        ficha: {
           anoProducao: '1997–2006 (Europa)',
           motorizacao: '1.6 16V, 1.8 16V e 2.0 16V (no Brasil); 1.4, 1.6, 1.8, 2.0 e Diesel HDi (Europa)',
+          potencia: '110 cv a 167 cv (no Brasil)',
+          torque: '15,0 kgfm a 20,1 kgfm (no Brasil)',
           carroceria: 'Coupé, Hatchback 5 portas, Station Wagon (Break)',
+          portaMalas: '408 L (hatch) / 517 L (Break)',
         },
       },
     ]
