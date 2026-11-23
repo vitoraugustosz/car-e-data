@@ -156,7 +156,17 @@ Aprovado pull request de merge de ``integração/busca`` na main
 ### `ad0033a` — feat(busca): adiciona sistema de busca
 **Autor:** Raul & Vitor· **Data:** 21/11/2026
 #### Raul
-[falta parte do raul]
+Criado o sistema de busca do catálogo, aberto por um ícone de lupa ao lado de "Catálogo" na barra da Home. O ícone abre o mesmo menu lateral (offcanvas) que já existia, e a busca aparece abaixo dos links do menu. Em telas menores que 576px o ícone não aparece na barra, mas o botão hambúrguer abre o mesmo menu com a busca.
+Funcionamento: a barra "Buscar por marca" filtra as marcas pelo nome, ignorando maiúsculas e acentos ("citroen" encontra "Citroën"), e abaixo dela ficam os ícones com o logo de cada marca. Ao selecionar uma marca, o menu rola até a lista de modelos dela, logo abaixo dos ícones. O botão **Pesquisar** fica disponível assim que a marca é escolhida: sem modelo selecionado, fecha o menu e leva a página até o carrossel daquela marca na Home; com um modelo selecionado, leva direto para a página dele. Clicar de novo na marca ou no modelo desfaz a seleção.
+Arquivos:
+- `src/components/BuscaCatalogo/` (`index.tsx` e `styles.css`): painel de busca, com o estado do termo, da marca e do modelo escolhidos, no mesmo estilo dos cards do site.
+- `src/components/IconeBusca/index.tsx`: ícone de lupa em SVG, usado na barra e no campo de busca.
+- `src/utils/catalogo.ts`: nova função `filtrarMarcasPorNome`, mantendo o filtro separado da interface.
+- `src/utils/rolagem.ts`: função `rolarAteElemento`, com rolagem suave (sem animação para quem prefere movimento reduzido).
+- `src/components/BarradeNavegacao/index.tsx`: menu passou a ser controlado por estado (abre pelo ícone e fecha ao pesquisar), com o painel de busca no offcanvas. A rolagem ou a troca de página só acontecem depois que o menu termina de fechar. Também foi corrigido o nome do botão do hambúrguer, que usava `aria-label` (sobrescrito pelo componente) e agora usa a propriedade `label`.
+- `src/components/CarrosselMarca/index.tsx`: cada seção ganhou um `id` (`marca-fiat`, etc.) para a rolagem até ela.
+- `src/data/menu.ts` e `src/types/carro.ts`: campo `comBusca`, que marca o item "Catálogo" para receber o ícone.
+
 
 #### Vitor
 Realizado uma integração adequada entre as informações desatualizadas dos arquivos. Trazendo as informações de ``feat/busca`` para uma branch dedicada de integração. O merge automática alterava muitos arquivos de maneira indesejada, como a ``AVALIACAO.md`` do professor. Ajustado para um merge seguro, e aberto pull request para validação do Raul, que de fato desenvolveu esta parte
@@ -184,10 +194,12 @@ Trazendo todas as funcionalidades da fipe para a branch main
 ### `5066f9e` — refactor(notas): adiciona notas de mais diversos modelos
 **Autor:** Raul · **Data:** 21/11/2026
 [falta texto raul]
+Continuação do preenchimento manual dos dados técnicos e avaliações em `car-e-data/src/data/notas.ts`, concluindo o catálogo com os modelos das marcas Ford, Renault e Citroën. Foram inseridas as estimativas de consumo e manutenção, a contagem de anúncios analisados (`anunciosTotal` e `anunciosRuins`) e as notas subjetivas de adequação (`aparencia`, `desejabilidade`, `historia` e `conceito`), mantendo o bloco `mercado` zerado para ser preenchido futuramente pela API da FIPE.
+
 
 ### `4ea46d7` — refactor(dados): adiciona notas de uma parte dos modelos
 **Autor:** Raul · **Data:** 21/11/2026
-[falta texto raul]
+Adicionados em `car-e-data/src/data/notas.ts` os dados de avaliação e especificações para o cálculo das notas dos modelos das marcas Peugeot, Fiat, Chevrolet  e Volkswagen. O preenchimento cobre os blocos `custo`, `manutencao` (incluindo levantamento de anúncios) e `adequacao` (com notas técnicas e subjetivas), deixando `mercado` zerado como placeholder para a integração com a API da FIPE.
 
 
 ### `e1fb927` — fix(carroselMarca): responsividade no celular
