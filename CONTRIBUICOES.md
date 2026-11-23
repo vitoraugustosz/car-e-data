@@ -27,98 +27,197 @@ Os principais tipos utilizados são:
 ## Commits
 
 ```mermaid
-
 gitGraph
-
-commit id: "1dc0a9e"
-commit id: "01b87f6"
-commit id: "c4cc492"
-commit id: "6974f79"
-commit id: "e9c8e1d" tag: "Avaliação"
-commit id: "efcba64"
-commit id: "e6e8b20"
-commit id: "5088051"
-commit id: "8a855b6"
-commit id: "9e5f558"
-commit id: "4e32ecf"
-commit id: "c34b48b"
-commit id: "945d889"
-commit id: "8ae0375"
-commit id: "05d4c02"
-commit id: "e46d1fd"
-commit id: "d6c06d9"
-commit id: "5aa9c0f" type: HIGHLIGHT tag: "Entrega 1"
-commit id: "775585c" tag: "Avaliação"
-commit id: "0ffcdfd" 
-commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
-commit id: "8a893f4" 
-commit id: "aef25d1" 
-commit id: "a6ca7da"
-commit id: "b14f493" type: HIGHLIGHT tag: "Entrega 2"
-commit id: "89663bb" tag: "Avaliação"
-commit id: "e621659" tag: "Avaliação"
-commit id: "8cb1d26"
-commit id: "4ae64ec"
-commit id: "cb9924c"
-commit id: "d1a410b"
-branch feat/Routes
-checkout feat/Routes
-commit id: "590cdb7"
-commit id: "d7088b5"
-commit id: "65580e9"
-checkout main
-merge feat/Routes id: "d806f03"
-commit id: "0f4b891"
-commit id: "e85dc76"
-commit id: "3e10b12"
-commit id: "7452a76"
-branch Listas
-checkout Listas
-commit id: "3925c9c"
-commit id: "e839b88"
-commit id: "1d5dfdc"
-commit id: "9d89bd9"
-commit id: "1bd9797"
-commit id: "a09f8b7"
-commit id: "9bfdaf5"
-commit id: "e1d4839"
-checkout main
-merge Listas id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec entrega 2"
-commit id: "65c7251" tag: "Avaliação"
-commit id: "88ad04a"
-branch refactor/dados
-checkout refactor/dados
-commit id: "441c270"
-commit id: "35cfa62"
-commit id: "2aa8821"
-checkout Listas
-merge refactor/dados id: "8d5c57c"
-commit id: "af26e3b"
-commit id: "6235530"
-commit id: "a27444a"
-checkout refactor/dados
-commit id: "6f5ca9d"
-checkout Listas
-merge refactor/dados
-checkout main
-merge Listas id: "63b36b5" 
-branch feat/notas
-checkout feat/notas
-commit id: "9d04a81"
-commit id: "890f6e1"
-commit id: "5ebccbb"
-commit id: "c4e046e"
-commit id: "0b71107" 
-checkout main
-merge feat/notas id: "f48e789" type: HIGHLIGHT tag: "Rec Entrega 3"
+  commit id: "1dc0a9e"
+  commit id: "01b87f6"
+  commit id: "c4cc492"
+  commit id: "6974f79"
+  commit id: "e9c8e1d" tag: "Avaliação"
+  commit id: "efcba64"
+  commit id: "e6e8b20"
+  commit id: "5088051"
+  commit id: "8a855b6"
+  branch paralelo
+  checkout paralelo
+  commit id: "9e5f558"
+  checkout main
+  commit id: "4e32ecf"
+  merge paralelo id: "c34b48b"
+  commit id: "945d889"
+  commit id: "8ae0375"
+  commit id: "05d4c02"
+  commit id: "e46d1fd"
+  commit id: "d6c06d9"
+  commit id: "5aa9c0f" type: HIGHLIGHT tag: "Entrega 1"
+  commit id: "775585c" tag: "Avaliação"
+  commit id: "0ffcdfd"
+  commit id: "3cf8523" type: HIGHLIGHT tag: "Rec Entrega 1"
+  commit id: "3bb6aee"
+  commit id: "8a893f4"
+  commit id: "aef25d1"
+  commit id: "a6ca7da"
+  commit id: "b14f493" type: HIGHLIGHT tag: "Entrega 2"
+  commit id: "89663bb" tag: "Avaliação"
+  commit id: "e621659" tag: "Avaliação"
+  commit id: "8cb1d26"
+  commit id: "4ae64ec"
+  commit id: "cb9924c"
+  commit id: "d1a410b"
+  commit id: "590cdb7"
+  commit id: "d7088b5"
+  commit id: "65580e9" tag: "feat/Routes"
+  commit id: "d806f03"
+  commit id: "1ccc32e" tag: "fix/Pages"
+  commit id: "0f4b891"
+  commit id: "e85dc76"
+  commit id: "3e10b12"
+  commit id: "7452a76" tag: "feat/ModeloInfo"
+  commit id: "3925c9c"
+  commit id: "e839b88"
+  commit id: "1d5dfdc"
+  commit id: "9d89bd9"
+  commit id: "1bd9797"
+  commit id: "a09f8b7"
+  commit id: "9bfdaf5"
+  commit id: "e1d4839" tag: "feat/Listas"
+  commit id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec Entrega 2"
+  commit id: "c20ccf7"
+  commit id: "88ad04a"
+  branch refactor/dados
+  checkout refactor/dados
+  commit id: "72ad91a"
+  commit id: "1c8aca8"
+  commit id: "441c270"
+  commit id: "35cfa62"
+  commit id: "2aa8821"
+  checkout main
+  commit id: "65c7251" tag: "Avaliação"
+  merge refactor/dados id: "8d5c57c"
+  commit id: "af26e3b"
+  commit id: "6235530" tag: "fix/ListaProvider"
+  commit id: "a27444a"
+  commit id: "63b36b5"
+  checkout refactor/dados
+  commit id: "6f5ca9d"
+  checkout main
+  commit id: "9d04a81"
+  commit id: "890f6e1"
+  commit id: "5ebccbb"
+  commit id: "c4e046e"
+  commit id: "0b71107"
+  commit id: "f48e789" type: HIGHLIGHT tag: "Rec Entrega 3"
+  branch github-main
+  checkout github-main
+  commit id: "a786e84"
+  commit id: "a3523d6"
+  commit id: "4eb157f"
+  checkout main
+  commit id: "ee08a52"
+  merge github-main id: "dabc44c" type: HIGHLIGHT tag: "Entrega 4"
+  branch feat/fipe
+  checkout feat/fipe
+  commit id: "42eac67"
+  commit id: "44a99ea"
+  commit id: "22f9836"
+  commit id: "b12a472"
+  checkout main
+  commit id: "a2b8dcd" tag: "Avaliação"
+  checkout feat/fipe
+  branch feat/notas
+  branch feat/notas-remoto
+  checkout feat/notas-remoto
+  commit id: "4ea46d7"
+  commit id: "5066f9e"
+  checkout feat/notas
+  commit id: "8c3cc52"
+  commit id: "e1fb927"
+  checkout main
+  merge feat/notas id: "7d53acf"
+  checkout feat/notas
+  merge feat/notas-remoto id: "18d35f1"
+  checkout main
+  merge feat/notas id: "20f79c6"
+  commit id: "f1a6794"
+  branch integracao/busca
+  checkout integracao/busca
+  commit id: "ad0033a"
+  checkout main
+  merge integracao/busca id: "71dc5f0"
 ```
 
 
 ---
-
 ## Commits
 
-### `8ac1bc7` — feat(fipe): adiciona tipos e utilitários da API
+### `71dc5f0` — feat(busca): adiciona sistema de busca
+**Autor:** Raul & Vitor· **Data:** 21/11/2026
+Aprovado pull request de merge de ``integração/busca`` na main
+
+### `ad0033a` — feat(busca): adiciona sistema de busca
+**Autor:** Raul & Vitor· **Data:** 21/11/2026
+#### Raul
+[falta parte do raul]
+
+#### Vitor
+Realizado uma integração adequada entre as informações desatualizadas dos arquivos. Trazendo as informações de ``feat/busca`` para uma branch dedicada de integração. O merge automática alterava muitos arquivos de maneira indesejada, como a ``AVALIACAO.md`` do professor. Ajustado para um merge seguro, e aberto pull request para validação do Raul, que de fato desenvolveu esta parte
+
+### `f1a6794` — Merge branch 'feat/notas'
+**Autor:** Vitor & Raul· **Data:** 21/11/2026
+Corrige a aparência do carrossel de modelos da página inicial. Após a alteração do commit ``e1fb927`` os cards ficavam perfeitos no celular, mas pequenos no computador. O ajuste define a largura dos cards e a caixa dos logos para telas pequenas, mantendo no computador o tamanho que já existia, e a mudança ficou restrita aos arquivos de estilo e ao componente do carrossel.
+> As mudanças foram feitas pelo Raul, apenas o Merge pelo Vitor
+
+### `20f79c6` — Merge branch 'feat/notas'
+**Autor:** Vitor & Raul· **Data:** 21/11/2026
+merge da feat/notas na main. Como o primeiro merge da branch na main já havia levado a integração da FIPE, o card de comparação e o ajuste do carrossel para celular, este segundo merge trouxe o que faltava, ou seja, os dados de notas de mais modelos e o merge anterior da própria branch feitos pelo Raul. Com ele, a main passou a ter o catálogo com notas de vários modelos, o preço vindo da FIPE e o comparativo.
+> As mudanças foram feitas pelo Raul, apenas o Merge pelo Vitor
+
+
+### `18d35f1` — Merge branch 'feat/notas' of https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-7 into feat/notas
+**Autor:** Vitor · **Data:** 21/11/2026
+Merge feito na branch feat/notas, que juntou a versão local da branch com a versão que estava no GitHub. Enquanto o desenvolvimento do card de comparação e da responsividade do carrossel acontecia localmente, foram enviados ao repositório remoto os commits que adicionam os dados de notas de uma parte dos modelos e, depois, de vários outros modelos. O merge reuniu as duas linhas de trabalho em uma só, sem conflito de conteúdo, de modo que a branch passou a ter tanto a parte visual da comparação quanto os dados de notas de mais modelos.
+
+### `7d53acf` — Merge branch 'feat/notas'
+**Autor:** Vitor · **Data:** 21/11/2026
+Trazendo todas as funcionalidades da fipe para a branch main
+
+
+### `5066f9e` — refactor(notas): adiciona notas de mais diversos modelos
+**Autor:** Raul · **Data:** 21/11/2026
+[falta texto raul]
+
+### `4ea46d7` — refactor(dados): adiciona notas de uma parte dos modelos
+**Autor:** Raul · **Data:** 21/11/2026
+[falta texto raul]
+
+
+### `e1fb927` — fix(carroselMarca): responsividade no celular
+**Autor:** Vitor · **Data:** 21/11/2026
+Correção rápida. Ao conseguir criar um link pelo vs code da porta utilizada para rodar nosso projeto, pude acessar pelo celular e encontrar dificuldade na leitura da página principal. Antes, a logo ocupava a largura natural do espaço disponível. Agora, ele passa a ter uma largura fixa de 7.5rem (geralmente equivalente a 120px), independentemente do tamanho original da imagem. 
+Além de configurara os itens do carrossel para terem uma largura flexível e um alinhamento na rolagem. Impedindo que os cards estiquem ou encolham, garantindo que ocupem 42% da largura da tela (respeitando um tamanho mínimo de 10rem no celular e máximo de 16rem no computador) para deixar sempre uma pontinha do próximo item visível. Além disso, o scroll-snap-align: start faz com que, ao soltar a rolagem, o card mais próximo trave perfeitamente alinhado à esquerda, sem parar cortado pela metade.
+
+### `8c3cc52` — feat(CARDCOMPARACAO): padrão estético de comparação entre modelos
+**Autor:** Vitor · **Data:** 21/11/2026
+Criado um novo card para comparação entre modelos na manhã do dia 21. Ideia é mostrar a comparação entre os modelos das principais notas e índices para o usuário analisar. com uma difernça estética entre melhor e pior nota. As notas não funcionam ainda, apenas com o preço, já que os modelos ainda não possuem notas próprias, apenas o preço, que vem direto da API FIPE, por isso a comparação fica incompleta.
+
+### `b12a472` — fix(API FIPE): api funcional e mostrando na tela de modelo
+**Autor:** Vitor · **Data:** 20/11/2026
+API se torna funcional, com a requisição sendo feita a partir de um token e agora, aparecendo na tela ``ModeloInfo`` de cada carro, onde extrai ``ConteudoModelo``, consulta o hook, mostra carregamento, erro e aviso de preço atualizado, e preenche o preço de referência da tabela de ficha com o valor da FIPE; a nota de custo passa a usar o mercado vindo da API além de um alerta do bootstrap padrão, informando se a FIPE foi devidamente consultada ou não teve a resposta adequada.
+Como a FIPE trabalha com um código de cada versão de cada modelo em cada ano, adicionei no ``types/carro.ts`` a entrada ``codigoFipe`` e ``anoFipe``, que vem do export de ``data/fipe.ts``.
+``buscarModeloPorId`` de `` utils/catalogo.ts`` junta ao modelo os códigos de ``data/fipe.ts``.
+Foi feita uma alteração em ``serives/fipe.ts``, onde ``lerVeiculo`` passa a aceitar respostas do histórico sem price/referenceMonth, usando o preço mais recente do priceHistory.
+Ajustado variáveis de ambiente no .env e .env.example
+
+### `22f9836` — feat(hook fipe)
+**Autor:** Vitor · **Data:** 20/11/2026
+Criado o hook personalisado ``hooks/useMercadoFipe.ts``, do qual consulta o histórico de preços pelo código FIPE do modelo e devolve preço e depreciação anual (mercado), junto com os estados de carregamento e erro
+``services/fipe.ts:`` cliente da API da FIPE (fipe.api.br v2) com leitura validada das respostas (sem any), erro próprio (ErroFipe), cache de requisições por sessão e suporte opcional a token via VITE_FIPE_TOKEN e VITE_FIPE_BASE_URL
+
+### `44a99ea` — chore: script para pegar código fipe dos modelos
+**Autor:** Vitor · **Data:** 20/11/2026
+Com ajuda de modelo de linguagem de inteligência articial, foi criado um script para gerar o export ideal para modelo com o código da fipe respectivo da versão considerada.
+O export então é colocado em um novo arquivo, ``data/fipe.ts`` para poder consultar e pegar as informações diretamente de cada modelo ao importar esse arquivo
+
+### `42eac67` — feat(fipe): adiciona tipos e utilitários da API
 **Autor:** Vitor · **Data:** 16/11/2026
 Foram criados dois arquivos que preparam o projeto para receber dados da API da FIPE, sem ainda usá-la nas telas. O objetivo é que, quando a API for ligada, o preço e a depreciação do carro entrem direto no cálculo da nota de custo, sem precisar preencher esses dois valores à mão em data/notas.ts.
 src/types/fipe.ts: tipos, descreve o formato dos dados que a API FIPE devolve em typescript.
