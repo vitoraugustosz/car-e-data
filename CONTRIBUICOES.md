@@ -143,11 +143,22 @@ gitGraph
   commit id: "ad0033a"
   checkout main
   merge integracao/busca id: "71dc5f0"
+  commit id: "fe6efe1"
+  commit id: "669741b"
 ```
 
 
 ---
 ## Commits
+
+### `HASH` — test(componentes): testes de NotaGeral, TabelaFicha, CardModelo e CardComparacao
+**Autor:** Vitor · **Data:** 23/11/2026
+
+Adicionados testes unitários de componentes visuais, exigidos pelo professor. Foi configurado o Vitest com ambiente jsdom e a Testing Library (`vite.config.ts` e `src/setupTests.ts`), junto do script `npm run test` e das dependências de desenvolvimento necessárias. Foram escritos treze testes em quatro componentes. No `NotaGeral`, verificam a formatação da nota com uma casa decimal, a descrição para leitores de tela e o traço exibido quando a nota está indisponível. Na `TabelaFicha`, verificam uma linha por item da ficha, o destaque em itálico dos dados indisponíveis e o caso de lista vazia. No `CardModelo`, verificam a imagem, o nome, o link para a página do modelo, as ações extras opcionais e a classe adicional. No `CardComparacao`, verificam os dados do card, o destaque em verde da maior nota, o tom cinza da menor e a barra vazia quando falta a nota.
+
+
+### `fe6efe1` — refactor(marcas): adiciona informações faltantes dos modelos de carros
+Adiciona informações faltantes de descrição de motor, porta-malas, história e outros de modelos que não tinham informações
 
 ### `71dc5f0` — feat(busca): adiciona sistema de busca
 **Autor:** Raul & Vitor· **Data:** 21/11/2026
