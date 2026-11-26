@@ -232,6 +232,37 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
     },
   },
 
+  'fiat-marea': {
+      mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+      custo: {
+        consumoCidadeKmL: 7.8, // 2.0 20V Fivetech (manual), gasolina
+        consumoEstradaKmL: 11.2,
+        manutencaoPreventivaAnual: 2200, // 
+        manutencaoReparoAnual: 750, // 
+        maiorReparoPlausivel: 8000, //  ex.: retífica do motor Fivetech 5 cilindros ou troca de correias com remoção do motor
+      },
+      manutencao: {
+        confiabilidade: 5.0, //  (motor Fivetech exige rigor absoluto com óleo e arrefecimento)
+        simplicidade: 4.5, // cofre muito apertado e manutenção complexa (troca de correia exige ferramental específico)
+        pecas: 5.5, // componentes específicos do motor 5 cilindros, lataria e acabamento são caros e mais escassos
+        maoDeObra: 5.5, // requer oficina especializada na linha Fivetech
+        anunciosTotal: 10,
+        anunciosRuins: 6,
+      },
+      adequacao: {
+        esforcoDiario: 7.5, // direção hidráulica bem calibrada e ótimo desempenho, embora embreagem seja mais firme
+        tecnologia: 6.5, // freios a disco nas 4 rodas e opções de ABS, airbags, ar digital e computador de bordo
+        conforto: 8.5, // excelente isolamento acústico, suspensão independente nas 4 rodas e rodar suave
+        espacoInterno: 7.5, // bom conforto dianteiro, mas entre-eixos de 2,54 m limita o espaço traseiro
+        potenciaCv: 142, // 2.0 20V Fivetech (gasolina)
+        portaMalasLitros: 430, // sedã (500 L na perua Weekend)
+        aparencia: 8,
+        desejabilidade: 7.0, // 
+        historia: 10,
+        conceito: 10,
+      },
+    },
+
   'fiat-punto': {
     mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
     custo: {
@@ -446,6 +477,37 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
       desejabilidade: 8.5, // [estimado]
       historia: 8,
       conceito: 10,
+    },
+  },
+
+  'volkswagen-gol': {
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 10.2, // 1.6 AP Mi (2ª geração, manual), gasolina
+      consumoEstradaKmL: 13.6,
+      manutencaoPreventivaAnual: 1150, // 
+      manutencaoReparoAnual: 320, // 
+      maiorReparoPlausivel: 3600, //  ex.: retífica do motor AP ou revisão do câmbio e trambulador
+    },
+    manutencao: {
+      confiabilidade: 8.5, // (motor AP e câmbio muito robustos; atenção a trincas no túnel em unidades judiadas)
+      simplicidade: 9.0,
+      pecas: 9.5, // enorme oferta de peças mecânicas, de lataria e acabamento
+      maoDeObra: 9.5,
+      anunciosTotal: 10,
+      anunciosRuins: 3,
+    },
+    adequacao: {
+      esforcoDiario: 7.0, // engates precisos e agilidade urbana, embora muitas unidades não tenham direção hidráulica
+      tecnologia: 4.0,
+      conforto: 6.0, // ergonomia datada (pedais deslocados) e suspensão firme
+      espacoInterno: 6.5,
+      potenciaCv: 92, // 1.6 AP Mi (gasolina)
+      portaMalasLitros: 285,
+      aparencia: 7,
+      desejabilidade: 8.5, // 
+      historia: 10,
+      conceito: 8,
     },
   },
 
