@@ -157,12 +157,22 @@ gitGraph
   commit id: "0ab7b76"
   commit id: "adf36e6"
   commit id: "0600ac5"
-  
+  commit id: "83496f7"
+  commit id: "dc0c718" type: HIGHLIGHT tag: "Rec Entrega 4"
+  commit id: "d92d261" 
 ```
 
 
 ---
 ## Commits
+
+### `d92d261` — refactor(logo): nova logo mais bonita
+**Autor:** Vitor · **Data:** 26/11/2026
+Correção da logo provisória. Logo antiga mesmo com uma ideia criativa, tinha uma aplicação e uso errado, principalmente em escala, contraste com a tela, e a aplicação na tela. A logo criava peso na tela de um projeto com ideia principal sendo o minimalismo. A logo competia espaço e atenção dos olhos com a foto do modelo. Com isso, foi feita uma logo mais direta, simples e menor, mais limpa aos olhos, fixa no canto, qeu expressa a ideia inicial, mantendo uma unicidade da simbologia já existente na página principal, mais limpa, com linhas mais finas dando menor contraste na tela mas sem desaparecer
+
+### `83496f7` — fix(page 404): correção da página de erro
+**Autor:** Vitor · **Data:** 25/11/2026
+Corrigida página do erro 404 de página não encontrada. Adicionado texto simples padrão e imagem de erro (twingo em dúvida)
 
 ### `0600ac5` — refactor(notas): adiciona notas faltantes
 **Autor:** Raul · **Data:** 25/11/2026
