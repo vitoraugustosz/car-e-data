@@ -64,6 +64,8 @@ export const marcas: Marca[] = [
         nome: 'Marea',
         imagem: '/modelos/fiat-marea.png',
         imagemHero: '/hero/fiat-marea.jpg',
+        historia: 
+          'Apresentado na Europa em 1996 sobre a base da dupla Bravo e Brava para suceder o Tempra, o Fiat Marea chegou ao Brasil em 1998, fabricado em Betim (MG) nas carrocerias sedã e perua (Marea Weekend). Destacou-se no mercado nacional pelo design fluido, bom nível de equipamentos e pelos motores Fivetech de cinco cilindros e 20 válvulas — incluindo a versão esportiva 2.0 20V Turbo —, além das opções 1.8 16V e 1.6 16V introduzidas posteriormente. Apesar do desempenho e do conforto de rodagem elogiados na época, a exigência de manutenção rigorosa desses propulsores, especialmente quanto aos prazos e especificações de troca de óleo, acabou marcando a reputação do modelo no país. Sua produção no Brasil foi encerrada em 2007, dando lugar ao Fiat Linea no segmento de sedãs médios.',
         ficha: {
           anoProducao: '1996–2002 (Europa) e 1998–2007 (Brasil)',
           motorizacao: '1.6 16V, 1.8 16V, 2.0 20V, 2.0 20V Turbo e 2.4 20V (no Brasil)',
@@ -209,6 +211,8 @@ export const marcas: Marca[] = [
         nome: 'Gol',
         imagem: '/modelos/gol-g2.png',
         imagemHero: '/hero/volkswagen-gol.avif',
+        historia: 
+          'Projetado pela engenharia da Volkswagen no Brasil para suceder o Fusca e a Brasília, o Gol foi lançado em maio de 1980, inicialmente equipado com motor 1.3 refrigerado a ar. Ao longo da década de 1980, ganhou motores refrigerados a água da família AP, deu origem a uma família completa — formada pelo sedã Voyage, pela perua Parati e pela picape Saveiro — e marcou época em 1989 com o Gol GTI, primeiro carro nacional produzido em série com injeção eletrônica. Em 1994 estreou sua segunda geração, popularmente conhecida como "Gol Bola" pelas linhas arredondadas, que passou por reestilizações importantes (G3 e G4) antes da chegada de uma nova plataforma com motores transversais em 2008 (G5). Líder de vendas no mercado brasileiro por 27 anos consecutivos e automóvel mais produzido da história do país, teve sua fabricação encerrada em dezembro de 2022 com a série especial Last Edition, abrindo espaço para o Polo Track.',
         ficha: {
           anoProducao: '1980–2022 (Brasil)',
           motorizacao: '1.0, 1.3, 1.6, 1.8 e 2.0 (AP, CHT/AE, AT e EA111)',
