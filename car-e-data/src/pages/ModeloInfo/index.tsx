@@ -20,7 +20,7 @@ interface ConteudoModeloProps {
 
 function ConteudoModelo({ marca, modelo }: ConteudoModeloProps) {
   const { mercado, veiculo, carregando, erro } = useMercadoFipe(modelo.codigoFipe, modelo.anoFipe);
-console.log(veiculo?.price, veiculo?.referenceMonth, mercado, carregando, erro);
+  console.log(veiculo?.price, veiculo?.referenceMonth, mercado, carregando, erro);
   const imagemHeroPadrao = `/hero/padrao/${marca.nome}.webp`;
   const notas = notasDoModelo(modelo, mercado);
   const precoReferencia = veiculo
@@ -84,7 +84,13 @@ function ModeloInfo() {
 
   if (!encontrado) return <NotFound />;
 
-  return <ConteudoModelo key={encontrado.modelo.id} marca={encontrado.marca} modelo={encontrado.modelo} />;
+  return (
+    <ConteudoModelo
+      key={encontrado.modelo.id}
+      marca={encontrado.marca}
+      modelo={encontrado.modelo}
+    />
+  );
 }
 
 export default ModeloInfo;

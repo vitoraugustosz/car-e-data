@@ -1,5 +1,3 @@
-
-
 /*
 
 Notas geradas até o momento com base no modelo matemático desenvolvido no meu documento abaixo, se tiver interesse:
@@ -7,8 +5,6 @@ Notas geradas até o momento com base no modelo matemático desenvolvido no meu 
 https://docs.google.com/document/d/1ZvL9fC0pYDKZtVOtNT2M4BRR7YGTXI9sDzwSaggLD18/edit?usp=sharing
 Lógica existe, falta aplicação e consumo da API 
 */
-
-
 
 /** Áreas que recebem nota própria, além da nota geral. */
 export type AreaNota = 'custo' | 'manutencao' | 'adequacao';
@@ -73,7 +69,7 @@ export interface DadosAdequacao {
 }
 
 export interface DadosNota {
-  versoes?: string,
+  versoes?: string;
   mercado?: ReferenciaMercado;
   custo?: DadosCusto;
   manutencao?: DadosManutencao;

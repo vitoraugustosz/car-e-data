@@ -1,5 +1,5 @@
 function NotFound() {
-    return <h2>Não achei</h2>
-} 
+  return <h2>Não achei</h2>;
+}
 
-export default NotFound
+export default NotFound;

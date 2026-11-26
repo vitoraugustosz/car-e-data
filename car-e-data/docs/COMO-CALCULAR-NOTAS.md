@@ -20,16 +20,16 @@ Tudo está em `src/utils/notas.ts`. Os limites e pesos ficam em `PARAMETROS_NOTA
 
 Mede o quanto o carro pesa no bolso, em duas partes: **custo por mês (K)** e **dinheiro necessário para começar (capital inicial)**.
 
-| Passo | Conta | Resultado |
-| --- | --- | --- |
-| Litros por mês | 600 km cidade ÷ 9 km/l + 400 km estrada ÷ 12,5 km/l | 66,7 l + 32 l |
-| Combustível (Cg) | 98,7 l × R$ 6,47 | **R$ 638,37/mês** |
-| Custo inicial (C0) | R$ 18.500 × 1,03 (3% de burocracia) | R$ 19.055 |
-| Revenda em 5 anos (V_H) | 18.500 × (1 − 0,07)^5 | R$ 12.870 |
-| Perda de valor por mês | (19.055 − 12.870) ÷ 60 meses | R$ 103,08/mês |
-| Manutenção por mês | (1.696 + 307) ÷ 12 | R$ 166,92/mês |
-| **K** | 103,08 + 166,92 + 638,37 | **R$ 908,37/mês** |
-| Capital inicial | C0 + maior reparo plausível = 19.055 + 6.000 | R$ 25.055 |
+| Passo                   | Conta                                               | Resultado         |
+| ----------------------- | --------------------------------------------------- | ----------------- |
+| Litros por mês          | 600 km cidade ÷ 9 km/l + 400 km estrada ÷ 12,5 km/l | 66,7 l + 32 l     |
+| Combustível (Cg)        | 98,7 l × R$ 6,47                                    | **R$ 638,37/mês** |
+| Custo inicial (C0)      | R$ 18.500 × 1,03 (3% de burocracia)                 | R$ 19.055         |
+| Revenda em 5 anos (V_H) | 18.500 × (1 − 0,07)^5                               | R$ 12.870         |
+| Perda de valor por mês  | (19.055 − 12.870) ÷ 60 meses                        | R$ 103,08/mês     |
+| Manutenção por mês      | (1.696 + 307) ÷ 12                                  | R$ 166,92/mês     |
+| **K**                   | 103,08 + 166,92 + 638,37                            | **R$ 908,37/mês** |
+| Capital inicial         | C0 + maior reparo plausível = 19.055 + 6.000        | R$ 25.055         |
 
 Cada valor vira uma nota de 0 a 10 por uma régua linear (`notaMenorMelhor`):
 
@@ -62,25 +62,25 @@ Adequação = √(A_concreta · A_subjetiva)
 
 **A_concreta = 7,49**: média ponderada de seis itens.
 
-| Item | Nota usada | Peso |
-| --- | ---: | ---: |
-| Esforço diário | 7,0 | 0,32 |
-| Tecnologia | 5,5 | 0,17 |
-| Conforto | 7,5 | 0,20 |
-| Potência | 10 (110 cv ≥ 100 cv de referência) | 0,14 |
-| Espaço interno | 8,0 | 0,10 |
-| Porta-malas | 9,74 (341 l ÷ 350 l de referência) | 0,04 |
+| Item           |                         Nota usada | Peso |
+| -------------- | ---------------------------------: | ---: |
+| Esforço diário |                                7,0 | 0,32 |
+| Tecnologia     |                                5,5 | 0,17 |
+| Conforto       |                                7,5 | 0,20 |
+| Potência       | 10 (110 cv ≥ 100 cv de referência) | 0,14 |
+| Espaço interno |                                8,0 | 0,10 |
+| Porta-malas    | 9,74 (341 l ÷ 350 l de referência) | 0,04 |
 
 Potência e porta-malas usam `notaPorReferencia`: `10 · min(1, valor ÷ referência)`. Passou da referência, é 10.
 
 **A_subjetiva = 6,63**: as notas que a equipe define "no martelo".
 
-| Item | Nota | Peso |
-| --- | ---: | ---: |
-| Aparência | 7,5 | 0,25 |
-| Desejabilidade | 6,0 | 0,45 |
-| História | 6,5 | 0,10 |
-| Conceito | 7,0 | 0,20 |
+| Item           | Nota | Peso |
+| -------------- | ---: | ---: |
+| Aparência      |  7,5 | 0,25 |
+| Desejabilidade |  6,0 | 0,45 |
+| História       |  6,5 | 0,10 |
+| Conceito       |  7,0 | 0,20 |
 
 ```
 Adequação = √(7,49 · 6,63) = 7,04

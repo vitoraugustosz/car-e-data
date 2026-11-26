@@ -70,7 +70,7 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
       espacoInterno: 8, // [inventado]
       potenciaCv: 110, // [inventado]
       portaMalasLitros: 341,
-      aparencia: 7.5, // [inventado] 
+      aparencia: 7.5, // [inventado]
       desejabilidade: 6, // [inventado]
       historia: 6.5, // [inventado]
       conceito: 7, // [inventado]
@@ -78,37 +78,37 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
   },
 
   'peugeot-207': {
-  mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
-  custo: {
-    consumoCidadeKmL: 10.6, // 1.4 flex, gasolina
-    consumoEstradaKmL: 13.7,
-    manutencaoPreventivaAnual: 1500, // [estimado]
-    manutencaoReparoAnual: 450, // [estimado]
-    maiorReparoPlausivel: 5000, // [estimado] ex.: junta do cabeçote ou eixo traseiro
+    mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
+    custo: {
+      consumoCidadeKmL: 10.6, // 1.4 flex, gasolina
+      consumoEstradaKmL: 13.7,
+      manutencaoPreventivaAnual: 1500, // [estimado]
+      manutencaoReparoAnual: 450, // [estimado]
+      maiorReparoPlausivel: 5000, // [estimado] ex.: junta do cabeçote ou eixo traseiro
+    },
+    manutencao: {
+      confiabilidade: 4.5, // nota da equipe, 0 a 10
+      simplicidade: 5.5,
+      pecas: 6,
+      maoDeObra: 6.5,
+      anunciosTotal: 10,
+      anunciosRuins: 2,
+    },
+    adequacao: {
+      esforcoDiario: 7.5,
+      tecnologia: 5.5,
+      conforto: 8.5,
+      espacoInterno: 6.5,
+      potenciaCv: 80, // gasolina
+      portaMalasLitros: 270,
+      aparencia: 7,
+      desejabilidade: 9, // [estimado]
+      historia: 6,
+      conceito: 6,
+    },
   },
-  manutencao: {
-    confiabilidade: 4.5, // nota da equipe, 0 a 10
-    simplicidade: 5.5,
-    pecas: 6,
-    maoDeObra: 6.5,
-    anunciosTotal: 10, 
-    anunciosRuins: 2, 
-  },
-  adequacao: {
-    esforcoDiario: 7.5,
-    tecnologia: 5.5,
-    conforto: 8.5,
-    espacoInterno: 6.5,
-    potenciaCv: 80, // gasolina
-    portaMalasLitros: 270,
-    aparencia: 7, 
-    desejabilidade: 9, // [estimado]
-    historia: 6, 
-    conceito: 6, 
-  },
-},
 
-'peugeot-206': {
+  'peugeot-206': {
     mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
     custo: {
       consumoCidadeKmL: 10.5, // 1.4 8V flex, gasolina
@@ -133,13 +133,13 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
       potenciaCv: 80, // 1.4 8V flex (gasolina)
       portaMalasLitros: 245,
       aparencia: 7,
-      desejabilidade: 7.5, 
+      desejabilidade: 7.5,
       historia: 8,
       conceito: 9,
     },
   },
 
-'peugeot-106': {
+  'peugeot-106': {
     mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
     custo: {
       consumoCidadeKmL: 12.5, // 1.0 8V, gasolina
@@ -542,7 +542,7 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
     },
   },
 
-'ford-ka': {
+  'ford-ka': {
     mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
     custo: {
       consumoCidadeKmL: 11.4, // 1.0 8V Zetec Rocam Flex (2ª geração), gasolina
@@ -635,7 +635,7 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
     },
   },
 
-'ford-ecosport': {
+  'ford-ecosport': {
     mercado: { preco: 0, depreciacaoAnual: 0 }, // a API da FIPE substitui este bloco
     custo: {
       consumoCidadeKmL: 9.2, // 1.6 8V Zetec Rocam Flex (1ª geração, manual), gasolina
@@ -975,5 +975,4 @@ export const dadosNotaPorModelo: Record<string, DadosNota> = {
       conceito: 8,
     },
   },
-
 };

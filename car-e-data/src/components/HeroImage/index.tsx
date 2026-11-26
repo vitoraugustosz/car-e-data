@@ -20,13 +20,7 @@ function TituloMarca() {
     </h1>
   );
 }
-function HeroImage({
-  imagem,
-  imagemReserva,
-  titulo,
-  subtitulo,
-  children,
-}: HeroImageProps) {
+function HeroImage({ imagem, imagemReserva, titulo, subtitulo, children }: HeroImageProps) {
   const imagens = [imagem, imagemReserva].filter(Boolean).map((url) => `url(${url})`);
 
   return (
@@ -39,4 +33,4 @@ function HeroImage({
     </header>
   );
 }
-export default HeroImage
+export default HeroImage;

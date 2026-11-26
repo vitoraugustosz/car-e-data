@@ -29,4 +29,4 @@ function NotaGeral({ nota }: NotaGeralProps) {
   );
 }
 
-export default NotaGeral
+export default NotaGeral;

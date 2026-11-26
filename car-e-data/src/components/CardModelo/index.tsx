@@ -12,11 +12,7 @@ interface CardModeloProps {
 
 export default function CardModelo({ modelo, className = '', acoes }: CardModeloProps) {
   return (
-    <Card
-      bg="transparent"
-      border="white"
-      className={`rounded-4 overflow-hidden ${className}`}
-    >
+    <Card bg="transparent" border="white" className={`rounded-4 overflow-hidden ${className}`}>
       <Ratio aspectRatio="4x3">
         <Card.Img
           className="object-fit-contain p-2"

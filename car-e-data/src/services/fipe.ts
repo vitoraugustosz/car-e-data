@@ -39,7 +39,10 @@ function ehObjeto(valor: unknown): valor is Objeto {
 }
 
 function respostaInvalida(): ErroFipe {
-  return new ErroFipe('A resposta da FIPE veio em um formato inesperado.', STATUS_RESPOSTA_INVALIDA);
+  return new ErroFipe(
+    'A resposta da FIPE veio em um formato inesperado.',
+    STATUS_RESPOSTA_INVALIDA,
+  );
 }
 
 function lerTexto(objeto: Objeto, campo: string): string {
@@ -75,7 +78,6 @@ function lerPrecoHistorico(objeto: Objeto): PrecoHistoricoFipe {
     reference: lerTexto(objeto, 'reference'),
   };
 }
-
 
 function lerTextoOpcional(objeto: Objeto, campo: string): string {
   const valor = objeto[campo];
@@ -182,5 +184,3 @@ export async function buscarHistoricoPorCodigoFipe(
 ): Promise<VeiculoFipe> {
   return lerVeiculo(await requisitarComCache(`/${tipo}/${codigoFipe}/years/${anoId}/history`));
 }
-
-

@@ -1,6 +1,5 @@
 import { useCallback, useRef } from 'react';
 
-
 function useScrollHorizontal() {
   const faixaRef = useRef<HTMLDivElement>(null);
 
@@ -10,13 +9,9 @@ function useScrollHorizontal() {
 
     const primeiroCard = faixa.firstElementChild as HTMLElement | null;
     const espaco = parseFloat(getComputedStyle(faixa).columnGap) || 0;
-    const passo = primeiroCard
-      ? primeiroCard.offsetWidth + espaco
-      : faixa.clientWidth * 0.8;
+    const passo = primeiroCard ? primeiroCard.offsetWidth + espaco : faixa.clientWidth * 0.8;
 
-    const reduzirMovimento = window.matchMedia(
-      '(prefers-reduced-motion: reduce)',
-    ).matches;
+    const reduzirMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     faixa.scrollBy({
       left: direcao * passo,

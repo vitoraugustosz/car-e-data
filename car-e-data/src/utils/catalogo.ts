@@ -66,7 +66,10 @@ export function notasDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado):
 }
 
 /** Os seis critérios da comparação (preço, custo, manutenção, consumo, desempenho e adequação). */
-export function criteriosDoModelo(modelo: Modelo, mercadoDaApi?: ReferenciaMercado): NotaCriterio[] {
+export function criteriosDoModelo(
+  modelo: Modelo,
+  mercadoDaApi?: ReferenciaMercado,
+): NotaCriterio[] {
   return calcularCriterios(dadosNotaPorModelo[modelo.id], mercadoDaApi);
 }
 

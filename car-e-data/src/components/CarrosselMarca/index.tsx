@@ -1,15 +1,14 @@
 import CardModelo from '../CardModelo';
 import useScrollHorizontal from '../../hooks/useScrollHorizontal';
 import type { Marca } from '../../types/carro';
-import './styles.css'; 
+import './styles.css';
 
 interface CarrosselMarcaProps {
   marca: Marca;
 }
 
-
 function CarrosselMarca({ marca }: CarrosselMarcaProps) {
-const { faixaRef, rolarParaEsquerda, rolarParaDireita } = useScrollHorizontal();
+  const { faixaRef, rolarParaEsquerda, rolarParaDireita } = useScrollHorizontal();
 
   return (
     <section
@@ -45,4 +44,4 @@ const { faixaRef, rolarParaEsquerda, rolarParaDireita } = useScrollHorizontal();
   );
 }
 
-export default CarrosselMarca
+export default CarrosselMarca;
