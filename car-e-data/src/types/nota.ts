@@ -111,3 +111,6 @@ export type Destaque = 'destaque' | 'apagado' | 'neutro';
 export interface LinhaCriterio extends NotaCriterio {
   destaque: Destaque;
 }
+
+/** Preço e depreciação vindos da FIPE, indexados pelo id do modelo. */
+export type MercadosPorModelo = Record<string, ReferenciaMercado | undefined>;

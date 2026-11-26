@@ -1,7 +1,7 @@
 import { marcas } from '../data/marcas';
 import { dadosNotaPorModelo } from '../data/notas';
 import type { FichaTecnica, Marca, Modelo } from '../types/carro';
-import type { NotaCriterio, NotasModelo, ReferenciaMercado } from '../types/nota';
+import type { MercadosPorModelo, NotaCriterio, NotasModelo, ReferenciaMercado } from '../types/nota';
 import { calcularCriterios, calcularNotas } from './notas';
 import { codigosFipe } from '../data/fipe';
 
@@ -73,13 +73,19 @@ export function criteriosDoModelo(
   return calcularCriterios(dadosNotaPorModelo[modelo.id], mercadoDaApi);
 }
 
-function compararPorNota(a: Modelo, b: Modelo): number {
-  const diferenca = (notasDoModelo(b).geral ?? -1) - (notasDoModelo(a).geral ?? -1);
-  return diferenca !== 0 ? diferenca : a.nome.localeCompare(b.nome, 'pt-BR');
-}
 
-export function ordenarModelosPorNota(modelos: Modelo[]): Modelo[] {
-  return [...modelos].sort(compararPorNota);
+
+export function ordenarModelosPorNota(
+  modelos: Modelo[],
+  mercados: MercadosPorModelo = {},
+): Modelo[] {
+  const notaGeral = (modelo: Modelo): number =>
+    notasDoModelo(modelo, mercados[modelo.id]).geral ?? -1;
+
+  return [...modelos].sort((a, b) => {
+    const diferenca = notaGeral(b) - notaGeral(a);
+    return diferenca !== 0 ? diferenca : a.nome.localeCompare(b.nome, 'pt-BR');
+  });
 }
 
 function normalizarTexto(texto: string): string {
