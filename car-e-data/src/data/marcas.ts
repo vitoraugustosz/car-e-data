@@ -63,6 +63,7 @@ export const marcas: Marca[] = [
         id: 'fiat-marea',
         nome: 'Marea',
         imagem: '/modelos/fiat-marea.png',
+        imagemHero: '/hero/fiat-marea.jpg',
         ficha: {
           anoProducao: '1996–2002 (Europa) e 1998–2007 (Brasil)',
           motorizacao: '1.6 16V, 1.8 16V, 2.0 20V, 2.0 20V Turbo e 2.4 20V (no Brasil)',
@@ -237,7 +238,7 @@ export const marcas: Marca[] = [
         id: 'volkswagen-fox',
         nome: 'Fox',
         imagem: '/modelos/volkswagen-fox.png',
-        imagemHero: '/hero/volkswagen-fox.webp',
+        imagemHero: '/hero/volkswagen-fox.jpg',
         historia:
           'O Fox foi um compacto inteiramente projetado e fabricado no Brasil pela Volkswagen sobre a plataforma do Polo, lançado em 2003. Concebido inicialmente para suceder o Gol, acabou posicionado acima dele e abaixo do Polo, destacando-se pela carroceria alta que privilegiava o espaço interno. Deu origem à versão aventureira CrossFox e à perua SpaceFox, além de ter sido exportado para a Europa entre 2005 e 2011 para substituir o Lupo. Passou por duas grandes reestilizações, em 2009 (linha 2010) e em 2014 (linha 2015), e teve sua produção encerrada no Brasil em 2021.',
         ficha: {
@@ -254,7 +255,7 @@ export const marcas: Marca[] = [
         id: 'volkswagen-polo',
         nome: 'Polo',
         imagem: '/modelos/volkswagen-polo.png',
-        imagemHero: '/hero/volkswagen-polo.webp',
+        imagemHero: '/hero/volkswagen-polo.jpeg',
         historia:
           'Lançado originalmente na Alemanha em 1975 como uma versão mais acessível do Audi 50, o Polo consolidou-se como o compacto de referência da Volkswagen na Europa ao longo de seis gerações. No Brasil, após uma breve importação do modelo espanhol Polo Classic na década de 1990, passou a ser fabricado localmente em São Bernardo do Campo (SP) em 2002, em sua quarta geração, trazendo padrão de construção e acabamento superiores aos dos compactos nacionais da época, nas carrocerias hatch e sedã. Depois de sair de linha em 2014, retornou ao mercado brasileiro em 2017 em sua sexta geração sobre a plataforma modular MQB, mantendo-se como um dos principais modelos da marca no país.',
         ficha: {
@@ -278,7 +279,7 @@ export const marcas: Marca[] = [
         id: 'ford-ka',
         nome: 'Ka',
         imagem: '/modelos/ford-ka.png',
-        imagemHero: '/hero/ford-ka.jpg',
+        imagemHero: '/hero/ford-ka.webp',
         historia:
           'Lançado na Europa em 1996 e no Brasil em 1997, o Ford Ka estreou a linguagem visual New Edge, marcada por linhas arredondadas e vincos geométricos que o tornaram um ícone urbano da época. Inicialmente vendido como um subcompacto de duas portas equipado com motores Endura-E e, posteriormente, Zetec Rocam, ganhou uma segunda geração desenvolvida exclusivamente para o mercado brasileiro no final de 2007 (linha 2008), com maior espaço interno e porta-malas. Em 2014 chegou à terceira geração, projetada pela engenharia da Ford no Brasil como um compacto global de quatro portas, passando a contar também com a inédito versão sedã (Ka+). Sua produção nacional foi encerrada em janeiro de 2021, com o fechamento das fábricas da Ford no país.',
         ficha: {
@@ -352,7 +353,7 @@ export const marcas: Marca[] = [
         id: 'renault-megane',
         nome: 'Mégane',
         imagem: '/modelos/renault-megane.png',
-        imagemHero: '/hero/renault-megane.jpg',
+        imagemHero: '/hero/renault-megane.webp',
         historia:
           'Lançado na Europa em 1995 como sucessor do Renault 19, o Mégane destacou-se pela segurança ao ser o primeiro familiar compacto a conquistar cinco estrelas nos testes de impacto do Euro NCAP. Chegou ao Brasil no final da década de 1990 inicialmente importado nas versões hatchback e sedã, até ganhar produção nacional em São José dos Pinhais (PR) em 2006, já em sua segunda geração. No país, fez sucesso especialmente com o sedã e com a perua Mégane Grand Tour, reconhecidos pelo conforto ao rodar, amplo espaço interno e itens diferenciados como a chave-cartão. Teve sua produção encerrada no Brasil entre 2010 e 2011 para dar lugar ao Fluence e ao Duster, enquanto na Europa seguiu por novas gerações, evoluindo posteriormente para o SUV elétrico Mégane E-Tech.',
         ficha: {
