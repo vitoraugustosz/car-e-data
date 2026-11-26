@@ -163,7 +163,7 @@ export const marcas: Marca[] = [
       { id: 'volkswagen-fox', 
         nome: 'Fox', 
         imagem: '/modelos/volkswagen-fox.png',
-        imagemHero: '/hero/volkswagen-fox.webp',
+        imagemHero: '/hero/volkswagen-fox.jpg',
         historia: 'O Fox foi um compacto inteiramente projetado e fabricado no Brasil pela Volkswagen sobre a plataforma do Polo, lançado em 2003. Concebido inicialmente para suceder o Gol, acabou posicionado acima dele e abaixo do Polo, destacando-se pela carroceria alta que privilegiava o espaço interno. Deu origem à versão aventureira CrossFox e à perua SpaceFox, além de ter sido exportado para a Europa entre 2005 e 2011 para substituir o Lupo. Passou por duas grandes reestilizações, em 2009 (linha 2010) e em 2014 (linha 2015), e teve sua produção encerrada no Brasil em 2021.',
         ficha: {
           anoProducao: '2003–2021 (Brasil) e 2005–2011 (Europa)',
@@ -194,7 +194,7 @@ export const marcas: Marca[] = [
       { id: 'ford-ka', 
         nome: 'Ka', 
         imagem: '/modelos/ford-ka.png',
-        imagemHero: '/hero/ford-ka.jpg',
+        imagemHero: '/hero/ford-ka.png',
         historia: 'Lançado na Europa em 1996 e no Brasil em 1997, o Ford Ka estreou a linguagem visual New Edge, marcada por linhas arredondadas e vincos geométricos que o tornaram um ícone urbano da época. Inicialmente vendido como um subcompacto de duas portas equipado com motores Endura-E e, posteriormente, Zetec Rocam, ganhou uma segunda geração desenvolvida exclusivamente para o mercado brasileiro no final de 2007 (linha 2008), com maior espaço interno e porta-malas. Em 2014 chegou à terceira geração, projetada pela engenharia da Ford no Brasil como um compacto global de quatro portas, passando a contar também com a inédito versão sedã (Ka+). Sua produção nacional foi encerrada em janeiro de 2021, com o fechamento das fábricas da Ford no país.',
         ficha: {
           anoProducao: '1997–2021 (Brasil) e 1996–2020 (Europa)',
