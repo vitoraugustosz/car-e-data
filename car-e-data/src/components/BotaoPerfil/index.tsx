@@ -28,7 +28,6 @@ export default function BotaoPerfil() {
               <h3 id="perfil-conta" className="fs-6 text-uppercase text-white-50">
                 Conta
               </h3>
-              <p className="mb-0">As informações da conta serão adicionadas em breve.</p>
             </section>
 
             <section aria-labelledby="perfil-listas">

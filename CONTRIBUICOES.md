@@ -83,7 +83,7 @@ gitGraph
   commit id: "b56d7ea" type: HIGHLIGHT tag: "Entrega 3 - Rec Entrega 2"
   commit id: "c20ccf7"
   commit id: "88ad04a"
-  branch refactor/dados
+  branch refactor/dados order: 1
   checkout refactor/dados
   commit id: "72ad91a"
   commit id: "1c8aca8"
@@ -145,14 +145,67 @@ gitGraph
   merge integracao/busca id: "71dc5f0"
   commit id: "fe6efe1"
   commit id: "669741b"
+  commit id: "825daf8"
+  commit id: "0f6010a"
+  checkout refactor/dados
+  commit id: "03076ec"
+  checkout main
+  commit id: "1150345"
+  commit id: "0697902"
+  commit id: "ad83244"
+  commit id: "39d5013"
+  commit id: "0ab7b76"
+  commit id: "adf36e6"
+  commit id: "0600ac5"
+  
 ```
 
 
 ---
 ## Commits
 
-### `HASH` — test(componentes): testes de NotaGeral, TabelaFicha, CardModelo e CardComparacao
-**Autor:** Vitor · **Data:** 23/11/2026
+### `0600ac5` — refactor(notas): adiciona notas faltantes
+**Autor:** Raul · **Data:** 25/11/2026
+Adicionada nota dos modelos que faltavam (GOL e MAREA), que ficavam com a nota zerada
+
+### `adf36e6` — refactor(marcas): adiciona historias faltantes de modelos
+**Autor:** Raul · **Data:** 25/11/2026
+Adicionada história de modelos que faltavam (GOL e MAREA)
+
+### `0ab7b76` — refactor(marcas): troca e adição de fotos de alguns modelos
+**Autor:** Raul · **Data:** 25/11/2026
+Adicionando e corrigindo imagens mais bonitas e/ou em melhor qualidade para cada modelo
+
+### `03076ec` — refactor(marcas): troca de fotos ruins de alguns modelos
+**Autor:** Raul · **Data:** 25/11/2026
+Alguns modelos como Ford Ka tinham fotos em qualidade baixa e com bordas que estragavam a estética da página do modelo. Trocada de alguns em sala
+
+### `39d5013` — fix(notas-lista): Nota de lista puxa preço da fipe
+**Autor:** Vitor · **Data:** 25/11/2026
+Atualizado README pra condizer com a realidade atual do projeto
+
+### `ad83244` — fix(notas-lista): Nota de lista puxa preço da fipe
+**Autor:** Vitor · **Data:** 25/11/2026
+Na lista, ``cardModeloLista`` e ``ordenarModelosPorNota`` chamam notasDoModelo(modelo) sem o argumento, o mercadoDaApi. O cálculo cai no bloco mercado de src/data/notas.ts. Nos dados, esse bloco está como mercado: { preco: 0, depreciacaoAnual: 0 } na maioria dos modelos. Como indiceCusto exige preço positivo, o custo fica pendente e a nota geral vira "—". Enquanto no ``ModeloInfo`` o useMercadoFipe busca o preço e a depreciação na FIPE e os passa ao cálculo. Por isso lá a nota aparecia. Como não tem como chamar o ``useMercadoFipe`` dentro de um map, para cada veículo, foi criado o ``useMercadosFipe`` para mais de um modelo por vez
+
+### `0697902` — refactor: formatação prettier
+**Autor:** Vitor · **Data:** 25/11/2026
+Rodado o prettier para formatar e identar nosso código
+
+### `1150345` — fix(fipe Laguna): add codigoFipe e anoFipe renault laguna
+**Autor:** Vitor · **Data:** 25/11/2026
+Corrigido o erro do script de não pegar o ``codigoFipe`` do Renault Laguna. Manualmente, peguei e adicionei o código da fipe do modelo e o ano no ``src/data/fipe.ts``. A versão utilizada foi a versão de entrada, RT 2.0. Muito popular no Brasil e globalmente, e mais comum no mercado de usados. Este motor 2.0 16V foi utilizado também na versão RXE e RX S, ambas intermediárias. A versão top de linha continha um monstro de motor V6 e foi pouco vendido, principalmente pela Renault não ter sido um foco da elite brasileira. O ano escolhido, 1998, foi pelo pico de vendas do modelo, 1997, 1998 e 1999, antes da queda do dólar de 2000 em diante que congelou a venda de modelos 0km no páis, pricipalmente estes com foco na população de grande poder aquisitivo. 
+
+### `0f6010a` — Delete car-e-data/public/hero/padrao/docs directory
+**Autor:** Vitor · **Data:** 25/11/2026
+Mudança direto pelo github. Apagado o docs/ na pasta errada
+
+### `4b3d1d0` — Delete car-e-data/src/pages/Perfil directory
+**Autor:** Vitor · **Data:** 25/11/2026
+mudança direto do github apagando a página perfil que não era utilizada
+
+### `825daf8` — test(componentes): testes de NotaGeral, TabelaFicha, CardModelo e CardComparacao
+**Autor:** Vitor · **Data:** 25/11/2026
 
 Adicionados testes unitários de componentes visuais, exigidos pelo professor. Foi configurado o Vitest com ambiente jsdom e a Testing Library (`vite.config.ts` e `src/setupTests.ts`), junto do script `npm run test` e das dependências de desenvolvimento necessárias. Foram escritos treze testes em quatro componentes. No `NotaGeral`, verificam a formatação da nota com uma casa decimal, a descrição para leitores de tela e o traço exibido quando a nota está indisponível. Na `TabelaFicha`, verificam uma linha por item da ficha, o destaque em itálico dos dados indisponíveis e o caso de lista vazia. No `CardModelo`, verificam a imagem, o nome, o link para a página do modelo, as ações extras opcionais e a classe adicional. No `CardComparacao`, verificam os dados do card, o destaque em verde da maior nota, o tom cinza da menor e a barra vazia quando falta a nota.
 
