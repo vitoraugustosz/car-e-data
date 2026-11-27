@@ -6,7 +6,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Vitor Augusto da Silva e Raul Teodoro  
 **Repositório:** `fe2-2026-2-projeto-equipe-7`  
 **Projeto:** Car&Data  
-**Nota provisória:** 7,8
+**Nota provisória:** 8,8
 
 | etapa         | commit    | data       | entrega    | peso |                   nota |
 | ------------- | --------- | ---------- | ---------- | ---: | ---------------------: |
@@ -18,6 +18,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 | entrega 3     | `b56d7ea` | 08/11/2026 | 08/11/2026 |  7,5 |                    5,7 |
 | recuperação 3 | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    8,5 |
 | entrega 4     | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    5,0 |
+| recuperação 4 | `dc0c718` | 25/11/2026 | 25/11/2026 |  7,5 |                    9,0 |
 
 ## Proposta
 
@@ -250,3 +251,32 @@ Os commits da etapa são de Vitor (18, com os nomes `vitoraugustosz`, `AugSZ` e 
 - Implementar busca ou filtro no catálogo.
 - Executar `npm run format`.
 - Manter o README coerente com o código e organizar `CONTRIBUICOES.md` por entrega.
+
+### Recuperação 4
+
+**Prazo da recuperação:** 25/11/2026  
+**Data da entrega recuperação:** 25/11/2026  
+**Issue:** [#5 — Recuperação — entrega intermediária 4](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-7/issues/5)  
+**Commit avaliado:** `dc0c718`  
+**Nota:** 9,0
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| conclusão das funcionalidades mínimas da modalidade                 |              2,0 |            2,0 |
+| consumo da API externa, com tipagem e validação dos dados recebidos |              2,0 |            2,0 |
+| persistência de dados após recarregar a página                      |              1,0 |            1,0 |
+| qualidade do código: scripts `lint` e `format` sem erros            |              1,5 |            1,0 |
+| README e `CONTRIBUICOES.md`                                         |              0,5 |           0,25 |
+| **Total**                                                           |          **7,0** |       **6,25** |
+| **Nota (total ÷ 7 × 10)**                                           |         **10,0** |        **9,0** |
+
+- `services/fipe.ts` consulta a fipe.api.br, lê a resposta como `unknown` e a valida antes do uso; `useMercadoFipe` alimenta `ModeloInfo`, `Lista` e `Comparativo`.
+- `BuscaCatalogo` filtra marcas e modelos por nome.
+- `npm run build` e `npm run lint` passam, mas `prettier --check .` aponta 7 arquivos em `src`.
+- O README ficou coerente com o código, mas `CONTRIBUICOES.md` continua listando commits sem separá-los por entrega.
+- Os commits `d92d261` e `542f7db`, enviados em 26/11, após o prazo, não foram avaliados.
+
+#### Pontos a corrigir
+
+- Executar `npm run format`.
+- Organizar `CONTRIBUICOES.md` por entrega.
