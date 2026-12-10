@@ -6,19 +6,23 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Vitor Augusto da Silva e Raul Teodoro  
 **Repositório:** `fe2-2026-2-projeto-equipe-7`  
 **Projeto:** Car&Data  
-**Nota provisória:** 8,8
+**Nota final:** Vitor 8,3; Raul 7,9
 
-| etapa         | commit    | data       | entrega    | peso |                   nota |
-| ------------- | --------- | ---------- | ---------- | ---: | ---------------------: |
-| proposta      | `efcba64` | 14/10/2026 | 17/10/2026 |    — | parcialmente corrigida |
-| entrega 1     | `5aa9c0f` | 25/10/2026 | 26/10/2026 |  7,5 |                    6,5 |
-| recuperação 1 | `3bb6aee` | 01/11/2026 | 01/11/2026 |  7,5 |                    8,5 |
-| entrega 2     | `aef25d1` | 01/11/2026 | 01/11/2026 |  7,5 |                    8,0 |
-| recuperação 2 | `88ad04a` | 08/11/2026 | 08/11/2026 |  7,5 |                    9,0 |
-| entrega 3     | `b56d7ea` | 08/11/2026 | 08/11/2026 |  7,5 |                    5,7 |
-| recuperação 3 | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    8,5 |
-| entrega 4     | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    5,0 |
-| recuperação 4 | `dc0c718` | 25/11/2026 | 25/11/2026 |  7,5 |                    9,0 |
+| etapa          | commit    | data       | entrega    | peso |                   nota |
+| -------------- | --------- | ---------- | ---------- | ---: | ---------------------: |
+| proposta       | `efcba64` | 14/10/2026 | 17/10/2026 |    — | parcialmente corrigida |
+| entrega 1      | `5aa9c0f` | 25/10/2026 | 26/10/2026 |  7,5 |                    6,5 |
+| recuperação 1  | `3bb6aee` | 01/11/2026 | 01/11/2026 |  7,5 |                    8,5 |
+| entrega 2      | `aef25d1` | 01/11/2026 | 01/11/2026 |  7,5 |                      8 |
+| recuperação 2  | `88ad04a` | 08/11/2026 | 08/11/2026 |  7,5 |                      9 |
+| entrega 3      | `b56d7ea` | 08/11/2026 | 08/11/2026 |  7,5 |                    5,7 |
+| recuperação 3  | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                    8,5 |
+| entrega 4      | `dabc44c` | 15/11/2026 | 15/11/2026 |  7,5 |                      5 |
+| recuperação 4  | `dc0c718` | 25/11/2026 | 25/11/2026 |  7,5 |                      9 |
+| entrega final  | `dc0c718` | 25/11/2026 | 25/11/2026 |   40 |                    8,9 |
+| apresentação   | —         | 27/11/2026 | 27/11/2026 |   10 |                     10 |
+| defesa — Vitor | —         | 04/12/2026 | 04/12/2026 |   20 |                    5,5 |
+| defesa — Raul  | —         | 04/12/2026 | 04/12/2026 |   20 |                    3,5 |
 
 ## Proposta
 
@@ -280,3 +284,71 @@ Os commits da etapa são de Vitor (18, com os nomes `vitoraugustosz`, `AugSZ` e 
 
 - Executar `npm run format`.
 - Organizar `CONTRIBUICOES.md` por entrega.
+
+## Entrega final
+
+**Prazo da entrega:** 25/11/2026  
+**Data da entrega:** 25/11/2026  
+**Commit avaliado:** `dc0c718`  
+**Nota:** 8,9
+
+O commit avaliado é o mesmo da Recuperação 4, enviado às 23:59:45: API da FIPE, busca, notas, comparativo e testes. Os commits `d92d261` e `542f7db`, enviados em 26/11, após o prazo, não foram avaliados. `npm run build` e `npm run lint` passam, mas `prettier --check .` aponta 7 arquivos. Os 13 testes de 4 arquivos passam.
+
+### Rubrica aplicada
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| funcionamento completo da aplicação e coerência com o tema aprovado |                3 |              3 |
+| atendimento aos requisitos técnicos do projeto                      |              2,5 |            2,3 |
+| atendimento às funcionalidades mínimas da modalidade escolhida      |                2 |              2 |
+| qualidade do código                                                 |                2 |            1,3 |
+| README completo e `CONTRIBUICOES.md`                                |              0,5 |            0,3 |
+| **Total**                                                           |           **10** |        **8,9** |
+
+### Requisitos da etapa
+
+- O catálogo de marcas e modelos tem busca, e a página do modelo mostra ficha, história, nota e preço da FIPE.
+- O comparativo confronta dois modelos por critério.
+- Listas podem ser criadas, renomeadas e removidas, e os modelos podem ser adicionados, removidos e favoritados.
+- A resposta da FIPE é lida como `unknown` e validada antes do uso; listas, favoritos e perfil persistem no `localStorage`, com validação.
+
+### Pontos a corrigir
+
+- **Responsividade (−0,2):** em 320px, nas páginas `/listas`, `/comparativo` e `/modelo/:id`, a logo da navbar ultrapassa a largura da tela e gera rolagem horizontal de 35px.
+- **Qualidade do código (−0,7):**
+  - `ModeloInfo` mantém um `console.log` (linha 23).
+  - `prettier --check .` aponta 7 arquivos em `src`, como na Recuperação 4.
+  - O comentário de `services/fipe.ts` ainda diz que o cliente “ainda não é usado pelas telas”.
+  - `.env.example` contém um token pessoal da FIPE; remova-o do arquivo e gere um novo token, pois o atual ficou público no histórico.
+- **Documentação (−0,2):** `CONTRIBUICOES.md` continua listando commits sem separá-los por entrega, como apontado na Entrega 4 e na Recuperação 4.
+
+### Conferência das contribuições
+
+Os commits desde a Entrega 4 são de Vitor (22, como `vitoraugustosz` e “Vitor Augusto”) e Raul (9).
+
+## Apresentação
+
+- **Data:** 27/11/2026
+- **Nota:** 10
+
+## Defesa do projeto
+
+### Vitor
+
+  - **Pergunta 1:** Descreva o que você sabe sobre Roteamento em React e apresente um exemplo no seu projeto.
+  - **Resposta esperada:** Em uma SPA, o servidor entrega uma única página, e o roteamento associa cada URL a um componente no próprio navegador, sem recarregar a página. Com o React Router, o `BrowserRouter` acompanha a URL, o `Routes` escolhe a `Route` correspondente e renderiza o seu `element`; a rota `*` atende os endereços que não correspondem a nenhuma outra. Rotas podem ser aninhadas em uma rota de layout, que mostra a página filha no `Outlet`. Parâmetros de rota (`:modeloId`) são lidos com `useParams`; `Link` navega quando o usuário clica, e `useNavigate`, por código, depois de uma ação. Cada tela ganha um endereço, que funciona com Voltar, recarregamento e links diretos. No projeto, `App.tsx` define a Home em `/` e, dentro da rota de layout `LayoutComBarra` (que mostra a `NavComLogo` e o `Outlet`), as rotas `/modelo/:modeloId`, `/comparativo`, `/listas`, `/listas/:listaId` e `*`, com o `NotFound`. `ModeloInfo` e `Lista` leem o parâmetro com `useParams` e mostram o `NotFound` se ele não existe; o `CardModelo` usa `Link` para `/modelo/:id`, e a `CabecalhoLista` usa `useNavigate` para voltar a `/listas` depois de excluir uma lista.
+  - **Nota:** 8
+
+  - **Pergunta 2:** No `Comparativo`, por que `selecionar` usa `map` para criar um novo array em vez de fazer `atuais[posicao] = modeloId`? Por que os modelos escolhidos são buscados pelo id, e não guardados no estado?
+  - **Resposta esperada:** O `map` devolve um novo array com a posição trocada, sem alterar o anterior. `atuais[posicao] = modeloId` modificaria o array do estado; devolvido o mesmo array, o React compara a referência, conclui que nada mudou e pode não renderizar de novo. Guardar só os ids mantém uma única fonte de verdade: os dados do modelo ficam no catálogo (`marcas`), e `buscarModeloPorId` sempre devolve a versão atual (incluindo os códigos FIPE); o estado fica pequeno e não há cópias que possam ficar desatualizadas.
+- **Nota:** 3
+
+### Raul
+
+  - **Pergunta 1:** Descreva o que você sabe sobre Componentes em React e apresente um exemplo no seu projeto.
+  - **Resposta esperada:** Um componente é uma função que recebe props e retorna JSX, descrevendo uma parte da interface; o nome começa com letra maiúscula, e componentes são combinados (um dentro do outro) para formar as telas. As props passam dados e funções de pai para filho e não são alteradas pelo filho; eventos sobem por funções recebidas em props (como `aoRemover` ou `aoConfirmar`). Uma prop do tipo `ReactNode`, como `children`, permite que o componente receba JSX pronto. Com props, o mesmo componente é reutilizado em situações diferentes, e em listas cada item precisa de uma `key`. No projeto, o `CardModelo` recebe `modelo`, `className` e `acoes` (um `ReactNode`): no carrossel da Home é usado só com o modelo, e o `CardModeloLista` o reutiliza passando em `acoes` a posição, a nota e o botão Remover, que chama `aoRemover`. O `ModalConfirmarExclusao` recebe `aberto`, `titulo`, `mensagem`, `aoConfirmar` e `aoFechar` e não sabe o que está sendo excluído: a `CabecalhoLista` o usa para confirmar a exclusão da lista.
+  - **Nota:** 7
+
+  - **Pergunta 2:** Em `useScrollHorizontal`, por que `faixaRef` é um `useRef`, e não um estado? O que `useCallback` garante para as funções de rolagem?
+  - **Resposta esperada:** `faixaRef` guarda a referência ao elemento do DOM que rola; o React a preenche ao montar e nada na tela depende dela. Um `ref` não provoca renderização e é lido na hora do clique, enquanto um estado causaria renderizações desnecessárias e só teria o valor na renderização seguinte. O `useCallback` mantém as mesmas referências de `rolar`, `rolarParaEsquerda` e `rolarParaDireita` entre renderizações, para que componentes ou efeitos que as recebem não sejam refeitos sem necessidade.
+- **Nota:** 0
